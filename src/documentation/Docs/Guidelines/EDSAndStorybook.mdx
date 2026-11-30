@@ -16,7 +16,7 @@ used when constructing an application.
 - Make sure to add in the relevant base CSS files, placing them after any app CSS files
 
 ```ts
-import type {Preview} from '@storybook/react-vite';
+import type { Preview } from '@storybook/react-vite';
 
 // Style import order matters. See app/root.tsx for reference.
 import '~/app.css';
@@ -40,17 +40,15 @@ import '~/components/app-theme.css';
 ```html
 <!-- Performance optimization -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+<link
+  rel="preconnect"
+  href="https://fonts.gstatic.com"
+  crossorigin="anonymous"
+/>
 
 <!-- Load fonts -->
-<link
-  rel="stylesheet"
-  href="https://fonts.googleapis.com/css2?family=..."
-/>
-<link
-  rel="stylesheet"
-  href="https://fonts.googleapis.com/css2?family=..."
-/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=..." />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=..." />
 ```
 
 **NOTE**: This should use the exact link HREF specified by Google Fonts, Adobe fonts, etc.

@@ -36,7 +36,9 @@ for which utility classes to use when you need color tokens (in order of prefere
 These map to the higher-tier token names, and are semantic- (or component-) based.
 
 ```tsx
-<div className="text-utility-interactive-primary-visited dark:text-dark-utility-interactive-primary-visited">Option 1</div>
+<div className="text-utility-interactive-primary-visited dark:text-dark-utility-interactive-primary-visited">
+  Option 1
+</div>
 ```
 
 #### ✅ Token name references using CSS variables
@@ -73,6 +75,7 @@ This is the worst option, which fully detaches from EDS. ONLY appropriate if the
 ```tsx
 <div className="bg-[#8A50A7]">Option 4</div>
 ```
+
 #### ❌ Using tailwind default values
 
 This is the next worst option, which fully detaches from EDS. ONLY appropriate if there is no intent to be consistent with the rest of the app theme. Use at your own risk!
@@ -80,7 +83,6 @@ This is the next worst option, which fully detaches from EDS. ONLY appropriate i
 ```tsx
 <div className="bg-gray-100">Option 4</div>
 ```
-
 
 Cons (same as above, plus):
 
@@ -203,9 +205,11 @@ EDS provides a utility method to pull in the theme config and generate the prope
 ```ts
 // in your tailwind.config.ts file
 import type { Config } from 'tailwindcss';
-import edsConfig, {applyTailwindConfig} from '@chanzuckerberg/eds/tailwind.config';
-import {eds as customTokens} from "./<edsrc.json:dest>/app-tailwind-theme.config.json"; // where <edsrc.json:dest> is the path configured in .edsrc.json
-import {eds as customDarkTokens} from "./<edsrc.json:dest>/app-tailwind-dark-theme.config.json"; // optional, adds the dark- colors (see "Tailwind dark mode")
+import edsConfig, {
+  applyTailwindConfig,
+} from '@chanzuckerberg/eds/tailwind.config';
+import { eds as customTokens } from './<edsrc.json:dest>/app-tailwind-theme.config.json'; // where <edsrc.json:dest> is the path configured in .edsrc.json
+import { eds as customDarkTokens } from './<edsrc.json:dest>/app-tailwind-dark-theme.config.json'; // optional, adds the dark- colors (see "Tailwind dark mode")
 
 // export the following
 export default {
@@ -213,11 +217,10 @@ export default {
   content: ['./app/**/*.{ts,tsx,jsx,js}'],
   darkMode: edsConfig.darkMode,
   theme: {
-    ...applyTailwindConfig(customTokens, customDarkTokens)
+    ...applyTailwindConfig(customTokens, customDarkTokens),
     // ...any local theme overrides and additions...
   },
-} satisfies Config
-
+} satisfies Config;
 ```
 
 ## Manually setting up a theme
