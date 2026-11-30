@@ -1,0 +1,235 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Documentation/Content Guidelines/(2) Voice and Grammar" />
+
+# Voice and Grammar
+
+These rules apply to every string, whatever component it sits in.
+
+- [Voice and tone](#voice-and-tone)
+- [Grammar](#grammar)
+  - [Lists, tables, and prose](#lists-tables-and-prose)
+  - [Parallel structure](#parallel-structure)
+- [Capitalization](#capitalization)
+- [Punctuation](#punctuation)
+- [Terminology](#terminology)
+- [Numbers, dates, and plurals](#numbers-dates-and-plurals)
+
+## Voice and tone
+
+**Know who's reading.** Write for the audience of the screen in front of you, not the product in general. A
+developer-facing screen can assume technical fluency but shouldn't assume teaching expertise, so explain teaching
+concepts in plain terms, the same way you wouldn't assume a teacher knows what a webhook is. An internal admin screen
+can't assume either, so favor plain language over shorthand.
+
+**Use the same words on both sides.** When an admin screen calls something by a different name than the user-facing
+screen does, the two sides have to translate whenever they talk to each other. Use the user-facing word in admin
+copy wherever you can.
+
+**Assume less patience and context than a docs reader.** Someone using the product is mid-task, not mid-research.
+
+**Sound like a helpful expert with calm authority.** Clear and efficient, but never cold. Confident enough that
+people trust the product knows what it's doing.
+
+- No marketing tone. Skip superlatives and inflated words ("powerful," "seamless," "world-class"). Let the feature
+  speak for itself.
+- No balance-by-template sentences. Skip "not just X, but Y" and "it's not X, it's Y." State the point.
+- No filler words that read as machine-written. Use the plain word instead:
+
+| Avoid                                     | Use instead                                                                                        |
+| ----------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| facilitate                                | help, or name the action                                                                           |
+| empower                                   | let, or say what people can do                                                                     |
+| dive into, deep dive                      | look at, cover                                                                                     |
+| pivotal, crucial, vital                   | important, or cut it                                                                               |
+| realm, landscape                          | name the actual area                                                                               |
+| innovative, transformative                | say what it does                                                                                   |
+| ensure                                    | make sure, or say exactly what to check                                                            |
+| a testament to, stands as                 | cut it and state the fact                                                                          |
+| leverage, utilize                         | use, or name the action                                                                            |
+| delve                                     | look at                                                                                            |
+| harness, streamline, robust, cutting-edge | say what actually happens                                                                          |
+| optimize (as a vague benefit)             | say what gets faster, simpler, or better. Fine as a literal technical term ("optimize your query") |
+
+**Use "you."** Write in the second person, always.
+
+- ✅ "You can run the report."
+- ❌ "The user can run the report." / "Users can run the report."
+- "We" is fine when your organization is the one acting: "We couldn't save your project." "We'll let you know when
+  it's ready." When no actor needs naming, use the passive voice (see [Grammar](#grammar)).
+
+**Be friendly, not casual.** No slang, idioms, or cultural references.
+
+**Be honest about status.** If a feature is in early access, beta, or experimental, say so in the UI. Don't let the
+copy imply more maturity than the feature has.
+
+**Don't fill a factual gap with a confident guess.** If the copy needs a fact nobody has given you (a limit, a timing,
+a cause, what happens next), ask for it or leave a visible placeholder. Don't write "This usually takes a few
+minutes" because it sounds reassuring.
+
+**Don't dramatize.** State a problem at its real size: "This file is over 10MB," not "This file is far too large."
+Keep "critical," "severe," "impossible," "the only," and "every" for when they're literally true, so they carry weight
+when you use them.
+
+**Save exclamation points for real positive moments:** success confirmations, milestones, celebrations. Never use
+them in errors, warnings, or neutral instructions.
+
+**Use neutral verbs, not violent ones.** Write "remove," "prevent," or "stop," not "kill" or "nuke." Standard technical
+terms like "attack" are fine.
+
+## Grammar
+
+- **Numbers:** use numerals ("3 files," not "three files"). Spell a number out only when it opens a
+  sentence you can't rephrase.
+- **Tense:** present tense by default. Use the future tense only for upcoming or planned states.
+- **Voice:** active by default. The passive voice is a deliberate tool for softening bad news ("Your file couldn't be
+  uploaded") without pinning the cause on anyone. It isn't a default style.
+  - ✅ "You run the report."
+  - ❌ "The report can be run by the user."
+- **Put the action in a verb.** "We'll cancel the request if the file is late," not "Late submission may result in
+  cancellation." Watch for nouns made from verbs ("completion of," "submission of") where the verb would do.
+- **Name the actual thing.** "The report," "your password," "3 rows," not "the relevant item" or "some data." A name,
+  number, or date beats a smooth generality.
+- **Cut filler.** If you can remove a word and keep the meaning, remove it. Cut "very," "really," "just," "actually,"
+  "simply," "note that," and "in order to" (use "to"). "Just" and "simply" also tell people a task is easy, which
+  reads badly when it isn't. "Just now" as a timestamp is fine.
+- **Contractions:** always use them: it's, you'll, can't, won't. They read as natural, not sloppy.
+- **Pronouns:** "you," not "the user." Avoid gendered pronouns. Rewrite with "they" or a role-neutral term.
+- **Articles and prepositions:** use them naturally. Don't drop "a," "an," or "the" to save space.
+- **Length:** there's no single word count for every string. Each
+  [component pattern](/?path=/docs/documentation-content-guidelines-3-component-patterns--summary-docs) and
+  [page structure](/?path=/docs/documentation-content-guidelines-4-page-structure--summary-docs) type sets its own ceiling.
+
+### Lists, tables, and prose
+
+- **Numbered lists are for steps only:** sequential procedures where order matters. Don't number a set of unordered
+  items because there happen to be several.
+- **Bullet lists are for 3 or more short, parallel items with no inherent order.** With fewer than 3 items, or items
+  that only make sense read together, a sentence reads better.
+- **Tables are for multi-dimensional data:** several items, each with more than one attribute worth showing. A list
+  of single values is still a bullet list.
+- **Don't over-structure.** If everything on a screen is bold, bulleted, or in a table, nothing stands out. Let short,
+  simple content stay as sentences.
+
+### Parallel structure
+
+This applies to bullet lists, numbered steps, checklist and onboarding items, and any row of sibling items that share
+a slot (cards, tabs, menu items, options). People scan these as a set, so a mismatched item reads as a different kind
+of thing, or as a mistake.
+
+- **Items at the same level share one grammatical shape.** All start with a verb, all are noun phrases, or all are
+  full sentences, with matching end punctuation. Don't mix "Upload a file" with "File settings" and "You can share
+  it."
+- **A series inside an item is parallel too.** "Share files, invite teammates, and manage your projects," not "share
+  files, teammates, and manage your projects."
+- **Sub-points follow the same rule, and each does the same job for its parent.** When items pair a heading with body
+  text, the headings are parallel with each other, the bodies are parallel with each other, and every body plays the
+  same role: all explain the step, or all say what it gets you.
+- **Body text continues from its heading.** The heading carries the ask, and the body picks up where it leaves off.
+  "Invite team members" followed by "Send invites so your team…" repeats it. "Give them access to your projects and
+  files." continues it.
+- **Parallel isn't repetitive.** Share the shape, vary the words. Don't open every item with the same word unless it's
+  a short label set where the repetition is the point.
+
+|     | Heading               | Body                                                                    |
+| --- | --------------------- | ----------------------------------------------------------------------- |
+| ❌  | Create your workspace | Register your workspace to access projects, files, and manage your team |
+| ❌  | Invite your team      | Send invites so your team can start using our projects and tools        |
+| ✅  | Set up your workspace | Confirm its details to start creating projects.                         |
+| ✅  | Invite team members   | Give them access to your projects and files.                            |
+
+The ❌ bodies do different jobs (one is a task, one restates its heading), the first has a broken series, and neither
+ends in a period. The ✅ bodies share a shape (an action verb, then what it leads to), each continues its own heading,
+and they don't reuse each other's wording.
+
+Check this by reading the items together, never one at a time.
+
+## Capitalization
+
+- **Headings and titles:** sentence case. Capitalize only the first word and proper nouns. No end punctuation unless
+  it's a question.
+  - ✅ "Getting started with reports"
+  - ❌ "Getting Started With Reports"
+- **Field labels:** sentence case ("Organization size," not "Organization Size").
+- **Table column headers:** sentence case and short, usually 1 to 3 words ("Key," "Last used," "Created on"). A column
+  header is a label, not a title.
+- **UI elements named in other text:** match the element's exact capitalization. If the button says "Save draft," the
+  instructions say "Select **Save draft**."
+- **Product names:** always capitalize official product names. Don't invent shorthand. Use an official abbreviation
+  only if one exists, and spell it out on first use.
+- **Acronyms:** all caps (JSON, API). Plural without an apostrophe (APIs, not API's). Spell out on first use if the
+  audience needs it.
+- **Everything else:** standard sentence-start and proper-noun capitalization. Don't capitalize common nouns for
+  emphasis.
+
+## Punctuation
+
+- **Periods:** end full sentences with one. Skip them on fragments (labels, short list items) and on headings.
+- **Oxford comma:** use it in lists of three or more.
+- **Colons:** capitalize the word after a colon, unless it's a literal value or code where case matters.
+- **Question marks:** only in actual questions.
+- **Exclamation points:** only for real positive moments (see [Voice and tone](#voice-and-tone)).
+- **Quotes:** straight quotes, not curly ones. Copy moves from design files into code, and curly quotes render
+  inconsistently or need fixing once they're strings. Most design and writing tools curl quotes by default, so turn
+  that setting off.
+- **Apostrophes:** for contractions and possessives only. Never to pluralize acronyms.
+- **Dashes:** hyphens for compound modifiers ("two-step setup"), en dashes for ranges ("pages 3–12"). Avoid em
+  dashes.
+- **Ellipses:** fine for something in progress ("Loading…"). Don't use them to trail off a sentence.
+
+**Emphasis:** pick the format by what the text is, not by taste, and use it sparingly. This applies wherever a string
+can carry formatting (helper text, instructions, empty states, banners, onboarding). Buttons, labels, and toasts stay
+plain.
+
+- **Bold** names a UI element the person needs to find or act on: "Select **Settings** > **Notifications**." Bold keyboard
+  keys too: **Ctrl**+**Enter**. Bold isn't for stressing a word, and never for a whole sentence.
+- _Italics_ carry light emphasis, a term on first use where it's defined ("A _workspace_ holds your projects."), or
+  the title of an external work. Never use italics for UI elements or code.
+- `Monospace` is for code, commands, file names, endpoints, config keys, and literal values: "Set `BASE_URL`, then call
+  `GET /v1/users`." Use monospace rather than quotes for these.
+- Don't underline for emphasis. It reads as a link.
+- Don't stack formats on one phrase, such as bold with italics.
+
+## Terminology
+
+Each product should keep a terminology list with a status for every term that needs a decision:
+
+| Status           | Meaning                                        |
+| ---------------- | ---------------------------------------------- |
+| 🟢 Preferred     | Use as defined                                 |
+| 🟡 Use carefully | Depends on context. Check the usage note       |
+| 🔴 Avoid         | Don't use. Use the suggested alternative       |
+| 🔵 Internal      | Fine internally, never in customer-facing copy |
+
+Before you use a product noun, look it up. Guessing is how two words for one thing ("Finished" and "Complete") end
+up in the same product. If a term isn't on the list, it's undecided: say so rather than inventing a rule.
+
+These terms apply across products:
+
+| Term               | Status           | Usage                                                                                                                                                   |
+| ------------------ | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| you                | 🟢 Preferred     | Use instead of "the user" or a title.                                                                                                                   |
+| user               | 🔴 Avoid         | Never in UI copy. Use "you," or a role name if a general term is unavoidable.                                                                           |
+| Set up / Setup     | 🟢 Preferred     | "Set up" (two words) is the verb. "Setup" (one word) is the noun or adjective.                                                                          |
+| Sign in            | 🟢 Preferred     | Two words as a verb or noun ("Sign in," "Back to sign in"). Hyphenated before a noun ("the sign-in page"). Never "Login" or "Log in" in displayed copy. |
+| prerequisites      | 🔴 Avoid         | Use "What you'll need."                                                                                                                                 |
+| email              | 🟢 Preferred     | One word, no hyphen.                                                                                                                                    |
+| Organization / Org | 🟡 Use carefully | "Organization" in sentences. "Org" only in short, label-style text where space is tight (nav labels, column headers, tags), never inside a sentence.    |
+| U.S.               | 🟢 Preferred     | Use the abbreviation directly. Never "U.S.A." or "America."                                                                                             |
+
+**Leave backend vocabulary out of UI copy.** Terms like node, edge, entity, ontology, data model, metadata, GUID, URI,
+and flat file usually describe how the system works, not what people do with it. Cut them unless the product
+deliberately shows that structure to the people using it.
+
+**Don't show raw values or source noise.** Enum values ("STATUS_IN_REVIEW"), internal IDs, ticket keys, footnote markers,
+and stray symbols from the spec or API docs the copy came from don't belong on screen. Show the display name, or cut
+it. Error codes in developer-facing contexts are the exception (see
+[Error messages](/?path=/docs/documentation-content-guidelines-3-component-patterns--summary-docs#error-messages)).
+
+## Numbers, dates, and plurals
+
+- **Plurals:** always handle singular and plural for count-based strings. "1 item" and "2 items," never "1 items."
+- **Thousands:** use a comma for counts of 1,000 or more ("12,000 rows," not "12000 rows").
+- **Partial counts:** for paginated or filtered lists, use "[shown] of [total] [unit]": "20 of 12,000 rows."
+- **Dates:** short month, day, year, everywhere: "Jul 16, 2026." Don't switch to a long month on settings pages.
+- **Ranges:** use an en dash with no spaces ("pages 3–12").

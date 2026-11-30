@@ -1,0 +1,81 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Documentation/Content Guidelines/(5) Accessibility and Ethics" />
+
+# Accessibility and Ethics
+
+These rules apply to every string, whatever component it sits in.
+
+- [Link and button text](#link-and-button-text)
+- [Alt text](#alt-text)
+- [Color-only status](#color-only-status)
+- [Naming](#naming)
+- [Dark patterns](#dark-patterns)
+
+## Link and button text
+
+Components: [Link](/?path=/docs/components-link--summary-docs), [Button](/?path=/docs/components-button--summary-docs)
+
+Link and button text describes its destination or action on its own. Screen reader users often move through a page by
+its list of links, and a list of "Click here" and "Learn more" means nothing out of context. A list of "Update billing
+info" and "View project settings" works on its own.
+
+A shorter link is acceptable only when the surrounding text makes the destination unmistakable and the stakes are low.
+When in doubt, make the link text descriptive.
+
+| Situation                          | Copy                                           |
+| ---------------------------------- | ---------------------------------------------- |
+| Link to billing settings           | "Update billing info" (not "Click here")       |
+| Link to docs from an error message | "See our upload guidelines" (not "Learn more") |
+
+## Alt text
+
+Components: [Icon](/?path=/docs/components-icon--summary-docs)
+
+When an icon or image carries meaning, write its alt text as part of the copy. Don't leave it for whoever builds the
+screen to fill in.
+
+- Describe the image's function or meaning in context, not what it looks like. For a linked icon, say what the link
+  does. In EDS, an informative `Icon` takes `purpose="informative"` and the alt text goes in its `title`.
+- Mark decorative images and icons, the ones that add nothing beyond the visible text, as decorative, so they're
+  hidden from screen readers. In EDS, that's `purpose="decorative"` on `Icon`.
+- For form fields with a visible label, don't add an `aria-label`. It overrides the visible label for screen reader
+  users, and the two drift apart silently (see
+  [Form fields and placeholders](/?path=/docs/documentation-content-guidelines-3-component-patterns--summary-docs#form-fields-and-placeholders)).
+
+## Color-only status
+
+Pair color with text or an icon whenever the status matters to the task. A red border on a form field comes with error
+text, not on its own. Purely decorative or low-stakes color doesn't need this, but default toward pairing.
+
+## Naming
+
+For features and in-product things people create or return to (saved views, workspaces, custom fields), and anything
+else with a name that appears repeatedly in the UI:
+
+1. **Use title case and treat the name as a proper noun everywhere:** in navigation, body copy, empty states, and
+   errors. A name that's capitalized in one place and lowercase in another reads as two different things. The one
+   exception is a product name followed by a generic word in a page title, such as "Acme Reports dashboard," where the
+   generic word stays lowercase (see
+   [Page titles](/?path=/docs/documentation-content-guidelines-4-page-structure--summary-docs#page-titles)).
+2. **Check a new name against the product's terminology first.** Don't introduce "Views" as a feature name if "view"
+   already means something else in the product.
+3. **Flag likely collisions,** including near-misses, and suggest a more distinct name. The designer or product
+   manager makes the final call, but shouldn't find out about the collision after the copy ships.
+4. **Don't use one word for two things on the same screen,** including generic action words. If a dialog's body says
+   "This will cancel your pending request," its dismiss button can't be "Cancel." Use "Keep request."
+
+## Dark patterns
+
+Never write copy that pushes someone toward a choice through guilt, confusion, or lopsided framing, even when asked
+to. Dark patterns often show up only in how one screen relates to the next, so check whole flows, not just single
+strings.
+
+- **Confirmshaming:** a decline option worded to guilt people ("No thanks, I don't want to save money"). Write the
+  neutral version: "No thanks."
+- **Default-framed consent:** copy that implies opting in is already the default, or frames declining as the unusual
+  choice. Present both choices with equal neutrality.
+- **Weighted opt-out:** a clear accept action paired with a vague or minimized decline ("Upgrade now" next to a faint,
+  unlabeled "later"). Both options say clearly what they do.
+
+When a request asks for one of these, write the neutral, honest version instead and say why.
