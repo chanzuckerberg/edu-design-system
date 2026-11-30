@@ -1,8 +1,8 @@
 {
-  "builtAt": 1793988713925,
+  "builtAt": 1795998368201,
   "assets": [
     {
-      "name": "assets/iframe-K9c6xECX.js",
+      "name": "assets/iframe-DzfJ1IxU.js",
       "size": 45
     },
     {
@@ -10,95 +10,95 @@
       "size": 27773
     },
     {
-      "name": "assets/Accordion-C8Ds4PcO.js",
+      "name": "assets/Accordion-L-_gmvSa.js",
       "size": 17524
     },
     {
-      "name": "assets/Accordion.stories-DpbYR-YR.js",
-      "size": 17090
+      "name": "assets/Accordion.stories-PudHNjDw.js",
+      "size": 17254
     },
     {
-      "name": "assets/AppFooter.stories-ChnyPQ1Z.js",
-      "size": 9916
+      "name": "assets/AppFooter.stories-vUFWUZEm.js",
+      "size": 10618
     },
     {
-      "name": "assets/AppHeader.stories-1DUQJwqG.js",
-      "size": 35146
+      "name": "assets/AppHeader.stories-D3oMKH9Z.js",
+      "size": 35863
     },
     {
-      "name": "assets/AppNotification.stories-vGXu-kA7.js",
-      "size": 11017
+      "name": "assets/AppNotification.stories-COKu8Pqe.js",
+      "size": 11088
     },
     {
-      "name": "assets/Avatar-BY1u6Om0.js",
-      "size": 2585
+      "name": "assets/Avatar-CA2NJ7r6.js",
+      "size": 2586
     },
     {
-      "name": "assets/Avatar.stories-BTTAus6i.js",
-      "size": 11390
+      "name": "assets/Avatar.stories-DLppcrIz.js",
+      "size": 11541
     },
     {
-      "name": "assets/Breadcrumbs.stories-BxWCv1le.js",
-      "size": 12593
+      "name": "assets/Breadcrumbs.stories-BMeagEp2.js",
+      "size": 12769
     },
     {
-      "name": "assets/Button-DbzocW5C.js",
+      "name": "assets/Button-Cm_Ctvog.js",
       "size": 9554
     },
     {
-      "name": "assets/Button.stories-B7Us0QAn.js",
-      "size": 14750
+      "name": "assets/Button.stories-O3o_AfDD.js",
+      "size": 14902
     },
     {
       "name": "assets/ButtonGroup-idF4k8g9.js",
       "size": 2415
     },
     {
-      "name": "assets/ButtonGroup.stories-DaoaJWf2.js",
-      "size": 4119
+      "name": "assets/ButtonGroup.stories-CZODRxPX.js",
+      "size": 4270
     },
     {
-      "name": "assets/Card-6i57GNj5.js",
+      "name": "assets/Card-CKDACP4K.js",
       "size": 13589
     },
     {
-      "name": "assets/Card.stories-CHzSmasb.js",
-      "size": 16566
+      "name": "assets/Card.stories-DxjuY4_w.js",
+      "size": 16717
     },
     {
-      "name": "assets/Checkbox-X774VUUQ.js",
+      "name": "assets/Checkbox-zkw1Xunn.js",
       "size": 5898
     },
     {
-      "name": "assets/Checkbox.stories-D1rSLUAL.js",
-      "size": 4477
+      "name": "assets/Checkbox.stories-CtH3MW6-.js",
+      "size": 4628
     },
     {
-      "name": "assets/CodeBlock-B6VHMnOd.js",
-      "size": 757814
+      "name": "assets/CodeBlock-NmzCyxwM.js",
+      "size": 758595
     },
     {
-      "name": "assets/CodeBlock.stories-DhKIAJ4O.js",
-      "size": 7649
+      "name": "assets/CodeBlock.stories-D29yTMFc.js",
+      "size": 8547
     },
     {
-      "name": "assets/CodeGuidelines-DNwvrjyg.js",
+      "name": "assets/CodeGuidelines-DLT_BNS-.js",
       "size": 48235
     },
     {
-      "name": "assets/Color-6AOWCN3U-CZCc0YR5.js",
+      "name": "assets/Color-6AOWCN3U-DjHvIexA.js",
       "size": 30394
     },
     {
-      "name": "assets/Combobox.stories-TDQJmggw.js",
-      "size": 108547
+      "name": "assets/Combobox.stories-B4Lhsdm7.js",
+      "size": 108703
     },
     {
-      "name": "assets/ComponentTokens.stories-CRzA5i8x.js",
+      "name": "assets/ComponentTokens.stories-B4LanBQI.js",
       "size": 3937
     },
     {
-      "name": "assets/Components-tKGZD_uP.js",
+      "name": "assets/Components-CymlBpTs.js",
       "size": 4591
     },
     {
@@ -106,55 +106,55 @@
       "size": 3762
     },
     {
-      "name": "assets/Counter.stories-BUZPeawk.js",
-      "size": 6043
+      "name": "assets/Counter.stories-Dh8CwjWQ.js",
+      "size": 6194
     },
     {
-      "name": "assets/DataTable-dnquMaES.js",
+      "name": "assets/DataTable-Bu92W-B3.js",
       "size": 77349
     },
     {
-      "name": "assets/DataTable.stories-BtJAUuSf.js",
-      "size": 36433
+      "name": "assets/DataTable.stories-lO4ppi1N.js",
+      "size": 37810
     },
     {
-      "name": "assets/Dialog.stories-C72VzWyK.js",
-      "size": 8540
+      "name": "assets/Dialog.stories-Dprr0Ikd.js",
+      "size": 8651
     },
     {
-      "name": "assets/DocsRenderer-JROSPFPF-D6xbv8sP.js",
+      "name": "assets/DocsRenderer-JROSPFPF-DCyeM5tN.js",
       "size": 1893
     },
     {
-      "name": "assets/EDSAndStorybook-CGp_Q9Wb.js",
-      "size": 3540
+      "name": "assets/EDSAndStorybook-DkBEWJ7G.js",
+      "size": 12953
     },
     {
       "name": "assets/FieldLabel-DNEJwhal.js",
       "size": 3108
     },
     {
-      "name": "assets/FieldLabel.stories-DAc_6sOY.js",
-      "size": 2142
+      "name": "assets/FieldLabel.stories-DtW1_WwU.js",
+      "size": 2293
     },
     {
-      "name": "assets/FieldNote-CfaSDTyh.js",
+      "name": "assets/FieldNote-BAohHXri.js",
       "size": 5049
     },
     {
-      "name": "assets/FieldNote.stories-Ee3-js1c.js",
-      "size": 3955
+      "name": "assets/FieldNote.stories-DN4HSDhT.js",
+      "size": 4107
     },
     {
-      "name": "assets/Fieldset.stories-CyMw3FLL.js",
-      "size": 18846
+      "name": "assets/Fieldset.stories-CfVeiFb8.js",
+      "size": 18998
     },
     {
       "name": "assets/FpoBlock-Dkmup5h-.js",
       "size": 3831
     },
     {
-      "name": "assets/GettingStarted-DYmogknG.js",
+      "name": "assets/GettingStarted-BoibxHTA.js",
       "size": 7239
     },
     {
@@ -162,88 +162,88 @@
       "size": 5155
     },
     {
-      "name": "assets/Heading.stories-Tb8hzfmF.js",
-      "size": 6348
+      "name": "assets/Heading.stories-Bg5wHrH2.js",
+      "size": 6500
     },
     {
       "name": "assets/Hr-CaNRN8hF.js",
       "size": 2280
     },
     {
-      "name": "assets/Hr.stories-ChEtyv3c.js",
-      "size": 635
+      "name": "assets/Hr.stories-Cq_Kca4-.js",
+      "size": 786
     },
     {
-      "name": "assets/Icon-D3XhXtt9.js",
-      "size": 108303
+      "name": "assets/Icon-w8ZrJIHv.js",
+      "size": 108301
     },
     {
-      "name": "assets/Icon.stories-B0eAwUAJ.js",
-      "size": 7811
+      "name": "assets/Icon.stories-D1RJRs-t.js",
+      "size": 7963
     },
     {
-      "name": "assets/IconProvider-5iUAjgU2.js",
+      "name": "assets/IconProvider-B21XM39p.js",
       "size": 3866
     },
     {
-      "name": "assets/IconProvider.stories-EPQ3W5pK.js",
-      "size": 3702
+      "name": "assets/IconProvider.stories-NxSFn3Mc.js",
+      "size": 3854
     },
     {
-      "name": "assets/IconSlot-Bgafg7Wg.js",
+      "name": "assets/IconSlot-Bkuxwu3o.js",
       "size": 3039
     },
     {
-      "name": "assets/Icons-DzXZH3of.js",
+      "name": "assets/Icons-DVgzkuLB.js",
       "size": 5708
     },
     {
-      "name": "assets/InlineNotification-BFbz9mJf.js",
+      "name": "assets/InlineNotification-CHzKQBA7.js",
       "size": 5104
     },
     {
-      "name": "assets/InlineNotification.stories-41YGDpBc.js",
-      "size": 3867
+      "name": "assets/InlineNotification.stories-5ii8_A5g.js",
+      "size": 4018
     },
     {
-      "name": "assets/Input-DNibWEwo.js",
+      "name": "assets/Input-Djakl09b.js",
       "size": 1250
     },
     {
-      "name": "assets/InputChip-CRSUKUUR.js",
+      "name": "assets/InputChip-CNsLPiiE.js",
       "size": 4382
     },
     {
-      "name": "assets/InputChip.stories-BdFC0Mx1.js",
-      "size": 2919
+      "name": "assets/InputChip.stories-DVMbTsef.js",
+      "size": 3071
     },
     {
-      "name": "assets/InputField-B8UQHt8m.js",
+      "name": "assets/InputField-CCSAyehS.js",
       "size": 9445
     },
     {
-      "name": "assets/InputField.stories-T4CXElWh.js",
-      "size": 18935
+      "name": "assets/InputField.stories-DZHR5Q4h.js",
+      "size": 19087
     },
     {
       "name": "assets/Label-DxQjrLcC.js",
       "size": 3464
     },
     {
-      "name": "assets/Label.stories-CBLhIc3b.js",
-      "size": 1387
+      "name": "assets/Label.stories-CdQGUUCK.js",
+      "size": 1539
     },
     {
-      "name": "assets/Layout-B_BU6Jlz.js",
+      "name": "assets/Layout-CkY-drcM.js",
       "size": 4871
     },
     {
-      "name": "assets/Link-BMYx4lAD.js",
+      "name": "assets/Link-DkggVAfv.js",
       "size": 7803
     },
     {
-      "name": "assets/Link.stories-Dz_Um0Pq.js",
-      "size": 16532
+      "name": "assets/Link.stories-5RqRdIev.js",
+      "size": 16722
     },
     {
       "name": "assets/List-_fgwo47V.js",
@@ -254,120 +254,120 @@
       "size": 4806
     },
     {
-      "name": "assets/LoadingIndicator.stories-iy2OLVRF.js",
-      "size": 1851
+      "name": "assets/LoadingIndicator.stories-CblzJxnH.js",
+      "size": 2002
     },
     {
-      "name": "assets/Markdown.stories-BHDnGwG-.js",
-      "size": 61290
+      "name": "assets/Markdown.stories-Ctz4wisl.js",
+      "size": 61446
     },
     {
-      "name": "assets/Menu-BPfrKsZ4.js",
+      "name": "assets/Menu-Cb4T1rVX.js",
       "size": 32375
     },
     {
-      "name": "assets/Menu.stories-BP9sJqUW.js",
-      "size": 11975
+      "name": "assets/Menu.stories-3LLkLDed.js",
+      "size": 12127
     },
     {
-      "name": "assets/Modal-C71UT-ez.js",
+      "name": "assets/Modal-BeZWoCdr.js",
       "size": 47217
     },
     {
-      "name": "assets/Modal.stories-BsY9ViXc.js",
-      "size": 33765
+      "name": "assets/Modal.stories-CFlGI1xy.js",
+      "size": 34233
     },
     {
       "name": "assets/NumberIcon-C5bcgkkz.js",
       "size": 4159
     },
     {
-      "name": "assets/NumberIcon.stories-xjXxIz62.js",
-      "size": 4923
+      "name": "assets/NumberIcon.stories-BaLclA92.js",
+      "size": 5074
     },
     {
-      "name": "assets/OrderedList.stories-DuvHjhAt.js",
-      "size": 2688
+      "name": "assets/OrderedList.stories-145hTJID.js",
+      "size": 2844
     },
     {
-      "name": "assets/PageNotification.stories-Zytjjs-D.js",
-      "size": 12012
+      "name": "assets/PageNotification.stories-De7pWyid.js",
+      "size": 12164
     },
     {
-      "name": "assets/Popover.stories-C8vnoYB8.js",
-      "size": 30736
+      "name": "assets/Popover.stories-Duw3gR1K.js",
+      "size": 30996
     },
     {
-      "name": "assets/PopoverContainer-DfbaAutc.js",
+      "name": "assets/PopoverContainer-DAA5Lv9l.js",
       "size": 3374
     },
     {
-      "name": "assets/PopoverContainer.stories-ExKTvoP-.js",
-      "size": 1982
+      "name": "assets/PopoverContainer.stories-oqQSEwcl.js",
+      "size": 2134
     },
     {
-      "name": "assets/PopoverListItem-CpOlZ_Td.js",
+      "name": "assets/PopoverListItem-Dl_-YqcF.js",
       "size": 6607
     },
     {
-      "name": "assets/PopoverListItem.stories-CVXG3wWq.js",
-      "size": 8471
+      "name": "assets/PopoverListItem.stories-BVZo7ueM.js",
+      "size": 8623
     },
     {
-      "name": "assets/PrimitiveTokens.stories--G3Rkwsn.js",
+      "name": "assets/PrimitiveTokens.stories-DaN5HDrh.js",
       "size": 10114
     },
     {
-      "name": "assets/ProgressBar.stories-CmxYyIgo.js",
-      "size": 15195
+      "name": "assets/ProgressBar.stories-D8vQqzTx.js",
+      "size": 15347
     },
     {
       "name": "assets/Radio-N62i4Qt3.js",
       "size": 10020
     },
     {
-      "name": "assets/Radio.stories-CeZB4y4f.js",
-      "size": 3779
+      "name": "assets/Radio.stories-B-TnlYOG.js",
+      "size": 3931
     },
     {
-      "name": "assets/ReleaseChangelog-D65KeLcT.js",
-      "size": 238807
+      "name": "assets/ReleaseChangelog-BqVlVblg.js",
+      "size": 240172
     },
     {
       "name": "assets/ScrollWrapper-B-DgUPWB.js",
       "size": 2565
     },
     {
-      "name": "assets/ScrollWrapper.stories-7eByvX9w.js",
-      "size": 5754
+      "name": "assets/ScrollWrapper.stories-DwCVM-88.js",
+      "size": 5656
     },
     {
-      "name": "assets/Select.stories-CJBawkt_.js",
-      "size": 74968
+      "name": "assets/Select.stories-D4SQaGLI.js",
+      "size": 75124
     },
     {
-      "name": "assets/SelectionChip.stories-Dwt0FNbb.js",
-      "size": 8405
+      "name": "assets/SelectionChip.stories-oWEBzpml.js",
+      "size": 8557
     },
     {
-      "name": "assets/SemanticTokens.stories-BKLTcRu3.js",
+      "name": "assets/SemanticTokens.stories-DqJIVRtw.js",
       "size": 7173
     },
     {
-      "name": "assets/Skeleton.stories-DzBp-RmG.js",
-      "size": 9056
+      "name": "assets/Skeleton.stories-EunTLefD.js",
+      "size": 9127
     },
     {
-      "name": "assets/TabGroup.stories-Cao4C1Kb.js",
-      "size": 34939
+      "name": "assets/TabGroup.stories-BMuWnOjY.js",
+      "size": 35010
     },
     {
-      "name": "assets/Tag-RU8C1kPH.js",
+      "name": "assets/Tag-CrELmpwI.js",
       "size": 4906
     },
     {
-      "name": "assets/Tag.stories-Q4ZRszF-.js",
-      "size": 2633
+      "name": "assets/Tag.stories-CXJoGEDC.js",
+      "size": 2843
     },
     {
       "name": "assets/Text-_oSiCe49.js",
@@ -378,56 +378,56 @@
       "size": 2272
     },
     {
-      "name": "assets/Text.stories-HuBDXf9r.js",
-      "size": 5186
+      "name": "assets/Text.stories-DdWOgmaF.js",
+      "size": 5338
     },
     {
-      "name": "assets/TextareaField.stories-BmZqLWAe.js",
-      "size": 15675
+      "name": "assets/TextareaField.stories-Djs90kJm.js",
+      "size": 15827
     },
     {
-      "name": "assets/Theming-8IwXbMnt.js",
-      "size": 19498
+      "name": "assets/Theming-DzMwk3aa.js",
+      "size": 19628
     },
     {
-      "name": "assets/ToastNotification.stories-L516bMjm.js",
-      "size": 12358
+      "name": "assets/ToastNotification.stories-oMzvmb9f.js",
+      "size": 12509
     },
     {
-      "name": "assets/Toggle.stories-CaNQ8SX0.js",
-      "size": 15371
+      "name": "assets/Toggle.stories-CPIB-q0f.js",
+      "size": 15645
     },
     {
-      "name": "assets/TokenList-zEMfefL1.js",
-      "size": 56522
+      "name": "assets/TokenList-fPOTXBwY.js",
+      "size": 59871
     },
     {
-      "name": "assets/Tokens-B9PJ71cZ.js",
+      "name": "assets/Tokens-IgFmj1vs.js",
       "size": 12071
     },
     {
-      "name": "assets/Tooltip-va3iEhBA.js",
+      "name": "assets/Tooltip-BXjfoaHK.js",
       "size": 14500
     },
     {
-      "name": "assets/Tooltip.stories-DOri7ur2.js",
-      "size": 6836
+      "name": "assets/Tooltip.stories-CMOSc7ZI.js",
+      "size": 7317
     },
     {
-      "name": "assets/Typography-Ap1MH0zn.js",
+      "name": "assets/Typography-D6um0Czs.js",
       "size": 6047
     },
     {
-      "name": "assets/UnorderedList.stories-3n8ZwBGB.js",
-      "size": 3738
+      "name": "assets/UnorderedList.stories-CrrdSfhz.js",
+      "size": 3889
     },
     {
-      "name": "assets/UsingVisualizationColors-QTdvTs9T.js",
-      "size": 35722
+      "name": "assets/UsingVisualizationColors-DTbtJfR7.js",
+      "size": 38967
     },
     {
-      "name": "assets/VisualPageIndicator.stories-CHsy8UGK.js",
-      "size": 4898
+      "name": "assets/VisualPageIndicator.stories-BTnqyoei.js",
+      "size": 5050
     },
     {
       "name": "assets/WithTooltip-CDUNV5IS-CjXLT_T4.js",
@@ -442,12 +442,12 @@
       "size": 1279
     },
     {
-      "name": "assets/axe-m9Xo9tnc.js",
-      "size": 541367
+      "name": "assets/axe-Cir5quUF.js",
+      "size": 541357
     },
     {
-      "name": "assets/blocks-BjY7-UTM.js",
-      "size": 247365
+      "name": "assets/blocks-DTr90iPW.js",
+      "size": 247373
     },
     {
       "name": "assets/chunk-242VQQM5-DgLL3Sdg.js",
@@ -478,8 +478,8 @@
       "size": 469
     },
     {
-      "name": "assets/components-BsUhU0fV.js",
-      "size": 553012
+      "name": "assets/components-SJ3JX4jy.js",
+      "size": 552901
     },
     {
       "name": "assets/debounce-DA6qvWlo.js",
@@ -494,7 +494,7 @@
       "size": 9104
     },
     {
-      "name": "assets/element-movement-CpheWpjz.js",
+      "name": "assets/element-movement-C7rqcyPV.js",
       "size": 3175
     },
     {
@@ -502,8 +502,8 @@
       "size": 30050
     },
     {
-      "name": "assets/floating-ui.react-QB-TigeA.js",
-      "size": 50924
+      "name": "assets/floating-ui.react-DWj_Pmmc.js",
+      "size": 50920
     },
     {
       "name": "assets/form-fields-C4QvbWFa.js",
@@ -526,8 +526,8 @@
       "size": 689
     },
     {
-      "name": "assets/iframe-P4Dbp05h.js",
-      "size": 1367083
+      "name": "assets/iframe-BA9O93Nj.js",
+      "size": 1371136
     },
     {
       "name": "assets/isChromatic-kEXqBFHh.js",
@@ -562,6 +562,10 @@
       "size": 28759
     },
     {
+      "name": "assets/modes-Ct0L9w7r.js",
+      "size": 326
+    },
+    {
       "name": "assets/open-closed-CYvi6hWK.js",
       "size": 3109
     },
@@ -570,8 +574,8 @@
       "size": 16752
     },
     {
-      "name": "assets/preload-helper-2GovK0wV.js",
-      "size": 1644
+      "name": "assets/preload-helper-Dt5pTa-y.js",
+      "size": 1740
     },
     {
       "name": "assets/react-18-0P2fFZ9a.js",
@@ -622,8 +626,8 @@
       "size": 1098
     },
     {
-      "name": "assets/use-resolve-button-type-CuVdq4si.js",
-      "size": 11609
+      "name": "assets/use-resolve-button-type-BVvibzPb.js",
+      "size": 11606
     },
     {
       "name": "assets/use-server-handoff-complete-DNZJid5h.js",
@@ -654,16 +658,16 @@
       "size": 2782
     },
     {
-      "name": "assets/AppHeader-CiAfCjSH.css",
-      "size": 13552
+      "name": "assets/AppHeader-DBdGTVPB.css",
+      "size": 13544
     },
     {
       "name": "assets/AppNotification-zMZllOyC.css",
       "size": 1572
     },
     {
-      "name": "assets/Avatar-B0mvY36V.css",
-      "size": 3656
+      "name": "assets/Avatar-Cp3RTALe.css",
+      "size": 3676
     },
     {
       "name": "assets/Breadcrumbs-B-Lb4nbm.css",
@@ -678,16 +682,16 @@
       "size": 444
     },
     {
-      "name": "assets/Card-BjTomuGE.css",
-      "size": 5789
+      "name": "assets/Card-OYOnwdW5.css",
+      "size": 5996
     },
     {
       "name": "assets/Checkbox-CGGRrnbI.css",
       "size": 7462
     },
     {
-      "name": "assets/CodeBlock-BAHSTKWO.css",
-      "size": 768
+      "name": "assets/CodeBlock-DW-3wCjc.css",
+      "size": 844
     },
     {
       "name": "assets/Combobox-Bfz8BSsV.css",
@@ -698,8 +702,8 @@
       "size": 351
     },
     {
-      "name": "assets/DataTable-DX617sUY.css",
-      "size": 10525
+      "name": "assets/DataTable-Dsvx9v2L.css",
+      "size": 12720
     },
     {
       "name": "assets/FieldLabel-BUqk15kN.css",
@@ -730,8 +734,8 @@
       "size": 2294
     },
     {
-      "name": "assets/Input-tHgYh-OM.css",
-      "size": 2140
+      "name": "assets/Input-WnB06Mzr.css",
+      "size": 3356
     },
     {
       "name": "assets/InputChip-BEuX8_N-.css",
@@ -766,8 +770,8 @@
       "size": 158
     },
     {
-      "name": "assets/Modal-B-XHsorx.css",
-      "size": 8132
+      "name": "assets/Modal-DW5T_RHv.css",
+      "size": 8759
     },
     {
       "name": "assets/NumberIcon-iF9OSIyJ.css",
@@ -782,8 +786,8 @@
       "size": 65
     },
     {
-      "name": "assets/PopoverContainer-DDtcGw7e.css",
-      "size": 1096
+      "name": "assets/PopoverContainer-CXMqa0bF.css",
+      "size": 1532
     },
     {
       "name": "assets/PopoverListItem-D7oQHJ8T.css",
@@ -826,32 +830,32 @@
       "size": 11464
     },
     {
-      "name": "assets/TextareaField-CJoyy74B.css",
-      "size": 3546
+      "name": "assets/TextareaField-amI6DHoK.css",
+      "size": 4762
     },
     {
-      "name": "assets/ToastNotification-CUixiHJI.css",
-      "size": 1516
+      "name": "assets/ToastNotification-BEsBBstg.css",
+      "size": 1723
     },
     {
-      "name": "assets/Toggle-C23pI6Rk.css",
-      "size": 3506
+      "name": "assets/Toggle-DSzaXuTP.css",
+      "size": 3494
     },
     {
       "name": "assets/TokenList-BfgUkU_F.css",
       "size": 446
     },
     {
-      "name": "assets/Tooltip-DIEwW3_C.css",
-      "size": 3031
+      "name": "assets/Tooltip-CkEHm13B.css",
+      "size": 3467
     },
     {
       "name": "assets/VisualPageIndicator-CNx1eS8E.css",
       "size": 849
     },
     {
-      "name": "assets/iframe-DA40Y7Al.css",
-      "size": 57533
+      "name": "assets/iframe-C-I3CHB-.css",
+      "size": 66065
     }
   ],
   "chunks": [
@@ -860,7 +864,7 @@
       "entry": true,
       "initial": true,
       "files": [
-        "assets/iframe-K9c6xECX.js"
+        "assets/iframe-DzfJ1IxU.js"
       ],
       "names": [
         "iframe"
@@ -882,7 +886,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Accordion-C8Ds4PcO.js"
+        "assets/Accordion-L-_gmvSa.js"
       ],
       "names": [
         "Accordion"
@@ -893,7 +897,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Accordion.stories-DpbYR-YR.js"
+        "assets/Accordion.stories-PudHNjDw.js"
       ],
       "names": [
         "Accordion.stories"
@@ -904,7 +908,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/AppFooter.stories-ChnyPQ1Z.js"
+        "assets/AppFooter.stories-vUFWUZEm.js"
       ],
       "names": [
         "AppFooter.stories"
@@ -915,7 +919,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/AppHeader.stories-1DUQJwqG.js"
+        "assets/AppHeader.stories-D3oMKH9Z.js"
       ],
       "names": [
         "AppHeader.stories"
@@ -926,7 +930,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/AppNotification.stories-vGXu-kA7.js"
+        "assets/AppNotification.stories-COKu8Pqe.js"
       ],
       "names": [
         "AppNotification.stories"
@@ -937,7 +941,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Avatar-BY1u6Om0.js"
+        "assets/Avatar-CA2NJ7r6.js"
       ],
       "names": [
         "Avatar"
@@ -948,7 +952,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Avatar.stories-BTTAus6i.js"
+        "assets/Avatar.stories-DLppcrIz.js"
       ],
       "names": [
         "Avatar.stories"
@@ -959,7 +963,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Breadcrumbs.stories-BxWCv1le.js"
+        "assets/Breadcrumbs.stories-BMeagEp2.js"
       ],
       "names": [
         "Breadcrumbs.stories"
@@ -970,7 +974,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Button-DbzocW5C.js"
+        "assets/Button-Cm_Ctvog.js"
       ],
       "names": [
         "Button"
@@ -981,7 +985,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Button.stories-B7Us0QAn.js"
+        "assets/Button.stories-O3o_AfDD.js"
       ],
       "names": [
         "Button.stories"
@@ -1003,7 +1007,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/ButtonGroup.stories-DaoaJWf2.js"
+        "assets/ButtonGroup.stories-CZODRxPX.js"
       ],
       "names": [
         "ButtonGroup.stories"
@@ -1014,7 +1018,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Card-6i57GNj5.js"
+        "assets/Card-CKDACP4K.js"
       ],
       "names": [
         "Card"
@@ -1025,7 +1029,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Card.stories-CHzSmasb.js"
+        "assets/Card.stories-DxjuY4_w.js"
       ],
       "names": [
         "Card.stories"
@@ -1036,7 +1040,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Checkbox-X774VUUQ.js"
+        "assets/Checkbox-zkw1Xunn.js"
       ],
       "names": [
         "Checkbox"
@@ -1047,7 +1051,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Checkbox.stories-D1rSLUAL.js"
+        "assets/Checkbox.stories-CtH3MW6-.js"
       ],
       "names": [
         "Checkbox.stories"
@@ -1058,7 +1062,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/CodeBlock-B6VHMnOd.js"
+        "assets/CodeBlock-NmzCyxwM.js"
       ],
       "names": [
         "CodeBlock"
@@ -1069,7 +1073,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/CodeBlock.stories-DhKIAJ4O.js"
+        "assets/CodeBlock.stories-D29yTMFc.js"
       ],
       "names": [
         "CodeBlock.stories"
@@ -1080,7 +1084,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/CodeGuidelines-DNwvrjyg.js"
+        "assets/CodeGuidelines-DLT_BNS-.js"
       ],
       "names": [
         "CodeGuidelines"
@@ -1091,7 +1095,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Color-6AOWCN3U-CZCc0YR5.js"
+        "assets/Color-6AOWCN3U-DjHvIexA.js"
       ],
       "names": [
         "Color-6AOWCN3U"
@@ -1102,7 +1106,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Combobox.stories-TDQJmggw.js"
+        "assets/Combobox.stories-B4Lhsdm7.js"
       ],
       "names": [
         "Combobox.stories"
@@ -1113,7 +1117,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/ComponentTokens.stories-CRzA5i8x.js"
+        "assets/ComponentTokens.stories-B4LanBQI.js"
       ],
       "names": [
         "ComponentTokens.stories"
@@ -1124,7 +1128,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Components-tKGZD_uP.js"
+        "assets/Components-CymlBpTs.js"
       ],
       "names": [
         "Components"
@@ -1146,7 +1150,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Counter.stories-BUZPeawk.js"
+        "assets/Counter.stories-Dh8CwjWQ.js"
       ],
       "names": [
         "Counter.stories"
@@ -1157,7 +1161,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/DataTable-dnquMaES.js"
+        "assets/DataTable-Bu92W-B3.js"
       ],
       "names": [
         "DataTable"
@@ -1168,7 +1172,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/DataTable.stories-BtJAUuSf.js"
+        "assets/DataTable.stories-lO4ppi1N.js"
       ],
       "names": [
         "DataTable.stories"
@@ -1179,7 +1183,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Dialog.stories-C72VzWyK.js"
+        "assets/Dialog.stories-Dprr0Ikd.js"
       ],
       "names": [
         "Dialog.stories"
@@ -1190,7 +1194,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/DocsRenderer-JROSPFPF-D6xbv8sP.js"
+        "assets/DocsRenderer-JROSPFPF-DCyeM5tN.js"
       ],
       "names": [
         "DocsRenderer-JROSPFPF"
@@ -1201,7 +1205,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/EDSAndStorybook-CGp_Q9Wb.js"
+        "assets/EDSAndStorybook-DkBEWJ7G.js"
       ],
       "names": [
         "EDSAndStorybook"
@@ -1223,7 +1227,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/FieldLabel.stories-DAc_6sOY.js"
+        "assets/FieldLabel.stories-DtW1_WwU.js"
       ],
       "names": [
         "FieldLabel.stories"
@@ -1234,7 +1238,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/FieldNote-CfaSDTyh.js"
+        "assets/FieldNote-BAohHXri.js"
       ],
       "names": [
         "FieldNote"
@@ -1245,7 +1249,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/FieldNote.stories-Ee3-js1c.js"
+        "assets/FieldNote.stories-DN4HSDhT.js"
       ],
       "names": [
         "FieldNote.stories"
@@ -1256,7 +1260,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Fieldset.stories-CyMw3FLL.js"
+        "assets/Fieldset.stories-CfVeiFb8.js"
       ],
       "names": [
         "Fieldset.stories"
@@ -1278,7 +1282,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/GettingStarted-DYmogknG.js"
+        "assets/GettingStarted-BoibxHTA.js"
       ],
       "names": [
         "GettingStarted"
@@ -1300,7 +1304,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Heading.stories-Tb8hzfmF.js"
+        "assets/Heading.stories-Bg5wHrH2.js"
       ],
       "names": [
         "Heading.stories"
@@ -1322,7 +1326,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Hr.stories-ChEtyv3c.js"
+        "assets/Hr.stories-Cq_Kca4-.js"
       ],
       "names": [
         "Hr.stories"
@@ -1333,7 +1337,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Icon-D3XhXtt9.js"
+        "assets/Icon-w8ZrJIHv.js"
       ],
       "names": [
         "Icon"
@@ -1344,7 +1348,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Icon.stories-B0eAwUAJ.js"
+        "assets/Icon.stories-D1RJRs-t.js"
       ],
       "names": [
         "Icon.stories"
@@ -1355,7 +1359,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/IconProvider-5iUAjgU2.js"
+        "assets/IconProvider-B21XM39p.js"
       ],
       "names": [
         "IconProvider"
@@ -1366,7 +1370,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/IconProvider.stories-EPQ3W5pK.js"
+        "assets/IconProvider.stories-NxSFn3Mc.js"
       ],
       "names": [
         "IconProvider.stories"
@@ -1377,7 +1381,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/IconSlot-Bgafg7Wg.js"
+        "assets/IconSlot-Bkuxwu3o.js"
       ],
       "names": [
         "IconSlot"
@@ -1388,7 +1392,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Icons-DzXZH3of.js"
+        "assets/Icons-DVgzkuLB.js"
       ],
       "names": [
         "Icons"
@@ -1399,7 +1403,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/InlineNotification-BFbz9mJf.js"
+        "assets/InlineNotification-CHzKQBA7.js"
       ],
       "names": [
         "InlineNotification"
@@ -1410,7 +1414,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/InlineNotification.stories-41YGDpBc.js"
+        "assets/InlineNotification.stories-5ii8_A5g.js"
       ],
       "names": [
         "InlineNotification.stories"
@@ -1421,7 +1425,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Input-DNibWEwo.js"
+        "assets/Input-Djakl09b.js"
       ],
       "names": [
         "Input"
@@ -1432,7 +1436,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/InputChip-CRSUKUUR.js"
+        "assets/InputChip-CNsLPiiE.js"
       ],
       "names": [
         "InputChip"
@@ -1443,7 +1447,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/InputChip.stories-BdFC0Mx1.js"
+        "assets/InputChip.stories-DVMbTsef.js"
       ],
       "names": [
         "InputChip.stories"
@@ -1454,7 +1458,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/InputField-B8UQHt8m.js"
+        "assets/InputField-CCSAyehS.js"
       ],
       "names": [
         "InputField"
@@ -1465,7 +1469,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/InputField.stories-T4CXElWh.js"
+        "assets/InputField.stories-DZHR5Q4h.js"
       ],
       "names": [
         "InputField.stories"
@@ -1487,7 +1491,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Label.stories-CBLhIc3b.js"
+        "assets/Label.stories-CdQGUUCK.js"
       ],
       "names": [
         "Label.stories"
@@ -1498,7 +1502,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Layout-B_BU6Jlz.js"
+        "assets/Layout-CkY-drcM.js"
       ],
       "names": [
         "Layout"
@@ -1509,7 +1513,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Link-BMYx4lAD.js"
+        "assets/Link-DkggVAfv.js"
       ],
       "names": [
         "Link"
@@ -1520,7 +1524,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Link.stories-Dz_Um0Pq.js"
+        "assets/Link.stories-5RqRdIev.js"
       ],
       "names": [
         "Link.stories"
@@ -1553,7 +1557,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/LoadingIndicator.stories-iy2OLVRF.js"
+        "assets/LoadingIndicator.stories-CblzJxnH.js"
       ],
       "names": [
         "LoadingIndicator.stories"
@@ -1564,7 +1568,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Markdown.stories-BHDnGwG-.js"
+        "assets/Markdown.stories-Ctz4wisl.js"
       ],
       "names": [
         "Markdown.stories"
@@ -1575,7 +1579,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Menu-BPfrKsZ4.js"
+        "assets/Menu-Cb4T1rVX.js"
       ],
       "names": [
         "Menu"
@@ -1586,7 +1590,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Menu.stories-BP9sJqUW.js"
+        "assets/Menu.stories-3LLkLDed.js"
       ],
       "names": [
         "Menu.stories"
@@ -1597,7 +1601,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Modal-C71UT-ez.js"
+        "assets/Modal-BeZWoCdr.js"
       ],
       "names": [
         "Modal"
@@ -1608,7 +1612,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Modal.stories-BsY9ViXc.js"
+        "assets/Modal.stories-CFlGI1xy.js"
       ],
       "names": [
         "Modal.stories"
@@ -1630,7 +1634,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/NumberIcon.stories-xjXxIz62.js"
+        "assets/NumberIcon.stories-BaLclA92.js"
       ],
       "names": [
         "NumberIcon.stories"
@@ -1641,7 +1645,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/OrderedList.stories-DuvHjhAt.js"
+        "assets/OrderedList.stories-145hTJID.js"
       ],
       "names": [
         "OrderedList.stories"
@@ -1652,7 +1656,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/PageNotification.stories-Zytjjs-D.js"
+        "assets/PageNotification.stories-De7pWyid.js"
       ],
       "names": [
         "PageNotification.stories"
@@ -1663,7 +1667,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Popover.stories-C8vnoYB8.js"
+        "assets/Popover.stories-Duw3gR1K.js"
       ],
       "names": [
         "Popover.stories"
@@ -1674,7 +1678,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/PopoverContainer-DfbaAutc.js"
+        "assets/PopoverContainer-DAA5Lv9l.js"
       ],
       "names": [
         "PopoverContainer"
@@ -1685,7 +1689,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/PopoverContainer.stories-ExKTvoP-.js"
+        "assets/PopoverContainer.stories-oqQSEwcl.js"
       ],
       "names": [
         "PopoverContainer.stories"
@@ -1696,7 +1700,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/PopoverListItem-CpOlZ_Td.js"
+        "assets/PopoverListItem-Dl_-YqcF.js"
       ],
       "names": [
         "PopoverListItem"
@@ -1707,7 +1711,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/PopoverListItem.stories-CVXG3wWq.js"
+        "assets/PopoverListItem.stories-BVZo7ueM.js"
       ],
       "names": [
         "PopoverListItem.stories"
@@ -1718,7 +1722,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/PrimitiveTokens.stories--G3Rkwsn.js"
+        "assets/PrimitiveTokens.stories-DaN5HDrh.js"
       ],
       "names": [
         "PrimitiveTokens.stories"
@@ -1729,7 +1733,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/ProgressBar.stories-CmxYyIgo.js"
+        "assets/ProgressBar.stories-D8vQqzTx.js"
       ],
       "names": [
         "ProgressBar.stories"
@@ -1751,7 +1755,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Radio.stories-CeZB4y4f.js"
+        "assets/Radio.stories-B-TnlYOG.js"
       ],
       "names": [
         "Radio.stories"
@@ -1762,7 +1766,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/ReleaseChangelog-D65KeLcT.js"
+        "assets/ReleaseChangelog-BqVlVblg.js"
       ],
       "names": [
         "ReleaseChangelog"
@@ -1784,7 +1788,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/ScrollWrapper.stories-7eByvX9w.js"
+        "assets/ScrollWrapper.stories-DwCVM-88.js"
       ],
       "names": [
         "ScrollWrapper.stories"
@@ -1795,7 +1799,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Select.stories-CJBawkt_.js"
+        "assets/Select.stories-D4SQaGLI.js"
       ],
       "names": [
         "Select.stories"
@@ -1806,7 +1810,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/SelectionChip.stories-Dwt0FNbb.js"
+        "assets/SelectionChip.stories-oWEBzpml.js"
       ],
       "names": [
         "SelectionChip.stories"
@@ -1817,7 +1821,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/SemanticTokens.stories-BKLTcRu3.js"
+        "assets/SemanticTokens.stories-DqJIVRtw.js"
       ],
       "names": [
         "SemanticTokens.stories"
@@ -1828,7 +1832,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Skeleton.stories-DzBp-RmG.js"
+        "assets/Skeleton.stories-EunTLefD.js"
       ],
       "names": [
         "Skeleton.stories"
@@ -1839,7 +1843,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/TabGroup.stories-Cao4C1Kb.js"
+        "assets/TabGroup.stories-BMuWnOjY.js"
       ],
       "names": [
         "TabGroup.stories"
@@ -1850,7 +1854,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Tag-RU8C1kPH.js"
+        "assets/Tag-CrELmpwI.js"
       ],
       "names": [
         "Tag"
@@ -1861,7 +1865,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Tag.stories-Q4ZRszF-.js"
+        "assets/Tag.stories-CXJoGEDC.js"
       ],
       "names": [
         "Tag.stories"
@@ -1894,7 +1898,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Text.stories-HuBDXf9r.js"
+        "assets/Text.stories-DdWOgmaF.js"
       ],
       "names": [
         "Text.stories"
@@ -1905,7 +1909,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/TextareaField.stories-BmZqLWAe.js"
+        "assets/TextareaField.stories-Djs90kJm.js"
       ],
       "names": [
         "TextareaField.stories"
@@ -1916,7 +1920,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Theming-8IwXbMnt.js"
+        "assets/Theming-DzMwk3aa.js"
       ],
       "names": [
         "Theming"
@@ -1927,7 +1931,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/ToastNotification.stories-L516bMjm.js"
+        "assets/ToastNotification.stories-oMzvmb9f.js"
       ],
       "names": [
         "ToastNotification.stories"
@@ -1938,7 +1942,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Toggle.stories-CaNQ8SX0.js"
+        "assets/Toggle.stories-CPIB-q0f.js"
       ],
       "names": [
         "Toggle.stories"
@@ -1949,7 +1953,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/TokenList-zEMfefL1.js"
+        "assets/TokenList-fPOTXBwY.js"
       ],
       "names": [
         "TokenList"
@@ -1960,7 +1964,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Tokens-B9PJ71cZ.js"
+        "assets/Tokens-IgFmj1vs.js"
       ],
       "names": [
         "Tokens"
@@ -1971,7 +1975,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Tooltip-va3iEhBA.js"
+        "assets/Tooltip-BXjfoaHK.js"
       ],
       "names": [
         "Tooltip"
@@ -1982,7 +1986,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Tooltip.stories-DOri7ur2.js"
+        "assets/Tooltip.stories-CMOSc7ZI.js"
       ],
       "names": [
         "Tooltip.stories"
@@ -1993,7 +1997,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/Typography-Ap1MH0zn.js"
+        "assets/Typography-D6um0Czs.js"
       ],
       "names": [
         "Typography"
@@ -2004,7 +2008,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/UnorderedList.stories-3n8ZwBGB.js"
+        "assets/UnorderedList.stories-CrrdSfhz.js"
       ],
       "names": [
         "UnorderedList.stories"
@@ -2015,7 +2019,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/UsingVisualizationColors-QTdvTs9T.js"
+        "assets/UsingVisualizationColors-DTbtJfR7.js"
       ],
       "names": [
         "UsingVisualizationColors"
@@ -2026,7 +2030,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/VisualPageIndicator.stories-CHsy8UGK.js"
+        "assets/VisualPageIndicator.stories-BTnqyoei.js"
       ],
       "names": [
         "VisualPageIndicator.stories"
@@ -2070,7 +2074,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/axe-m9Xo9tnc.js"
+        "assets/axe-Cir5quUF.js"
       ],
       "names": [
         "axe"
@@ -2081,7 +2085,7 @@
       "entry": false,
       "initial": true,
       "files": [
-        "assets/blocks-BjY7-UTM.js"
+        "assets/blocks-DTr90iPW.js"
       ],
       "names": [
         "blocks"
@@ -2169,7 +2173,7 @@
       "entry": false,
       "initial": true,
       "files": [
-        "assets/components-BsUhU0fV.js"
+        "assets/components-SJ3JX4jy.js"
       ],
       "names": [
         "components"
@@ -2213,7 +2217,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/element-movement-CpheWpjz.js"
+        "assets/element-movement-C7rqcyPV.js"
       ],
       "names": [
         "element-movement"
@@ -2235,7 +2239,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/floating-ui.react-QB-TigeA.js"
+        "assets/floating-ui.react-DWj_Pmmc.js"
       ],
       "names": [
         "floating-ui.react"
@@ -2301,7 +2305,7 @@
       "entry": false,
       "initial": true,
       "files": [
-        "assets/iframe-P4Dbp05h.js"
+        "assets/iframe-BA9O93Nj.js"
       ],
       "names": [
         "iframe"
@@ -2396,6 +2400,17 @@
       ]
     },
     {
+      "id": "4221f88",
+      "entry": false,
+      "initial": false,
+      "files": [
+        "assets/modes-Ct0L9w7r.js"
+      ],
+      "names": [
+        "modes"
+      ]
+    },
+    {
       "id": "bfd66dc",
       "entry": false,
       "initial": false,
@@ -2422,7 +2437,7 @@
       "entry": false,
       "initial": true,
       "files": [
-        "assets/preload-helper-2GovK0wV.js"
+        "assets/preload-helper-Dt5pTa-y.js"
       ],
       "names": [
         "preload-helper"
@@ -2565,7 +2580,7 @@
       "entry": false,
       "initial": false,
       "files": [
-        "assets/use-resolve-button-type-CuVdq4si.js"
+        "assets/use-resolve-button-type-BVvibzPb.js"
       ],
       "names": [
         "use-resolve-button-type"
@@ -2665,7 +2680,7 @@
     },
     {
       "name": "./src/components/Accordion/Accordion.stories.tsx",
-      "size": 22752,
+      "size": 22910,
       "chunks": [
         "e5901ab"
       ]
@@ -2686,7 +2701,7 @@
     },
     {
       "name": "./src/components/AppFooter/AppFooter.stories.tsx",
-      "size": 5724,
+      "size": 6503,
       "chunks": [
         "a216a33"
       ]
@@ -2707,7 +2722,7 @@
     },
     {
       "name": "./src/components/AppHeader/AppHeader.stories.tsx",
-      "size": 23787,
+      "size": 24714,
       "chunks": [
         "edefde1"
       ]
@@ -2728,14 +2743,14 @@
     },
     {
       "name": "./src/components/AppNotification/AppNotification.stories.tsx",
-      "size": 8325,
+      "size": 8379,
       "chunks": [
         "e0e5b04"
       ]
     },
     {
       "name": "./src/components/Avatar/Avatar.module.css",
-      "size": 942,
+      "size": 943,
       "chunks": [
         "3dce87f"
       ]
@@ -2749,7 +2764,7 @@
     },
     {
       "name": "./src/components/Avatar/Avatar.stories.tsx",
-      "size": 15075,
+      "size": 15215,
       "chunks": [
         "04c3f59"
       ]
@@ -2770,7 +2785,7 @@
     },
     {
       "name": "./src/components/Breadcrumbs/Breadcrumbs.stories.tsx",
-      "size": 10604,
+      "size": 10759,
       "chunks": [
         "1f1e356"
       ]
@@ -2791,7 +2806,7 @@
     },
     {
       "name": "./src/components/Button/Button.stories.tsx",
-      "size": 21027,
+      "size": 21174,
       "chunks": [
         "61ab1c8"
       ]
@@ -2812,7 +2827,7 @@
     },
     {
       "name": "./src/components/ButtonGroup/ButtonGroup.stories.tsx",
-      "size": 6178,
+      "size": 6318,
       "chunks": [
         "9612955"
       ]
@@ -2833,7 +2848,7 @@
     },
     {
       "name": "./src/components/Card/Card.stories.tsx",
-      "size": 24066,
+      "size": 24206,
       "chunks": [
         "5cc7ad0"
       ]
@@ -2854,7 +2869,7 @@
     },
     {
       "name": "./src/components/Checkbox/Checkbox.stories.tsx",
-      "size": 6434,
+      "size": 6574,
       "chunks": [
         "aa53aba"
       ]
@@ -6221,7 +6236,7 @@
     },
     {
       "name": "./src/components/CodeBlock/theme.ts",
-      "size": 1989,
+      "size": 2666,
       "chunks": [
         "dbf9da2"
       ]
@@ -6235,14 +6250,14 @@
     },
     {
       "name": "./src/components/CodeBlock/CodeBlock.tsx",
-      "size": 5864,
+      "size": 5969,
       "chunks": [
         "dbf9da2"
       ]
     },
     {
       "name": "./src/components/CodeBlock/CodeBlock.stories.tsx",
-      "size": 9604,
+      "size": 10771,
       "chunks": [
         "b70f452"
       ]
@@ -6326,7 +6341,7 @@
     },
     {
       "name": "./src/components/Combobox/Combobox.stories.tsx",
-      "size": 49540,
+      "size": 49682,
       "chunks": [
         "2cd79e4"
       ]
@@ -6431,7 +6446,7 @@
     },
     {
       "name": "./src/components/Counter/Counter.stories.tsx",
-      "size": 8511,
+      "size": 8651,
       "chunks": [
         "6e2f643"
       ]
@@ -6466,14 +6481,14 @@
     },
     {
       "name": "./src/components/DataTable/DataTable.stories.tsx",
-      "size": 50779,
+      "size": 52547,
       "chunks": [
         "1493d5f"
       ]
     },
     {
       "name": "./src/components/Dialog/Dialog.stories.tsx",
-      "size": 11986,
+      "size": 12098,
       "chunks": [
         "f3c8665"
       ]
@@ -6501,7 +6516,7 @@
     },
     {
       "name": "./src/documentation/Docs/Guidelines/EDSAndStorybook.mdx",
-      "size": 4998,
+      "size": 19245,
       "chunks": [
         "fb31c51"
       ]
@@ -6522,7 +6537,7 @@
     },
     {
       "name": "./src/components/FieldLabel/FieldLabel.stories.ts",
-      "size": 2917,
+      "size": 3057,
       "chunks": [
         "1013ef2"
       ]
@@ -6543,7 +6558,7 @@
     },
     {
       "name": "./src/components/FieldNote/FieldNote.stories.tsx",
-      "size": 5313,
+      "size": 5463,
       "chunks": [
         "771529d"
       ]
@@ -6564,7 +6579,7 @@
     },
     {
       "name": "./src/components/Fieldset/Fieldset.stories.tsx",
-      "size": 14734,
+      "size": 14884,
       "chunks": [
         "0d7db9b"
       ]
@@ -6592,7 +6607,7 @@
     },
     {
       "name": "./src/components/Heading/Heading.stories.tsx",
-      "size": 8862,
+      "size": 9009,
       "chunks": [
         "3ba4cdd"
       ]
@@ -6613,7 +6628,7 @@
     },
     {
       "name": "./src/components/Hr/Hr.stories.ts",
-      "size": 833,
+      "size": 973,
       "chunks": [
         "c582345"
       ]
@@ -6634,7 +6649,7 @@
     },
     {
       "name": "./src/components/Icon/Icon.tsx",
-      "size": 11831,
+      "size": 11827,
       "chunks": [
         "9765da4"
       ]
@@ -6655,7 +6670,7 @@
     },
     {
       "name": "./src/components/Icon/Icon.stories.tsx",
-      "size": 9522,
+      "size": 9664,
       "chunks": [
         "b9218fc"
       ]
@@ -6669,7 +6684,7 @@
     },
     {
       "name": "./src/components/Icon/IconProvider.stories.tsx",
-      "size": 4873,
+      "size": 5020,
       "chunks": [
         "4cad55c"
       ]
@@ -6704,7 +6719,7 @@
     },
     {
       "name": "./src/components/InlineNotification/InlineNotification.stories.tsx",
-      "size": 5276,
+      "size": 5416,
       "chunks": [
         "71e9621"
       ]
@@ -6739,7 +6754,7 @@
     },
     {
       "name": "./src/components/InputChip/InputChip.stories.tsx",
-      "size": 3948,
+      "size": 4098,
       "chunks": [
         "a439ee1"
       ]
@@ -6760,7 +6775,7 @@
     },
     {
       "name": "./src/components/InputField/InputField.stories.tsx",
-      "size": 25158,
+      "size": 25308,
       "chunks": [
         "5e32be2"
       ]
@@ -6781,7 +6796,7 @@
     },
     {
       "name": "./src/components/Label/Label.stories.tsx",
-      "size": 1856,
+      "size": 2003,
       "chunks": [
         "d98c539"
       ]
@@ -6809,7 +6824,7 @@
     },
     {
       "name": "./src/components/Link/Link.stories.tsx",
-      "size": 22410,
+      "size": 22589,
       "chunks": [
         "486881d"
       ]
@@ -6844,7 +6859,7 @@
     },
     {
       "name": "./src/components/LoadingIndicator/LoadingIndicator.stories.ts",
-      "size": 2700,
+      "size": 2840,
       "chunks": [
         "2eb8899"
       ]
@@ -7264,7 +7279,7 @@
     },
     {
       "name": "./src/components/Markdown/Markdown.stories.ts",
-      "size": 13565,
+      "size": 13712,
       "chunks": [
         "3bdbf8f"
       ]
@@ -7306,7 +7321,7 @@
     },
     {
       "name": "./src/components/Menu/Menu.stories.tsx",
-      "size": 17289,
+      "size": 17436,
       "chunks": [
         "7421b22"
       ]
@@ -7369,7 +7384,7 @@
     },
     {
       "name": "./src/components/Modal/Modal.stories.tsx",
-      "size": 44840,
+      "size": 45286,
       "chunks": [
         "244c79d"
       ]
@@ -7390,14 +7405,14 @@
     },
     {
       "name": "./src/components/NumberIcon/NumberIcon.stories.tsx",
-      "size": 7359,
+      "size": 7499,
       "chunks": [
         "4a6326d"
       ]
     },
     {
       "name": "./src/components/List/OrderedList.stories.tsx",
-      "size": 4074,
+      "size": 4214,
       "chunks": [
         "2054927"
       ]
@@ -7418,7 +7433,7 @@
     },
     {
       "name": "./src/components/PageNotification/PageNotification.stories.tsx",
-      "size": 8519,
+      "size": 8670,
       "chunks": [
         "7eff590"
       ]
@@ -7460,7 +7475,7 @@
     },
     {
       "name": "./src/components/Popover/Popover.stories.tsx",
-      "size": 8793,
+      "size": 9085,
       "chunks": [
         "315e4de"
       ]
@@ -7481,7 +7496,7 @@
     },
     {
       "name": "./src/components/PopoverContainer/PopoverContainer.stories.tsx",
-      "size": 2847,
+      "size": 3019,
       "chunks": [
         "f003b9c"
       ]
@@ -7502,7 +7517,7 @@
     },
     {
       "name": "./src/components/PopoverListItem/PopoverListItem.stories.tsx",
-      "size": 11895,
+      "size": 12050,
       "chunks": [
         "9c18125"
       ]
@@ -7530,7 +7545,7 @@
     },
     {
       "name": "./src/components/ProgressBar/ProgressBar.stories.tsx",
-      "size": 10957,
+      "size": 11108,
       "chunks": [
         "4229412"
       ]
@@ -7551,14 +7566,14 @@
     },
     {
       "name": "./src/components/Radio/Radio.stories.tsx",
-      "size": 5403,
+      "size": 5555,
       "chunks": [
         "0df4d7a"
       ]
     },
     {
       "name": "./CHANGELOG.md?raw",
-      "size": 240840,
+      "size": 242218,
       "chunks": [
         "7434e8f"
       ]
@@ -7586,7 +7601,7 @@
     },
     {
       "name": "./src/components/ScrollWrapper/ScrollWrapper.stories.tsx",
-      "size": 8022,
+      "size": 7846,
       "chunks": [
         "ee0c224"
       ]
@@ -7628,7 +7643,7 @@
     },
     {
       "name": "./src/components/Select/Select.stories.tsx",
-      "size": 44432,
+      "size": 44592,
       "chunks": [
         "5b0c7ef"
       ]
@@ -7649,7 +7664,7 @@
     },
     {
       "name": "./src/components/SelectionChip/SelectionChip.stories.tsx",
-      "size": 5284,
+      "size": 5431,
       "chunks": [
         "2d3faed"
       ]
@@ -7677,7 +7692,7 @@
     },
     {
       "name": "./src/components/Skeleton/Skeleton.stories.tsx",
-      "size": 2741,
+      "size": 2795,
       "chunks": [
         "d194246"
       ]
@@ -7719,7 +7734,7 @@
     },
     {
       "name": "./src/components/TabGroup/TabGroup.stories.tsx",
-      "size": 31575,
+      "size": 31656,
       "chunks": [
         "da664f5"
       ]
@@ -7740,7 +7755,7 @@
     },
     {
       "name": "./src/components/Tag/Tag.stories.tsx",
-      "size": 3795,
+      "size": 4042,
       "chunks": [
         "a1b56f2"
       ]
@@ -7768,7 +7783,7 @@
     },
     {
       "name": "./src/components/Text/Text.stories.tsx",
-      "size": 6866,
+      "size": 7013,
       "chunks": [
         "546fdbd"
       ]
@@ -7789,14 +7804,14 @@
     },
     {
       "name": "./src/components/TextareaField/TextareaField.stories.tsx",
-      "size": 11512,
+      "size": 11662,
       "chunks": [
         "a6f4d3c"
       ]
     },
     {
       "name": "./src/documentation/Docs/Guidelines/Theming.mdx",
-      "size": 28257,
+      "size": 28387,
       "chunks": [
         "850641b"
       ]
@@ -7817,7 +7832,7 @@
     },
     {
       "name": "./src/components/ToastNotification/ToastNotification.stories.tsx",
-      "size": 9301,
+      "size": 9441,
       "chunks": [
         "8fd4d33"
       ]
@@ -7852,21 +7867,21 @@
     },
     {
       "name": "./src/components/Toggle/Toggle.stories.tsx",
-      "size": 3277,
+      "size": 3534,
       "chunks": [
         "d237261"
       ]
     },
     {
       "name": "./src/storyUtils/data/token-descriptions.json",
-      "size": 26825,
+      "size": 27735,
       "chunks": [
         "2482355"
       ]
     },
     {
       "name": "./src/storyUtils/data/tokens.json",
-      "size": 25864,
+      "size": 28498,
       "chunks": [
         "2482355"
       ]
@@ -7915,7 +7930,7 @@
     },
     {
       "name": "./src/components/Tooltip/Tooltip.stories.tsx",
-      "size": 9425,
+      "size": 10065,
       "chunks": [
         "83ca18b"
       ]
@@ -7929,14 +7944,14 @@
     },
     {
       "name": "./src/components/List/UnorderedList.stories.tsx",
-      "size": 5575,
+      "size": 5715,
       "chunks": [
         "30d3adb"
       ]
     },
     {
       "name": "./src/documentation/Docs/Guidelines/UsingVisualizationColors.mdx",
-      "size": 50468,
+      "size": 55551,
       "chunks": [
         "8ad86d6"
       ]
@@ -7957,7 +7972,7 @@
     },
     {
       "name": "./src/components/VisualPageIndicator/VisualPageIndicator.stories.ts",
-      "size": 1702,
+      "size": 1852,
       "chunks": [
         "86691c8"
       ]
@@ -9084,7 +9099,7 @@
     },
     {
       "name": "./node_modules/@storybook/react/dist/_browser-chunks/chunk-DDIRQRCA.js",
-      "size": 493,
+      "size": 496,
       "chunks": [
         "d92c3d8"
       ]
@@ -9357,21 +9372,35 @@
     },
     {
       "name": "./node_modules/@storybook/addon-themes/dist/index.js",
-      "size": 2233,
+      "size": 2248,
       "chunks": [
         "d92c3d8"
       ]
     },
     {
       "name": "./src/tokens-dist/ts/colors.ts",
-      "size": 59732,
+      "size": 67806,
+      "chunks": [
+        "d92c3d8"
+      ]
+    },
+    {
+      "name": "./src/tokens-dist/ts/colors-dark.ts",
+      "size": 876,
       "chunks": [
         "d92c3d8"
       ]
     },
     {
       "name": "./.storybook/Theme.ts",
-      "size": 1282,
+      "size": 2101,
+      "chunks": [
+        "d92c3d8"
+      ]
+    },
+    {
+      "name": "./.storybook/DocsContainer.tsx",
+      "size": 1441,
       "chunks": [
         "d92c3d8"
       ]
@@ -9385,7 +9414,7 @@
     },
     {
       "name": "./.storybook/preview.tsx",
-      "size": 2463,
+      "size": 2537,
       "chunks": [
         "d92c3d8"
       ]
@@ -9563,6 +9592,13 @@
       "size": 58038,
       "chunks": [
         "119f4f1"
+      ]
+    },
+    {
+      "name": "./src/util/modes.ts",
+      "size": 449,
+      "chunks": [
+        "4221f88"
       ]
     },
     {
@@ -9763,7 +9799,7 @@
     },
     {
       "name": "./vite/preload-helper.js",
-      "size": 3328,
+      "size": 3558,
       "chunks": [
         "33630d3"
       ]

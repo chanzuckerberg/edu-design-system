@@ -620,13 +620,13 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">3/55 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">10/55 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">4/55 without API description</a><a class="filter-pill err" data-k="story-errors" href="#filter-story-errors">31/519 story errors</a><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">84/519 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">11 docs ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">3/55 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">10/55 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">4/55 without API description</a><a class="filter-pill err" data-k="story-errors" href="#filter-story-errors">31/526 story errors</a><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">84/526 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">11 docs ok</a></div>
   </div>
 </header>
 <main>
   <div class="wrap">
     <div class="note err" style="margin-bottom: 16px;">
-              <strong>Performance warning:</strong> <code>react-docgen-typescript</code> took <strong>12.1s</strong> to generate the manifest. This delay applies every time the manifest is used by an agent. Consider switching to the faster <code>react-docgen</code> in your <code>main.ts</code>:
+              <strong>Performance warning:</strong> <code>react-docgen-typescript</code> took <strong>11.6s</strong> to generate the manifest. This delay applies every time the manifest is used by an agent. Consider switching to the faster <code>react-docgen</code> in your <code>main.ts</code>:
               <pre><code>typescript: {
   reactDocgen: 'react-docgen',
 }</code></pre>
@@ -1128,7 +1128,7 @@ Here it becomes a doubled chevron. It still rotates when the row opens.</div>
       <div class="badges">
         <label for="c-1-components-appfooter-props" class="badge ok as-toggle">7 prop types</label>
         
-        <label for="c-1-components-appfooter-stories" class="badge ok as-toggle">8 stories</label>
+        <label for="c-1-components-appfooter-stories" class="badge ok as-toggle">9 stories</label>
         
         
       </div>
@@ -1252,6 +1252,39 @@ title: ReactNode</code></pre>
               
               
               <pre><code>const Default = () =&gt; &lt;AppFooter
+    title={&lt;div className=&quot;fpo h-[40px] w-[176px]&quot;&gt;Logo goes here&lt;/div&gt;}
+    navItems={[
+      {
+        type: &#39;link&#39;,
+        name: &#39;Support&#39;,
+        href: &#39;#support&#39;,
+      },
+      {
+        type: &#39;link&#39;,
+        name: &#39;Terms of Use&#39;,
+        href: &#39;#tos&#39;,
+      },
+      {
+        type: &#39;link&#39;,
+        name: &#39;Privacy Policy&#39;,
+        href: &#39;#privacy&#39;,
+      },
+      {
+        type: &#39;link&#39;,
+        name: &#39;Community Guidelines&#39;,
+        href: &#39;#guidelines&#39;,
+      },
+    ]} /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Responsive</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Responsive = () =&gt; &lt;AppFooter
     title={&lt;div className=&quot;fpo h-[40px] w-[176px]&quot;&gt;Logo goes here&lt;/div&gt;}
     navItems={[
       {
@@ -1492,6 +1525,9 @@ title: ReactNode</code></pre>
               <div class="hint">Each emphasis sets its own colors, and `--app-footer__bg` / `--app-footer__fg` override those
 for either one. Pass them through the `style` prop.
 
+Wrap each value in `light-dark()` so the override follows the color mode, the same way the
+emphasis defaults do. Here the two colors swap places in dark mode.
+
 Reach for a theme token in real usage. The literal colors here are only to make the point
 unmistakable: neither emphasis uses them, so the footer below is colored by the override
 rather than by its emphasis.</div>
@@ -1521,8 +1557,8 @@ rather than by its emphasis.</div>
     ]}
     copyright=&quot;Copyright © 2026&quot;
     style={{
-      &#39;--app-footer__bg&#39;: &#39;rebeccapurple&#39;,
-      &#39;--app-footer__fg&#39;: &#39;papayawhip&#39;,
+      &#39;--app-footer__bg&#39;: &#39;light-dark(rebeccapurple, papayawhip)&#39;,
+      &#39;--app-footer__fg&#39;: &#39;light-dark(papayawhip, rebeccapurple)&#39;,
     }} /&gt;;</code></pre>
               
             </div>
@@ -1548,7 +1584,7 @@ rather than by its emphasis.</div>
       <div class="badges">
         <label for="c-2-components-appheader-props" class="badge ok as-toggle">9 prop types</label>
         
-        <label for="c-2-components-appheader-stories" class="badge ok as-toggle">15 stories</label>
+        <label for="c-2-components-appheader-stories" class="badge ok as-toggle">16 stories</label>
         
         
       </div>
@@ -1671,6 +1707,175 @@ title: ReactNode</code></pre>
 
 Use the `meta:` object in the nav item object to pass in additional information.</div>
               <pre><code>const Default = () =&gt; &lt;AppHeader
+    title=&quot;Bodies of water&quot;
+    subTitle=&quot;They&#39;re cool!&quot;
+    onButtonClick={(ev, navItem) =&gt; {
+      console.log(&#39;button clicked&#39;, ev, navItem);
+    }}
+    onLinkClick={(ev, navItem) =&gt; {
+      console.log(&#39;link clicked&#39;, ev, navItem);
+    }}
+    navGroups={[
+      {
+        name: &#39;lakes&#39;,
+        navItems: [
+          {
+            name: &#39;Lakes&#39;,
+            type: &#39;tree&#39;,
+            meta: {
+              name: &#39;track-value&#39;,
+              value: 3,
+            },
+            navItems: [
+              {
+                name: &#39;Lake Superior&#39;,
+                type: &#39;link&#39;,
+                href: &#39;https://example.org&#39;,
+                isCurrent: true,
+              },
+              {
+                name: &#39;Lake Tahoe&#39;,
+                type: &#39;link&#39;,
+                href: &#39;https://example.org&#39;,
+              },
+              {
+                name: &#39;Crater Lake&#39;,
+                type: &#39;link&#39;,
+                href: &#39;https://example.org&#39;,
+              },
+            ],
+          },
+          {
+            name: &#39;Oceans&#39;,
+            type: &#39;tree&#39;,
+            navItems: [
+              {
+                name: &#39;Pacific Ocean&#39;,
+                type: &#39;link&#39;,
+                href: &#39;https://example.org&#39;,
+              },
+              {
+                name: &#39;Atlantic Ocean&#39;,
+                type: &#39;link&#39;,
+                href: &#39;https://example.org&#39;,
+              },
+              {
+                name: &#39;Arctic Ocean&#39;,
+                type: &#39;link&#39;,
+                href: &#39;https://example.org&#39;,
+              },
+            ],
+          },
+          {
+            name: &#39;Rivers&#39;,
+            type: &#39;tree&#39;,
+            navItems: [
+              {
+                name: &#39;Nile River&#39;,
+                type: &#39;link&#39;,
+                href: &#39;https://example.org&#39;,
+              },
+              {
+                name: &#39;Amazon River&#39;,
+                type: &#39;link&#39;,
+                href: &#39;https://example.org&#39;,
+              },
+              {
+                name: &#39;Danube River&#39;,
+                type: &#39;link&#39;,
+                href: &#39;https://example.org&#39;,
+              },
+            ],
+          },
+        ],
+      },
+      {
+        name: &#39;group-2&#39;,
+        navItems: [
+          {
+            name: &#39;Documentation&#39;,
+            type: &#39;link&#39;,
+            isExternal: true,
+            href: &#39;https://example.org&#39;,
+          },
+          {
+            name: &#39;GitHub&#39;,
+            type: &#39;link&#39;,
+            isExternal: true,
+            href: &#39;https://example.org&#39;,
+          },
+          {
+            type: &#39;separator&#39;,
+            name: &#39;line-0&#39;,
+          },
+          {
+            name: &#39;Profile&#39;,
+            type: &#39;menu&#39;,
+            leadingContent: &#39;avatar&#39;,
+            user: { fullName: &#39;Lorem Ipsum&#39; },
+            subLabel: &#39;sublabel&#39;,
+            navItems: [
+              {
+                type: &#39;button&#39;,
+                leadingContent: &#39;avatar&#39;,
+                name: &#39;Lorem Ipsum, Inc.&#39;,
+                user: { fullName: &#39;Lorem Ipsum&#39; },
+                trailingContent: &#39;check&#39;,
+                shouldClose: false,
+              },
+              {
+                type: &#39;button&#39;,
+                leadingContent: &#39;avatar&#39;,
+                name: &#39;Unknown Organization&#39;,
+                shouldClose: false,
+              },
+              {
+                type: &#39;button&#39;,
+                leadingContent: &#39;add-encircled&#39;,
+                name: &#39;New organization&#39;,
+              },
+              {
+                type: &#39;separator&#39;,
+                name: &#39;line-0&#39;,
+              },
+              {
+                type: &#39;button&#39;,
+                name: &#39;Settings&#39;,
+              },
+              {
+                name: &#39;About Us&#39;,
+                type: &#39;link&#39;,
+                href: &#39;http://example.org&#39;,
+                isExternal: true,
+              },
+              {
+                type: &#39;link&#39;,
+                name: &#39;Sign Out&#39;,
+                href: &#39;https://example.org/#logout&#39;,
+              },
+              {
+                type: &#39;separator&#39;,
+                name: &#39;line&#39;,
+              },
+              {
+                type: &#39;caption&#39;,
+                name: &#39;© 2025 Your Company Name. All rights reserved.&#39;,
+              },
+            ],
+          },
+        ],
+      },
+    ]} /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Responsive</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Responsive = () =&gt; &lt;AppHeader
     title=&quot;Bodies of water&quot;
     subTitle=&quot;They&#39;re cool!&quot;
     onButtonClick={(ev, navItem) =&gt; {
@@ -4072,13 +4277,13 @@ variant?: &quot;default&quot; | &quot;inverse&quot; = default</code></pre>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  128 |     },
-  129 |   },
-&gt; 130 |   render: WithControls.render,
+  130 |     },
+  131 |   },
+&gt; 132 |   render: WithControls.render,
       |           ^^^^^^^^^^^^^^^^^^^
-  131 | };
-  132 |
-  133 | export const InverseWithDismissAndControls: Story = {</code></pre>
+  133 | };
+  134 |
+  135 | export const InverseWithDismissAndControls: Story = {</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -4091,13 +4296,13 @@ variant?: &quot;default&quot; | &quot;inverse&quot; = default</code></pre>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  138 |     },
-  139 |   },
-&gt; 140 |   render: InverseVariant.render,
+  140 |     },
+  141 |   },
+&gt; 142 |   render: InverseVariant.render,
       |           ^^^^^^^^^^^^^^^^^^^^^
-  141 | };
-  142 |
-  143 | /**</code></pre>
+  143 | };
+  144 |
+  145 | /**</code></pre>
             </div>
           
           
@@ -4929,13 +5134,13 @@ variant?: &quot;critical&quot; | &quot;default&quot; | &quot;inverse&quot; | &qu
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  91 |     isDisabled: true,
-  92 |   },
-&gt; 93 |   render: DefaultRanks.render,
-     |           ^^^^^^^^^^^^^^^^^^^
-  94 | };
-  95 |
-  96 | /**</code></pre>
+   95 |     isDisabled: true,
+   96 |   },
+&gt;  97 |   render: DefaultRanks.render,
+      |           ^^^^^^^^^^^^^^^^^^^
+   98 | };
+   99 |
+  100 | /**</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -4948,13 +5153,13 @@ variant?: &quot;critical&quot; | &quot;default&quot; | &quot;inverse&quot; | &qu
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  102 |     disabled: true,
-  103 |   },
-&gt; 104 |   render: DefaultRanks.render,
+  106 |     disabled: true,
+  107 |   },
+&gt; 108 |   render: DefaultRanks.render,
       |           ^^^^^^^^^^^^^^^^^^^
-  105 | };
-  106 |
-  107 | /**</code></pre>
+  109 | };
+  110 |
+  111 | /**</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -4967,13 +5172,13 @@ variant?: &quot;critical&quot; | &quot;default&quot; | &quot;inverse&quot; | &qu
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  123 |     variant: &#39;critical&#39;,
-  124 |   },
-&gt; 125 |   render: DefaultRanks.render,
+  127 |     variant: &#39;critical&#39;,
+  128 |   },
+&gt; 129 |   render: DefaultRanks.render,
       |           ^^^^^^^^^^^^^^^^^^^
-  126 | };
-  127 |
-  128 | /**</code></pre>
+  130 | };
+  131 |
+  132 | /**</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -4986,13 +5191,13 @@ variant?: &quot;critical&quot; | &quot;default&quot; | &quot;inverse&quot; | &qu
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  134 |     variant: &#39;neutral&#39;,
-  135 |   },
-&gt; 136 |   render: DefaultRanks.render,
+  138 |     variant: &#39;neutral&#39;,
+  139 |   },
+&gt; 140 |   render: DefaultRanks.render,
       |           ^^^^^^^^^^^^^^^^^^^
-  137 | };
-  138 |
-  139 | /**</code></pre>
+  141 | };
+  142 |
+  143 | /**</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -5005,13 +5210,13 @@ variant?: &quot;critical&quot; | &quot;default&quot; | &quot;inverse&quot; | &qu
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  145 |     variant: &#39;inverse&#39;,
-  146 |   },
-&gt; 147 |   render: DefaultRanks.render,
+  149 |     variant: &#39;inverse&#39;,
+  150 |   },
+&gt; 151 |   render: DefaultRanks.render,
       |           ^^^^^^^^^^^^^^^^^^^
-  148 |   globals: {
-  149 |     backgrounds: {
-  150 |       value: &#39;background-utility-default-high-emphasis&#39;,</code></pre>
+  152 |   globals: {
+  153 |     backgrounds: {
+  154 |       value: &#39;background-utility-default-high-emphasis&#39;,</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -5024,13 +5229,13 @@ variant?: &quot;critical&quot; | &quot;default&quot; | &quot;inverse&quot; | &qu
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  162 |     isDisabled: true,
-  163 |   },
-&gt; 164 |   render: DefaultRanks.render,
+  166 |     isDisabled: true,
+  167 |   },
+&gt; 168 |   render: DefaultRanks.render,
       |           ^^^^^^^^^^^^^^^^^^^
-  165 |   globals: {
-  166 |     backgrounds: {
-  167 |       value: &#39;background-utility-default-high-emphasis&#39;,</code></pre>
+  169 |   globals: {
+  170 |     backgrounds: {
+  171 |       value: &#39;background-utility-default-high-emphasis&#39;,</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -5043,13 +5248,13 @@ variant?: &quot;critical&quot; | &quot;default&quot; | &quot;inverse&quot; | &qu
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  203 |     iconLayout: &#39;left&#39;,
-  204 |   },
-&gt; 205 |   render: Sizes.render,
+  207 |     iconLayout: &#39;left&#39;,
+  208 |   },
+&gt; 209 |   render: Sizes.render,
       |           ^^^^^^^^^^^^
-  206 | };
-  207 |
-  208 | /**</code></pre>
+  210 | };
+  211 |
+  212 | /**</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -5062,13 +5267,13 @@ variant?: &quot;critical&quot; | &quot;default&quot; | &quot;inverse&quot; | &qu
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  215 |     iconLayout: &#39;right&#39;,
-  216 |   },
-&gt; 217 |   render: Sizes.render,
+  219 |     iconLayout: &#39;right&#39;,
+  220 |   },
+&gt; 221 |   render: Sizes.render,
       |           ^^^^^^^^^^^^
-  218 | };
-  219 |
-  220 | /**</code></pre>
+  222 | };
+  223 |
+  224 | /**</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -5081,13 +5286,13 @@ variant?: &quot;critical&quot; | &quot;default&quot; | &quot;inverse&quot; | &qu
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  227 |     iconLayout: &#39;icon-only&#39;,
-  228 |   },
-&gt; 229 |   render: Sizes.render,
+  231 |     iconLayout: &#39;icon-only&#39;,
+  232 |   },
+&gt; 233 |   render: Sizes.render,
       |           ^^^^^^^^^^^^
-  230 | };
-  231 |
-  232 | /**</code></pre>
+  234 | };
+  235 |
+  236 | /**</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -5100,13 +5305,13 @@ variant?: &quot;critical&quot; | &quot;default&quot; | &quot;inverse&quot; | &qu
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  241 |     layout: &#39;padded&#39;,
-  242 |   },
-&gt; 243 |   render: Sizes.render,
+  245 |     layout: &#39;padded&#39;,
+  246 |   },
+&gt; 247 |   render: Sizes.render,
       |           ^^^^^^^^^^^^
-  244 | };
-  245 |
-  246 | /**</code></pre>
+  248 | };
+  249 |
+  250 | /**</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -5119,13 +5324,13 @@ variant?: &quot;critical&quot; | &quot;default&quot; | &quot;inverse&quot; | &qu
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  256 |     layout: &#39;padded&#39;,
-  257 |   },
-&gt; 258 |   render: Sizes.render,
+  260 |     layout: &#39;padded&#39;,
+  261 |   },
+&gt; 262 |   render: Sizes.render,
       |           ^^^^^^^^^^^^
-  259 | };
-  260 |
-  261 | /**</code></pre>
+  263 | };
+  264 |
+  265 | /**</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -5138,13 +5343,13 @@ variant?: &quot;critical&quot; | &quot;default&quot; | &quot;inverse&quot; | &qu
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  267 |     isLoading: true,
-  268 |   },
-&gt; 269 |   render: Sizes.render,
+  271 |     isLoading: true,
+  272 |   },
+&gt; 273 |   render: Sizes.render,
       |           ^^^^^^^^^^^^
-  270 | };
-  271 |
-  272 | /**</code></pre>
+  274 | };
+  275 |
+  276 | /**</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -5157,12 +5362,12 @@ variant?: &quot;critical&quot; | &quot;default&quot; | &quot;inverse&quot; | &qu
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  398 |     iconLayout: &#39;icon-only&#39;,
-  399 |   },
-&gt; 400 |   render: WithFpoIconContent.render,
+  402 |     iconLayout: &#39;icon-only&#39;,
+  403 |   },
+&gt; 404 |   render: WithFpoIconContent.render,
       |           ^^^^^^^^^^^^^^^^^^^^^^^^^
-  401 | };
-  402 |</code></pre>
+  405 | };
+  406 |</code></pre>
             </div>
           
           
@@ -5703,13 +5908,13 @@ topStripe?: &quot;high&quot; | &quot;none&quot; | &quot;medium&quot; = none</cod
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  258 |     },
-  259 |   },
-&gt; 260 |   render: RadioCards.render,
+  263 |     },
+  264 |   },
+&gt; 265 |   render: RadioCards.render,
       |           ^^^^^^^^^^^^^^^^^
-  261 |   play: async ({ canvasElement }) =&gt; {
-  262 |     await userEvent.tab();
-  263 |     await userEvent.keyboard(&#39; &#39;);</code></pre>
+  266 |   play: async ({ canvasElement }) =&gt; {
+  267 |     await userEvent.tab();
+  268 |     await userEvent.keyboard(&#39; &#39;);</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -5722,13 +5927,13 @@ topStripe?: &quot;high&quot; | &quot;none&quot; | &quot;medium&quot; = none</cod
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  316 |     },
-  317 |   },
-&gt; 318 |   render: CheckboxCards.render,
+  321 |     },
+  322 |   },
+&gt; 323 |   render: CheckboxCards.render,
       |           ^^^^^^^^^^^^^^^^^^^^
-  319 |   play: async ({ canvasElement }) =&gt; {
-  320 |     await userEvent.tab();
-  321 |     await userEvent.keyboard(&#39; &#39;);</code></pre>
+  324 |   play: async ({ canvasElement }) =&gt; {
+  325 |     await userEvent.tab();
+  326 |     await userEvent.keyboard(&#39; &#39;);</code></pre>
             </div>
           
           
@@ -6335,7 +6540,7 @@ the text will wrap, fixing the checkbox to the top edge.</div>
       <div class="badges">
         <label for="c-10-components-codeblock-props" class="badge ok as-toggle">3 prop types</label>
         
-        <label for="c-10-components-codeblock-stories" class="badge ok as-toggle">8 stories</label>
+        <label for="c-10-components-codeblock-stories" class="badge ok as-toggle">9 stories</label>
         
         
       </div>
@@ -6354,9 +6559,10 @@ Show a block of formatted code, with syntax highlighting, in a block container.
 
 ## Interaction
 
-`CodeBlock` allows for displaying syntax highlighting with a fixed theme. It also includes the
-ability to show a copy button which, when clicked, will copy the code block to the user&#39;s
-clipboard.
+`CodeBlock` displays syntax highlighting with a theme that follows the page color scheme:
+`&lt;html data-theme=&quot;light|dark&quot;&gt;` when set, otherwise the operating system preference. It also
+includes the ability to show a copy button which, when clicked, will copy the code block to
+the user&#39;s clipboard.
 
 ## Content &amp; Accessibility
 
@@ -6611,6 +6817,49 @@ mark as every other copy button in the app.
 The checkmark shown for three seconds after a copy is not part of that. It is a transient
 confirmation rather than a role, so it stays a checkmark whatever the provider says.</div>
               <pre><code>const WithProvidedIcons = () =&gt; &lt;CodeBlock language=&quot;ts&quot; copyStyle=&quot;icon&quot;&gt;{`/**
+ * Sorts an array of numbers using the Bubble Sort algorithm.
+ * @param arr - The array of numbers to be sorted.
+ * @returns A new sorted array of numbers.
+ */
+export function bubbleSort(arr: number[]): number[] {
+    // Create a shallow copy to keep the function pure and avoid mutating the input
+    const sortedArray = [...arr];
+    const n = sortedArray.length;
+    let swapped: boolean;
+
+    for (let i = 0; i &lt; n - 1; i++) {
+        swapped = false;
+
+        // Inner loop shrinks because the largest elements &quot;bubble&quot; to the end
+        for (let j = 0; j &lt; n - 1 - i; j++) {
+            if (sortedArray[j] &gt; sortedArray[j + 1]) {
+                // Swap elements using destructuring assignment
+                [sortedArray[j], sortedArray[j + 1]] = [sortedArray[j + 1], sortedArray[j]];
+                swapped = true;
+            }
+        }
+
+        // Optimization: If no elements were swapped, the array is already sorted
+        if (!swapped) {
+            break;
+        }
+    }
+
+    return sortedArray;
+}
+`}&lt;/CodeBlock&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Dark Color Scheme</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              <div class="hint">The block follows the page color scheme. With `&lt;html data-theme=&quot;dark&quot;&gt;`, or an operating
+system dark preference when no `data-theme` is set, each `light-dark()` color in the Prism
+theme resolves to its dark value, which mirrors the light one across the tier-1 scale.</div>
+              <pre><code>const DarkColorScheme = () =&gt; &lt;CodeBlock language=&quot;ts&quot; copyStyle=&quot;icon&quot;&gt;{`/**
  * Sorts an array of numbers using the Bubble Sort algorithm.
  * @param arr - The array of numbers to be sorted.
  * @returns A new sorted array of numbers.
@@ -7855,7 +8104,7 @@ goes over its total.</div>
       <div class="badges">
         <label for="c-13-components-datatable-props" class="badge ok as-toggle">13 prop types</label>
         
-        <label for="c-13-components-datatable-stories" class="badge ok as-toggle">20 stories</label>
+        <label for="c-13-components-datatable-stories" class="badge ok as-toggle">21 stories</label>
         
         
       </div>
@@ -8041,6 +8290,25 @@ import React from 'react';</code></pre>
 
 When specifying the cells, you can use `className` to control content controls like truncation or other customizations.</div>
               <pre><code>const Default = () =&gt; {
+    // eslint-disable-next-line react-hooks/rules-of-hooks
+    const table = DataTableUtils.useReactTable({
+      data: defaultData,
+      columns,
+      getCoreRowModel: DataTableUtils.getCoreRowModel(),
+    });
+
+    return &lt;DataTable caption=&quot;Test table&quot; subCaption=&quot;Additional Subcaption&quot; table={table} /&gt;;
+};</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Responsive</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Responsive = () =&gt; {
     // eslint-disable-next-line react-hooks/rules-of-hooks
     const table = DataTableUtils.useReactTable({
       data: defaultData,
@@ -9007,7 +9275,7 @@ cell slots are the consumer&#39;s to fill, and the provider says nothing about t
       <div class="badges">
         <label for="c-14-components-dialog-props" class="badge ok as-toggle">9 prop types</label>
         
-        <label for="c-14-components-dialog-stories" class="badge err as-toggle">3/5 story errors</label>
+        <label for="c-14-components-dialog-stories" class="badge err as-toggle">3/6 story errors</label>
         
         
       </div>
@@ -9136,13 +9404,13 @@ title: string</code></pre>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  116 |   },
-  117 |   parameters: sharedParameters,
-&gt; 118 |   render: Default.render,
+  126 |     title: &#39;Delete “Unit 3 notes”?&#39;,
+  127 |   },
+&gt; 128 |   render: Default.render,
       |           ^^^^^^^^^^^^^^
-  119 |   play: openInChromatic,
-  120 | };
-  121 |</code></pre>
+  129 |   play: openInChromatic,
+  130 | };
+  131 |</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -9155,13 +9423,13 @@ title: string</code></pre>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  135 |   },
-  136 |   parameters: sharedParameters,
-&gt; 137 |   render: Default.render,
+  144 |     title: &#39;Close this assignment?&#39;,
+  145 |   },
+&gt; 146 |   render: Default.render,
       |           ^^^^^^^^^^^^^^
-  138 |   play: openInChromatic,
-  139 | };
-  140 |</code></pre>
+  147 |   play: openInChromatic,
+  148 | };
+  149 |</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -9174,13 +9442,13 @@ title: string</code></pre>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  147 |   },
-  148 |   parameters: sharedParameters,
-&gt; 149 |   render: Default.render,
+  155 |     cancelLabel: &#39;Keep editing&#39;,
+  156 |   },
+&gt; 157 |   render: Default.render,
       |           ^^^^^^^^^^^^^^
-  150 |   play: openInChromatic,
-  151 | };
-  152 |</code></pre>
+  158 |   play: openInChromatic,
+  159 | };
+  160 |</code></pre>
             </div>
           
           
@@ -9206,6 +9474,16 @@ In Chromatic this snapshots at every available viewport: the dialog fills the vi
 smallest breakpoint, floats at half the viewport width at tablet widths, and a quarter at
 desktop widths.</div>
               <pre><code>const Default = () =&gt; &lt;InteractiveExample confirmLabel=&quot;Discard changes&quot; title=&quot;Discard your changes?&quot;&gt;Your edits to this lesson plan haven’t been saved. If you leave now, they’ll be lost.&lt;/InteractiveExample&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Responsive</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Responsive = () =&gt; &lt;InteractiveExample confirmLabel=&quot;Discard changes&quot; title=&quot;Discard your changes?&quot;&gt;Your edits to this lesson plan haven’t been saved. If you leave now, they’ll be lost.&lt;/InteractiveExample&gt;;</code></pre>
               
             </div>
             <div class="note ok">
@@ -9767,13 +10045,13 @@ status?: &quot;critical&quot; | &quot;warning&quot; | &quot;default&quot;</code>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  73 |     showHint: true,
-  74 |   },
-&gt; 75 |   render: FieldsetLegend.render,
+  77 |     showHint: true,
+  78 |   },
+&gt; 79 |   render: FieldsetLegend.render,
      |           ^^^^^^^^^^^^^^^^^^^^^
-  76 | };
-  77 |
-  78 | export const FieldsetLegendRequired: StoryObj&lt;LegendArgs&gt; = {</code></pre>
+  80 | };
+  81 |
+  82 | export const FieldsetLegendRequired: StoryObj&lt;LegendArgs&gt; = {</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -9786,13 +10064,13 @@ status?: &quot;critical&quot; | &quot;warning&quot; | &quot;default&quot;</code>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  82 |     required: true,
-  83 |   },
-&gt; 84 |   render: FieldsetLegend.render,
+  86 |     required: true,
+  87 |   },
+&gt; 88 |   render: FieldsetLegend.render,
      |           ^^^^^^^^^^^^^^^^^^^^^
-  85 | };
-  86 |
-  87 | export const FieldsetLegendWithSubtitle: StoryObj&lt;LegendArgs&gt; = {</code></pre>
+  89 | };
+  90 |
+  91 | export const FieldsetLegendWithSubtitle: StoryObj&lt;LegendArgs&gt; = {</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -9805,13 +10083,13 @@ status?: &quot;critical&quot; | &quot;warning&quot; | &quot;default&quot;</code>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  90 |     subTitle: &#39;With additional Subtitle&#39;,
-  91 |   },
-&gt; 92 |   render: FieldsetLegend.render,
+  94 |     subTitle: &#39;With additional Subtitle&#39;,
+  95 |   },
+&gt; 96 |   render: FieldsetLegend.render,
      |           ^^^^^^^^^^^^^^^^^^^^^
-  93 | };
-  94 |
-  95 | /**</code></pre>
+  97 | };
+  98 |
+  99 | /**</code></pre>
             </div>
           
           
@@ -13633,13 +13911,13 @@ warnOnCloseMessage?: string</code></pre>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  250 |   },
-  251 |   parameters: Default.parameters,
-&gt; 252 |   render: Default.render,
+  252 |   },
+  253 |   parameters: Default.parameters,
+&gt; 254 |   render: Default.render,
       |           ^^^^^^^^^^^^^^
-  253 |   play: Default.play,
-  254 | };
-  255 |</code></pre>
+  255 |   play: Default.play,
+  256 | };
+  257 |</code></pre>
             </div>
           
           
@@ -13896,14 +14174,17 @@ macOS conventions and style guide.</div>
               <pre><code>const ContentDefault = () =&gt; &lt;div
     className=&quot;fixed left-0 top-0 flex h-[100vh] w-full items-center justify-center&quot;&gt;
     &lt;div
-        className=&quot;bg-utility-overlay-lowEmphasis absolute h-[100vh] w-full opacity-50&quot; /&gt;
+        className=&quot;bg-utility-overlay-lowEmphasis dark:bg-dark-utility-overlay-lowEmphasis absolute h-[100vh] w-full opacity-50&quot; /&gt;
     &lt;Modal.Content
         hideCloseButton={false}
         open
         data-testid=&quot;non-interactive&quot;
         onClose={() =&gt; {}}&gt;&lt;&gt;
             &lt;Modal.Header&gt;
-                &lt;Heading as=&quot;h2&quot; className=&quot;text-utility-default-primary&quot; preset=&quot;title-lg&quot;&gt;Modal Title
+                &lt;Heading
+                    as=&quot;h2&quot;
+                    className=&quot;text-utility-default-primary dark:text-dark-utility-default-primary&quot;
+                    preset=&quot;title-lg&quot;&gt;Modal Title
                               &lt;/Heading&gt;
                 &lt;Modal.SubTitle&gt;Modal Sub-title&lt;/Modal.SubTitle&gt;
             &lt;/Modal.Header&gt;
@@ -13933,7 +14214,7 @@ of the modal except to wrap text.</div>
               <pre><code>const ContentLarge = () =&gt; &lt;div
     className=&quot;fixed left-0 top-0 flex h-[100vh] w-full items-center justify-center&quot;&gt;
     &lt;div
-        className=&quot;bg-utility-overlay-lowEmphasis absolute h-[100vh] w-full opacity-50&quot; /&gt;
+        className=&quot;bg-utility-overlay-lowEmphasis dark:bg-dark-utility-overlay-lowEmphasis absolute h-[100vh] w-full opacity-50&quot; /&gt;
     &lt;Modal.Content
         hideCloseButton={false}
         open
@@ -13941,7 +14222,10 @@ of the modal except to wrap text.</div>
         data-testid=&quot;non-interactive&quot;
         onClose={() =&gt; {}}&gt;&lt;&gt;
             &lt;Modal.Header&gt;
-                &lt;Heading as=&quot;h2&quot; className=&quot;text-utility-default-primary&quot; preset=&quot;title-lg&quot;&gt;Modal Title
+                &lt;Heading
+                    as=&quot;h2&quot;
+                    className=&quot;text-utility-default-primary dark:text-dark-utility-default-primary&quot;
+                    preset=&quot;title-lg&quot;&gt;Modal Title
                               &lt;/Heading&gt;
                 &lt;Modal.SubTitle&gt;Modal Sub-title&lt;/Modal.SubTitle&gt;
             &lt;/Modal.Header&gt;
@@ -13974,7 +14258,7 @@ snapshots at every available viewport rather than the single default width.</div
               <pre><code>const ContentSmall = () =&gt; &lt;div
     className=&quot;fixed left-0 top-0 flex h-[100vh] w-full items-center justify-center&quot;&gt;
     &lt;div
-        className=&quot;bg-utility-overlay-lowEmphasis absolute h-[100vh] w-full opacity-50&quot; /&gt;
+        className=&quot;bg-utility-overlay-lowEmphasis dark:bg-dark-utility-overlay-lowEmphasis absolute h-[100vh] w-full opacity-50&quot; /&gt;
     &lt;Modal.Content
         hideCloseButton={false}
         open
@@ -13982,7 +14266,10 @@ snapshots at every available viewport rather than the single default width.</div
         data-testid=&quot;non-interactive&quot;
         onClose={() =&gt; {}}&gt;&lt;&gt;
             &lt;Modal.Header&gt;
-                &lt;Heading as=&quot;h2&quot; className=&quot;text-utility-default-primary&quot; preset=&quot;title-lg&quot;&gt;Modal Title
+                &lt;Heading
+                    as=&quot;h2&quot;
+                    className=&quot;text-utility-default-primary dark:text-dark-utility-default-primary&quot;
+                    preset=&quot;title-lg&quot;&gt;Modal Title
                               &lt;/Heading&gt;
                 &lt;Modal.SubTitle&gt;Modal Sub-title&lt;/Modal.SubTitle&gt;
             &lt;/Modal.Header&gt;
@@ -14050,7 +14337,7 @@ Make sure to match the Button width style by using `isFullWidth`.</div>
               <pre><code>const LayoutVerticalWithTertiary = () =&gt; &lt;div
     className=&quot;fixed left-0 top-0 flex h-[100vh] w-full items-center justify-center&quot;&gt;
     &lt;div
-        className=&quot;bg-utility-overlay-lowEmphasis absolute h-full w-full opacity-50&quot; /&gt;
+        className=&quot;bg-utility-overlay-lowEmphasis dark:bg-dark-utility-overlay-lowEmphasis absolute h-full w-full opacity-50&quot; /&gt;
     &lt;Modal.Content
         hideCloseButton={false}
         open
@@ -14087,7 +14374,7 @@ Make sure to match the Button width style by using `isFullWidth`.</div>
               <pre><code>const WithCriticalButton = () =&gt; &lt;div
     className=&quot;fixed left-0 top-0 flex h-[100vh] w-full items-center justify-center&quot;&gt;
     &lt;div
-        className=&quot;bg-utility-overlay-lowEmphasis absolute h-full w-full opacity-50&quot; /&gt;
+        className=&quot;bg-utility-overlay-lowEmphasis dark:bg-dark-utility-overlay-lowEmphasis absolute h-full w-full opacity-50&quot; /&gt;
     &lt;Modal.Content
         hideCloseButton={false}
         open
@@ -14122,14 +14409,17 @@ Make sure to match the Button width style by using `isFullWidth`.</div>
               <pre><code>const Mobile = () =&gt; &lt;div
     className=&quot;fixed left-0 top-0 flex h-[100vh] w-full items-center justify-center&quot;&gt;
     &lt;div
-        className=&quot;bg-utility-overlay-lowEmphasis absolute h-[100vh] w-full opacity-50&quot; /&gt;
+        className=&quot;bg-utility-overlay-lowEmphasis dark:bg-dark-utility-overlay-lowEmphasis absolute h-[100vh] w-full opacity-50&quot; /&gt;
     &lt;Modal.Content
         hideCloseButton={false}
         open
         data-testid=&quot;non-interactive&quot;
         onClose={() =&gt; {}}&gt;&lt;&gt;
             &lt;Modal.Header&gt;
-                &lt;Heading as=&quot;h2&quot; className=&quot;text-utility-default-primary&quot; preset=&quot;title-lg&quot;&gt;Modal Title
+                &lt;Heading
+                    as=&quot;h2&quot;
+                    className=&quot;text-utility-default-primary dark:text-dark-utility-default-primary&quot;
+                    preset=&quot;title-lg&quot;&gt;Modal Title
                               &lt;/Heading&gt;
                 &lt;Modal.SubTitle&gt;Modal Sub-title&lt;/Modal.SubTitle&gt;
             &lt;/Modal.Header&gt;
@@ -14158,14 +14448,17 @@ Make sure to match the Button width style by using `isFullWidth`.</div>
               <pre><code>const MobileLandscape = () =&gt; &lt;div
     className=&quot;fixed left-0 top-0 flex h-[100vh] w-full items-center justify-center&quot;&gt;
     &lt;div
-        className=&quot;bg-utility-overlay-lowEmphasis absolute h-[100vh] w-full opacity-50&quot; /&gt;
+        className=&quot;bg-utility-overlay-lowEmphasis dark:bg-dark-utility-overlay-lowEmphasis absolute h-[100vh] w-full opacity-50&quot; /&gt;
     &lt;Modal.Content
         hideCloseButton={false}
         open
         data-testid=&quot;non-interactive&quot;
         onClose={() =&gt; {}}&gt;&lt;&gt;
             &lt;Modal.Header&gt;
-                &lt;Heading as=&quot;h2&quot; className=&quot;text-utility-default-primary&quot; preset=&quot;title-lg&quot;&gt;Modal Title
+                &lt;Heading
+                    as=&quot;h2&quot;
+                    className=&quot;text-utility-default-primary dark:text-dark-utility-default-primary&quot;
+                    preset=&quot;title-lg&quot;&gt;Modal Title
                               &lt;/Heading&gt;
                 &lt;Modal.SubTitle&gt;Modal Sub-title&lt;/Modal.SubTitle&gt;
             &lt;/Modal.Header&gt;
@@ -14194,14 +14487,17 @@ Make sure to match the Button width style by using `isFullWidth`.</div>
               <pre><code>const Tablet = () =&gt; &lt;div
     className=&quot;fixed left-0 top-0 flex h-[100vh] w-full items-center justify-center&quot;&gt;
     &lt;div
-        className=&quot;bg-utility-overlay-lowEmphasis absolute h-[100vh] w-full opacity-50&quot; /&gt;
+        className=&quot;bg-utility-overlay-lowEmphasis dark:bg-dark-utility-overlay-lowEmphasis absolute h-[100vh] w-full opacity-50&quot; /&gt;
     &lt;Modal.Content
         hideCloseButton={false}
         open
         data-testid=&quot;non-interactive&quot;
         onClose={() =&gt; {}}&gt;&lt;&gt;
             &lt;Modal.Header&gt;
-                &lt;Heading as=&quot;h2&quot; className=&quot;text-utility-default-primary&quot; preset=&quot;title-lg&quot;&gt;Modal Title
+                &lt;Heading
+                    as=&quot;h2&quot;
+                    className=&quot;text-utility-default-primary dark:text-dark-utility-default-primary&quot;
+                    preset=&quot;title-lg&quot;&gt;Modal Title
                               &lt;/Heading&gt;
                 &lt;Modal.SubTitle&gt;Modal Sub-title&lt;/Modal.SubTitle&gt;
             &lt;/Modal.Header&gt;
@@ -14233,14 +14529,17 @@ Shown non-interactive, like the other `Modal.Content` stories.</div>
               <pre><code>const WithProvidedIcons = () =&gt; &lt;div
     className=&quot;fixed left-0 top-0 flex h-[100vh] w-full items-center justify-center&quot;&gt;
     &lt;div
-        className=&quot;bg-utility-overlay-lowEmphasis absolute h-[100vh] w-full opacity-50&quot; /&gt;
+        className=&quot;bg-utility-overlay-lowEmphasis dark:bg-dark-utility-overlay-lowEmphasis absolute h-[100vh] w-full opacity-50&quot; /&gt;
     &lt;Modal.Content
         hideCloseButton={false}
         open
         data-testid=&quot;non-interactive&quot;
         onClose={() =&gt; {}}&gt;&lt;&gt;
             &lt;Modal.Header&gt;
-                &lt;Heading as=&quot;h2&quot; className=&quot;text-utility-default-primary&quot; preset=&quot;title-lg&quot;&gt;Modal Title
+                &lt;Heading
+                    as=&quot;h2&quot;
+                    className=&quot;text-utility-default-primary dark:text-dark-utility-default-primary&quot;
+                    preset=&quot;title-lg&quot;&gt;Modal Title
                               &lt;/Heading&gt;
                 &lt;Modal.SubTitle&gt;Modal Sub-title&lt;/Modal.SubTitle&gt;
             &lt;/Modal.Header&gt;
@@ -14379,13 +14678,13 @@ style?: NumberIconCSSProperties</code></pre>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  54 |     isInteractive: true,
-  55 |   },
-&gt; 56 |   render: Sizes.render,
+  59 |     isInteractive: true,
+  60 |   },
+&gt; 61 |   render: Sizes.render,
      |           ^^^^^^^^^^^^
-  57 | };
-  58 |
-  59 | export const Completed: Story = {</code></pre>
+  62 | };
+  63 |
+  64 | export const Completed: Story = {</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -14398,13 +14697,13 @@ style?: NumberIconCSSProperties</code></pre>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  62 |     status: &#39;completed&#39;,
-  63 |   },
-&gt; 64 |   render: Sizes.render,
+  67 |     status: &#39;completed&#39;,
+  68 |   },
+&gt; 69 |   render: Sizes.render,
      |           ^^^^^^^^^^^^
-  65 |   decorators: Sizes.decorators,
-  66 | };
-  67 |</code></pre>
+  70 |   decorators: Sizes.decorators,
+  71 | };
+  72 |</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -14417,13 +14716,13 @@ style?: NumberIconCSSProperties</code></pre>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  71 |     status: &#39;incomplete&#39;,
-  72 |   },
-&gt; 73 |   render: Sizes.render,
+  76 |     status: &#39;incomplete&#39;,
+  77 |   },
+&gt; 78 |   render: Sizes.render,
      |           ^^^^^^^^^^^^
-  74 |   decorators: Sizes.decorators,
-  75 | };
-  76 |</code></pre>
+  79 |   decorators: Sizes.decorators,
+  80 | };
+  81 |</code></pre>
             </div>
           
           
@@ -16223,13 +16522,13 @@ subLabel?: ReactNode</code></pre>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  50 |     },
-  51 |   },
-&gt; 52 |   render: Default.render,
+  60 |     },
+  61 |   },
+&gt; 62 |   render: Default.render,
      |           ^^^^^^^^^^^^^^
-  53 |   play: async ({ canvasElement }) =&gt; {
-  54 |     await userEvent.tab();
-  55 |     const canvas = within(canvasElement);</code></pre>
+  63 |   play: async ({ canvasElement }) =&gt; {
+  64 |     await userEvent.tab();
+  65 |     const canvas = within(canvasElement);</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -16242,13 +16541,13 @@ subLabel?: ReactNode</code></pre>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  72 |     },
-  73 |   },
-&gt; 74 |   render: Default.render,
+  82 |     },
+  83 |   },
+&gt; 84 |   render: Default.render,
      |           ^^^^^^^^^^^^^^
-  75 |   play: async ({ canvasElement }) =&gt; {
-  76 |     await userEvent.tab();
-  77 |     const canvas = within(canvasElement);</code></pre>
+  85 |   play: async ({ canvasElement }) =&gt; {
+  86 |     await userEvent.tab();
+  87 |     const canvas = within(canvasElement);</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -16261,13 +16560,13 @@ subLabel?: ReactNode</code></pre>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  109 |     },
-  110 |   },
-&gt; 111 |   render: ContainVertical.render,
+  117 |     },
+  118 |   },
+&gt; 119 |   render: ContainVertical.render,
       |           ^^^^^^^^^^^^^^^^^^^^^^
-  112 |   play: async ({ canvasElement }) =&gt; {
-  113 |     await userEvent.tab();
-  114 |     const canvas = within(canvasElement);</code></pre>
+  120 |   play: async ({ canvasElement }) =&gt; {
+  121 |     await userEvent.tab();
+  122 |     const canvas = within(canvasElement);</code></pre>
             </div>
             <div class="note err">
               <div class="row">
@@ -16280,13 +16579,13 @@ subLabel?: ReactNode</code></pre>
               
               
               <pre><code>Expected render to be an arrow function or function expression
-  131 |     },
-  132 |   },
-&gt; 133 |   render: ContainVertical.render,
+  139 |     },
+  140 |   },
+&gt; 141 |   render: ContainVertical.render,
       |           ^^^^^^^^^^^^^^^^^^^^^^
-  134 |   play: async ({ canvasElement }) =&gt; {
-  135 |     await userEvent.tab();
-  136 |     const canvas = within(canvasElement);</code></pre>
+  142 |   play: async ({ canvasElement }) =&gt; {
+  143 |     await userEvent.tab();
+  144 |     const canvas = within(canvasElement);</code></pre>
             </div>
           
           
@@ -16307,13 +16606,11 @@ subLabel?: ReactNode</code></pre>
               <div class="hint">Using the scroll wrapper relies on a few fixed height containers above and below the component.
 This shows how, if you have an outer container of a small height, and the content within can be
 taller, the scroll wrapper can be inserted in between, and allow for the content to be revealed as needed.</div>
-              <pre><code>const Default = () =&gt; &lt;div className=&quot;bg-utility-default-noEmphasis-hover h-[200px] w-[200px]&quot;&gt;
-    &lt;ScrollWrapper&gt;
-        &lt;div
-            className=&quot;p-spacing-size-3 h-[300px] w-[300px]&quot;
-            data-testid=&quot;scrollContent&quot; /&gt;
-    &lt;/ScrollWrapper&gt;
-&lt;/div&gt;;</code></pre>
+              <pre><code>const Default = () =&gt; &lt;ScrollWrapper&gt;
+    &lt;div
+        className=&quot;p-spacing-size-3 h-[300px] w-[300px]&quot;
+        data-testid=&quot;scrollContent&quot; /&gt;
+&lt;/ScrollWrapper&gt;;</code></pre>
               
             </div>
             <div class="note ok">
@@ -16323,11 +16620,9 @@ taller, the scroll wrapper can be inserted in between, and allow for the content
               </div>
               
               <div class="hint">Shadows can be kept within the edge of the container, taking on a concave appearance</div>
-              <pre><code>const ContainVertical = () =&gt; &lt;div className=&quot;bg-utility-default-noEmphasis-hover h-[200px] w-[200px]&quot;&gt;
-    &lt;ScrollWrapper shadowType=&quot;contain&quot;&gt;
-        &lt;div className=&quot;h-[300px] w-[300px]&quot; data-testid=&quot;scrollContent&quot; /&gt;
-    &lt;/ScrollWrapper&gt;
-&lt;/div&gt;;</code></pre>
+              <pre><code>const ContainVertical = () =&gt; &lt;ScrollWrapper shadowType=&quot;contain&quot;&gt;
+    &lt;div className=&quot;h-[300px] w-[300px]&quot; data-testid=&quot;scrollContent&quot; /&gt;
+&lt;/ScrollWrapper&gt;;</code></pre>
               
             </div>
         </div>
@@ -17837,7 +18132,7 @@ representing the length in a way that mimics expected/maximum character length.<
       <div class="badges">
         <label for="c-43-components-tabgroup-err" class="badge err as-toggle">API error</label>
         <label for="c-43-components-tabgroup-info" class="badge info as-toggle">1 info</label>
-        <label for="c-43-components-tabgroup-stories" class="badge ok as-toggle">7 stories</label>
+        <label for="c-43-components-tabgroup-stories" class="badge ok as-toggle">8 stories</label>
         
         
       </div>
@@ -17910,7 +18205,7 @@ import FpoBlock from '../../storyUtils/FpoBlock';</code></pre>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -17923,7 +18218,7 @@ import FpoBlock from '../../storyUtils/FpoBlock';</code></pre>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -17936,7 +18231,7 @@ import FpoBlock from '../../storyUtils/FpoBlock';</code></pre>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -17949,7 +18244,70 @@ import FpoBlock from '../../storyUtils/FpoBlock';</code></pre>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
+          &lt;/Text&gt;
+        &lt;/div&gt;
+      &lt;/TabGroup.Tab&gt;
+    &lt;/&gt;)&lt;/TabGroup&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Responsive</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Responsive = () =&gt; &lt;TabGroup&gt;(&lt;&gt;
+      &lt;TabGroup.Tab title=&quot;Tab Title 1&quot;&gt;
+        &lt;div className=&quot;max-w-[576px]&quot;&gt;
+          &lt;Heading as=&quot;h3&quot; className=&quot;mb-spacing-size-3&quot;&gt;
+            Tab 1
+          &lt;/Heading&gt;
+          &lt;Text&gt;
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+            enim ad minim veniam, quis nostrud exercitation ullamco laboris
+            nisi ut aliquip ex
+          &lt;/Text&gt;
+        &lt;/div&gt;
+      &lt;/TabGroup.Tab&gt;
+      &lt;TabGroup.Tab title=&quot;Tab Title 2&quot;&gt;
+        &lt;div className=&quot;max-w-[576px]&quot;&gt;
+          &lt;Heading as=&quot;h3&quot; className=&quot;mb-spacing-size-3&quot;&gt;
+            Tab 2
+          &lt;/Heading&gt;
+          &lt;Text&gt;
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+            enim ad minim veniam, quis nostrud exercitation ullamco laboris
+            nisi ut aliquip ex
+          &lt;/Text&gt;
+        &lt;/div&gt;
+      &lt;/TabGroup.Tab&gt;
+      &lt;TabGroup.Tab title=&quot;Tab Title 3&quot;&gt;
+        &lt;div className=&quot;max-w-[576px]&quot;&gt;
+          &lt;Heading as=&quot;h3&quot; className=&quot;mb-spacing-size-3&quot;&gt;
+            Tab 3
+          &lt;/Heading&gt;
+          &lt;Text&gt;
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+            enim ad minim veniam, quis nostrud exercitation ullamco laboris
+            nisi ut aliquip ex
+          &lt;/Text&gt;
+        &lt;/div&gt;
+      &lt;/TabGroup.Tab&gt;
+      &lt;TabGroup.Tab title=&quot;Tab Title 4&quot;&gt;
+        &lt;div className=&quot;max-w-[576px]&quot;&gt;
+          &lt;Heading as=&quot;h3&quot; className=&quot;mb-spacing-size-3&quot;&gt;
+            Tab 4
+          &lt;/Heading&gt;
+          &lt;Text&gt;
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+            enim ad minim veniam, quis nostrud exercitation ullamco laboris
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -17964,9 +18322,11 @@ import FpoBlock from '../../storyUtils/FpoBlock';</code></pre>
               
               <div class="hint">TabGroups have an inverted variant, for use on dark backgrounds. Depending on how the background is applied, you can use
 text color tokens to style the individual tabs in the group.</div>
-              <pre><code>const InverseVariant = () =&gt; &lt;TabGroup variant=&quot;inverse&quot;&gt;(&lt;&gt;
+              <pre><code>const InverseVariant = () =&gt; &lt;TabGroup
+    variant=&quot;inverse&quot;
+    className=&quot;bg-utility-default-highEmphasis dark:bg-dark-utility-default-highEmphasis&quot;&gt;(&lt;&gt;
       &lt;TabGroup.Tab title=&quot;Tab Title 1&quot;&gt;
-        &lt;div className=&quot;text-utility-inverse max-w-[576px]&quot;&gt;
+        &lt;div className=&quot;text-utility-inverse dark:text-dark-utility-inverse max-w-[576px]&quot;&gt;
           &lt;Heading as=&quot;h3&quot; className=&quot;mb-spacing-size-3&quot;&gt;
             Tab 1
           &lt;/Heading&gt;
@@ -17974,12 +18334,12 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
       &lt;TabGroup.Tab title=&quot;Tab Title 2&quot;&gt;
-        &lt;div className=&quot;text-utility-inverse max-w-[576px]&quot;&gt;
+        &lt;div className=&quot;text-utility-inverse dark:text-dark-utility-inverse max-w-[576px]&quot;&gt;
           &lt;Heading as=&quot;h3&quot; className=&quot;mb-spacing-size-3&quot;&gt;
             Tab 2
           &lt;/Heading&gt;
@@ -17987,12 +18347,12 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
       &lt;TabGroup.Tab title=&quot;Tab Title 3&quot;&gt;
-        &lt;div className=&quot;text-utility-inverse max-w-[576px]&quot;&gt;
+        &lt;div className=&quot;text-utility-inverse dark:text-dark-utility-inverse max-w-[576px]&quot;&gt;
           &lt;Heading as=&quot;h3&quot; className=&quot;mb-spacing-size-3&quot;&gt;
             Tab 3
           &lt;/Heading&gt;
@@ -18000,12 +18360,12 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
       &lt;TabGroup.Tab title=&quot;Tab Title 4&quot;&gt;
-        &lt;div className=&quot;text-utility-inverse max-w-[576px]&quot;&gt;
+        &lt;div className=&quot;text-utility-inverse dark:text-dark-utility-inverse max-w-[576px]&quot;&gt;
           &lt;Heading as=&quot;h3&quot; className=&quot;mb-spacing-size-3&quot;&gt;
             Tab 4
           &lt;/Heading&gt;
@@ -18013,7 +18373,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18037,7 +18397,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18050,7 +18410,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18063,7 +18423,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18076,7 +18436,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18102,7 +18462,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18115,7 +18475,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18128,7 +18488,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18141,7 +18501,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18165,7 +18525,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18178,7 +18538,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18191,7 +18551,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18215,7 +18575,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18228,7 +18588,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18241,7 +18601,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18254,7 +18614,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18267,7 +18627,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18280,7 +18640,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18293,7 +18653,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18306,7 +18666,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -18319,7 +18679,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -19586,7 +19946,9 @@ subLabel?: ReactNode</code></pre>
                 <span class="badge ok">story ok</span>
               </div>
               
-              <div class="hint">When checked, the slider and selected color adjust to show the selected state</div>
+              <div class="hint">When checked, the thumb moves to the right and the track uses the
+`object-selected` background color, so the checked state differs from the
+unchecked state by hue as well as by thumb position.</div>
               <pre><code>const WhenChecked = () =&gt; &lt;InteractiveToggle label=&quot;Toggle Label&quot; checked /&gt;;</code></pre>
               
             </div>
@@ -20595,7 +20957,7 @@ import camelCase from 'lodash/camelCase';</code></pre>
       <div class="badges">
         <label for="c-52-components-tooltip-props" class="badge ok as-toggle">21 prop types</label>
         
-        <label for="c-52-components-tooltip-stories" class="badge ok as-toggle">9 stories</label>
+        <label for="c-52-components-tooltip-stories" class="badge ok as-toggle">10 stories</label>
         
         
       </div>
@@ -20830,12 +21192,26 @@ import Hr from '../Hr';</code></pre>
           
             <div class="note ok">
               <div class="row">
+                <span class="ex-name">Default</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Default = () =&gt; &lt;Tooltip
+    content=&quot;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec a erat eu augue consequat eleifend non vel sem. Praesent efficitur mauris ac leo semper accumsan.&quot;
+    placement=&quot;right&quot;
+    duration={0}
+    visible&gt;&lt;div className=&quot;fpo p-1&quot;&gt;Target Component&lt;/div&gt;&lt;/Tooltip&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
                 <span class="ex-name">Left Placement</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               <div class="hint">The following stories demonstrate how `Tooltip` can be made to appear on different sides of the trigger.
-Each story name denotes a value pased to `placement`.</div>
+Each story name denotes a value passed to `placement`.</div>
               <pre><code>const LeftPlacement = () =&gt; &lt;Tooltip
     content=&quot;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec a erat eu augue consequat eleifend non vel sem. Praesent efficitur mauris ac leo semper accumsan.&quot;
     placement=&quot;left&quot;
@@ -20908,7 +21284,7 @@ Each story name denotes a value pased to `placement`.</div>
               
               <pre><code>const InverseVariant = () =&gt; &lt;Tooltip
     content=&quot;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec a erat eu augue consequat eleifend non vel sem. Praesent efficitur mauris ac leo semper accumsan.&quot;
-    placement=&quot;left&quot;
+    placement=&quot;bottom&quot;
     duration={0}
     visible
     variant=&quot;inverse&quot;&gt;&lt;div className=&quot;fpo p-1&quot;&gt;Target Component&lt;/div&gt;&lt;/Tooltip&gt;;</code></pre>
@@ -21798,7 +22174,7 @@ import { OrderedList } from './List';</code></pre>
       <div class="badges">
         <label for="c-error-2-components-tabgroup-err" class="badge err as-toggle">API error</label>
         <label for="c-error-2-components-tabgroup-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-2-components-tabgroup-stories" class="badge ok as-toggle">7 stories</label>
+        <label for="c-error-2-components-tabgroup-stories" class="badge ok as-toggle">8 stories</label>
         
         
       </div>
@@ -21871,7 +22247,7 @@ import FpoBlock from '../../storyUtils/FpoBlock';</code></pre>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -21884,7 +22260,7 @@ import FpoBlock from '../../storyUtils/FpoBlock';</code></pre>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -21897,7 +22273,7 @@ import FpoBlock from '../../storyUtils/FpoBlock';</code></pre>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -21910,7 +22286,70 @@ import FpoBlock from '../../storyUtils/FpoBlock';</code></pre>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
+          &lt;/Text&gt;
+        &lt;/div&gt;
+      &lt;/TabGroup.Tab&gt;
+    &lt;/&gt;)&lt;/TabGroup&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Responsive</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Responsive = () =&gt; &lt;TabGroup&gt;(&lt;&gt;
+      &lt;TabGroup.Tab title=&quot;Tab Title 1&quot;&gt;
+        &lt;div className=&quot;max-w-[576px]&quot;&gt;
+          &lt;Heading as=&quot;h3&quot; className=&quot;mb-spacing-size-3&quot;&gt;
+            Tab 1
+          &lt;/Heading&gt;
+          &lt;Text&gt;
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+            enim ad minim veniam, quis nostrud exercitation ullamco laboris
+            nisi ut aliquip ex
+          &lt;/Text&gt;
+        &lt;/div&gt;
+      &lt;/TabGroup.Tab&gt;
+      &lt;TabGroup.Tab title=&quot;Tab Title 2&quot;&gt;
+        &lt;div className=&quot;max-w-[576px]&quot;&gt;
+          &lt;Heading as=&quot;h3&quot; className=&quot;mb-spacing-size-3&quot;&gt;
+            Tab 2
+          &lt;/Heading&gt;
+          &lt;Text&gt;
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+            enim ad minim veniam, quis nostrud exercitation ullamco laboris
+            nisi ut aliquip ex
+          &lt;/Text&gt;
+        &lt;/div&gt;
+      &lt;/TabGroup.Tab&gt;
+      &lt;TabGroup.Tab title=&quot;Tab Title 3&quot;&gt;
+        &lt;div className=&quot;max-w-[576px]&quot;&gt;
+          &lt;Heading as=&quot;h3&quot; className=&quot;mb-spacing-size-3&quot;&gt;
+            Tab 3
+          &lt;/Heading&gt;
+          &lt;Text&gt;
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+            enim ad minim veniam, quis nostrud exercitation ullamco laboris
+            nisi ut aliquip ex
+          &lt;/Text&gt;
+        &lt;/div&gt;
+      &lt;/TabGroup.Tab&gt;
+      &lt;TabGroup.Tab title=&quot;Tab Title 4&quot;&gt;
+        &lt;div className=&quot;max-w-[576px]&quot;&gt;
+          &lt;Heading as=&quot;h3&quot; className=&quot;mb-spacing-size-3&quot;&gt;
+            Tab 4
+          &lt;/Heading&gt;
+          &lt;Text&gt;
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+            enim ad minim veniam, quis nostrud exercitation ullamco laboris
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -21925,9 +22364,11 @@ import FpoBlock from '../../storyUtils/FpoBlock';</code></pre>
               
               <div class="hint">TabGroups have an inverted variant, for use on dark backgrounds. Depending on how the background is applied, you can use
 text color tokens to style the individual tabs in the group.</div>
-              <pre><code>const InverseVariant = () =&gt; &lt;TabGroup variant=&quot;inverse&quot;&gt;(&lt;&gt;
+              <pre><code>const InverseVariant = () =&gt; &lt;TabGroup
+    variant=&quot;inverse&quot;
+    className=&quot;bg-utility-default-highEmphasis dark:bg-dark-utility-default-highEmphasis&quot;&gt;(&lt;&gt;
       &lt;TabGroup.Tab title=&quot;Tab Title 1&quot;&gt;
-        &lt;div className=&quot;text-utility-inverse max-w-[576px]&quot;&gt;
+        &lt;div className=&quot;text-utility-inverse dark:text-dark-utility-inverse max-w-[576px]&quot;&gt;
           &lt;Heading as=&quot;h3&quot; className=&quot;mb-spacing-size-3&quot;&gt;
             Tab 1
           &lt;/Heading&gt;
@@ -21935,12 +22376,12 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
       &lt;TabGroup.Tab title=&quot;Tab Title 2&quot;&gt;
-        &lt;div className=&quot;text-utility-inverse max-w-[576px]&quot;&gt;
+        &lt;div className=&quot;text-utility-inverse dark:text-dark-utility-inverse max-w-[576px]&quot;&gt;
           &lt;Heading as=&quot;h3&quot; className=&quot;mb-spacing-size-3&quot;&gt;
             Tab 2
           &lt;/Heading&gt;
@@ -21948,12 +22389,12 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
       &lt;TabGroup.Tab title=&quot;Tab Title 3&quot;&gt;
-        &lt;div className=&quot;text-utility-inverse max-w-[576px]&quot;&gt;
+        &lt;div className=&quot;text-utility-inverse dark:text-dark-utility-inverse max-w-[576px]&quot;&gt;
           &lt;Heading as=&quot;h3&quot; className=&quot;mb-spacing-size-3&quot;&gt;
             Tab 3
           &lt;/Heading&gt;
@@ -21961,12 +22402,12 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
       &lt;TabGroup.Tab title=&quot;Tab Title 4&quot;&gt;
-        &lt;div className=&quot;text-utility-inverse max-w-[576px]&quot;&gt;
+        &lt;div className=&quot;text-utility-inverse dark:text-dark-utility-inverse max-w-[576px]&quot;&gt;
           &lt;Heading as=&quot;h3&quot; className=&quot;mb-spacing-size-3&quot;&gt;
             Tab 4
           &lt;/Heading&gt;
@@ -21974,7 +22415,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -21998,7 +22439,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22011,7 +22452,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22024,7 +22465,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22037,7 +22478,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22063,7 +22504,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22076,7 +22517,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22089,7 +22530,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22102,7 +22543,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22126,7 +22567,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22139,7 +22580,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22152,7 +22593,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22176,7 +22617,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22189,7 +22630,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22202,7 +22643,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22215,7 +22656,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22228,7 +22669,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22241,7 +22682,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22254,7 +22695,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22267,7 +22708,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -22280,7 +22721,7 @@ text color tokens to style the individual tabs in the group.</div>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex{&#39; &#39;}
+            nisi ut aliquip ex
           &lt;/Text&gt;
         &lt;/div&gt;
       &lt;/TabGroup.Tab&gt;
@@ -23269,10 +23710,151 @@ import &#39;~/components/app-theme.css&#39;;
 
 ## Using Storybook Modes
 
-Storybook supports [modes][storybook-modes]. Details on how to use this and EDS in your storybook documentation to come soon.
+[Chromatic modes][storybook-modes] snapshot one story under several sets of [globals][storybook-globals] (theme, viewport, locale, and so on). EDS uses them to cover dark mode and responsive layouts in visual regression tests.
+
+### How EDS switches between light and dark
+
+`@chanzuckerberg/eds/index.css` ships both token sets: `--eds-theme-*` (light) and `--eds-dark-theme-*` (dark). Components choose between them with [`light-dark()`][mdn-light-dark], which resolves against the [`color-scheme`][mdn-color-scheme] of the page:
+
+```css
+:root {
+  color-scheme: light dark; /* follows the OS setting */
+}
+
+html[data-theme=&#39;light&#39;] {
+  color-scheme: light;
+}
+
+html[data-theme=&#39;dark&#39;] {
+  color-scheme: dark;
+}
+```
+
+So setting `data-theme` on `&lt;html&gt;` is all a theme switch needs. Leaving it unset follows the OS, which is light in Chromatic.
+
+### Adding a theme toggle to Storybook
+
+Use [`@storybook/addon-themes`][storybook-addon-themes] to set `data-theme` from the toolbar. The decorator registers a `theme` global, which is the key a mode sets.
+
+```tsx
+// .storybook/preview.tsx
+import { withThemeByDataAttribute } from &#39;@storybook/addon-themes&#39;;
+import type { Preview, ReactRenderer } from &#39;@storybook/react-vite&#39;;
+
+const preview: Preview = {
+  decorators: [
+    withThemeByDataAttribute&lt;ReactRenderer&gt;({
+      themes: { light: &#39;light&#39;, dark: &#39;dark&#39; },
+      defaultTheme: &#39;&#39;, // no attribute, so the OS setting applies
+      attributeName: &#39;data-theme&#39;, // set on &lt;html&gt; by default
+    }),
+  ],
+};
+
+export default preview;
+```
+
+### Defining modes
+
+A mode is a named set of globals. Keep them in one module and import them into stories:
+
+```ts
+export const themeModes = {
+  light: { theme: &#39;light&#39; },
+  dark: { theme: &#39;dark&#39; },
+} as const;
+```
+
+Then list the modes a story should snapshot:
+
+```ts
+export const Default: Story = {
+  parameters: {
+    chromatic: { modes: themeModes },
+  },
+};
+```
+
+Things to know before adding modes:
+
+- **Each mode is its own snapshot**, with its own baseline and approval.
+- **Modes replace the default snapshot.** A story that lists only `dark` stops taking its light snapshot, so list both.
+- **Modes merge from meta (and project) to story.** Story-level modes are added to inherited ones, they don&#39;t replace them. To turn an inherited mode off, set `{ disable: true }` on its key ([stacking modes][chromatic-modes-stacking]).
+- **Modes and legacy `viewports` can&#39;t be combined.** Chromatic errors if one story has both, including when `viewports` comes from the meta ([migration guide][chromatic-modes-viewports]).
+- **Without a viewport, Chromatic snapshots at 1200 × 900.**
+
+### Helpers used in EDS
+
+The EDS stories use the helpers in `src/util/modes.ts`. They aren&#39;t exported from the package. Copy them if they fit your setup.
+
+- **`themeModes`**: `{ light, dark }`, each setting the `theme` global. Use it for light and dark snapshots of a story.
+- **`viewportModes(...widths)`**: one `{ viewport: width }` mode per width, named `&lt;width&gt;px`. Use it in place of a legacy `viewports: [...]` array.
+- **`disabledViewportModes(...widths)`**: one `{ disable: true }` mode per width, named `&lt;width&gt;px`. Use it to turn off viewport modes a story inherits from its meta.
+
+Technical notes:
+
+- **Widths come from `chromaticViewports`** in `src/util/viewports.ts`, so modes and the Storybook viewport toolbar use the same device list.
+- **`viewportModes` sets width only.** A number given as `viewport` is a width, and Chromatic keeps its default height of 900px. That matches how legacy `viewports` behaved. For a specific height, pass `{ width, height }` instead ([viewport modes][chromatic-modes-viewports]).
+- **Modes are named `&lt;width&gt;px`** because Chromatic gives converted legacy `viewports` entries the same names. That keeps mode names stable when you migrate a story from `viewports`.
+- **`disabledViewportModes` exists because merging changed.** A story-level `viewports` array used to replace the meta&#39;s array. `modes` objects merge instead, so a story that needs only some of the meta&#39;s widths has to turn the others off:
+
+```ts
+export default {
+  parameters: {
+    chromatic: {
+      modes: viewportModes(
+        chromaticViewports.googlePixel2,
+        chromaticViewports.ipadMini,
+        chromaticViewports.chromebook,
+      ),
+    },
+  },
+} as Meta&lt;typeof AppHeader&gt;;
+
+// Snapshots at the Chromebook width only
+export const CanExpandFullSizeMenu: Story = {
+  parameters: {
+    chromatic: {
+      modes: disabledViewportModes(
+        chromaticViewports.googlePixel2,
+        chromaticViewports.ipadMini,
+      ),
+    },
+  },
+};
+```
+
+### How EDS applies them
+
+- **Every component&#39;s `Default` story uses `themeModes`.** That gives a light and a dark snapshot at 1200 × 900.
+- **When `Default` already has viewport modes**, from its meta or its own parameters, it adds only `dark: themeModes.dark`. The viewport snapshots already render in light, so a separate `light` mode would be a duplicate:
+
+```ts
+export const Default: Story = {
+  parameters: {
+    chromatic: {
+      modes: {
+        ...viewportModes(
+          chromaticViewports.googlePixel2,
+          chromaticViewports.chromebook,
+        ),
+        dark: themeModes.dark,
+      },
+    },
+  },
+};
+```
+
+- **Other stories stay in light only.** Add `themeModes` to a story when its dark rendering differs in a way that `Default` doesn&#39;t cover.
 
 [storybook-docs]: https://storybook.js.org/docs
-[storybook-modes]: https://www.chromatic.com/docs/modes/</code></pre>
+[storybook-globals]: https://storybook.js.org/docs/essentials/toolbars-and-globals
+[storybook-addon-themes]: https://storybook.js.org/addons/@storybook/addon-themes
+[storybook-modes]: https://www.chromatic.com/docs/modes/
+[chromatic-modes-stacking]: https://www.chromatic.com/docs/modes/#stacking-modes
+[chromatic-modes-viewports]: https://www.chromatic.com/docs/modes/viewports/
+[mdn-light-dark]: https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/light-dark
+[mdn-color-scheme]: https://developer.mozilla.org/en-US/docs/Web/CSS/color-scheme</code></pre>
           </div>
         </div>
   </div>
@@ -23511,7 +24093,7 @@ for which utility classes to use when you need color tokens (in order of prefere
 These map to the higher-tier token names, and are semantic- (or component-) based.
 
 ```tsx
-&lt;div className=&quot;text-utility-interactive-primary-visited&quot;&gt;Option 1&lt;/div&gt;
+&lt;div className=&quot;text-utility-interactive-primary-visited dark:text-dark-utility-interactive-primary-visited&quot;&gt;Option 1&lt;/div&gt;
 ```
 
 #### ✅ Token name references using CSS variables
@@ -23519,7 +24101,7 @@ These map to the higher-tier token names, and are semantic- (or component-) base
 If there is no existing utility class for the use case, you can reference the token directly in a class. While less preferable to the above, this still plugs into EDS.
 
 ```tsx
-&lt;div className=&quot;bg-[var(--eds-theme-color-text-utility-interactive-primary-visited)]&quot;&gt;
+&lt;div className=&quot;bg-[var(--eds-theme-color-text-utility-interactive-primary-visited)] dark:bg-[var(--eds-dark-theme-color-text-utility-interactive-primary-visited)]&quot;&gt;
   Option 2
 &lt;/div&gt;
 ```
@@ -24105,7 +24687,7 @@ Use this table to decide which set of tokens to reach for:
 | How far above or below a reference value, or how much something changed | [Divergent palette](#divergent-palette) |
 | Edges in a graph, gridlines, axes | `eds-theme-color-border-utility-default-low-emphasis`, `-medium-emphasis` and `-high-emphasis` |
 | That there is no value to show | No fill, plus a dash or hatch. See [Absence of data](#absence-of-data). |
-| A label sitting on any of the fills above | `eds-theme-color-text-visualization-default` or `-inverse`. See [Text on visualization colors](#text-on-visualization-colors). |
+| A label sitting on any of the fills above | On a categorical fill, the matching `eds-theme-color-text-visualization-categorical-` token. On a scalar or divergent fill, `eds-theme-color-text-visualization-default` or `-inverse`. See [Text on visualization colors](#text-on-visualization-colors). |
 
 **NOTE**: Status is the most common reason to use utility colors inside a chart. Status in a chart means the same thing as status in a Tag, so it uses the same tokens. If you need color-coded marks that are not tied to a status, that is the categorical palette.
 
@@ -24113,11 +24695,11 @@ Use this table to decide which set of tokens to reach for:
 
 | Palette | Token prefix | Shape | For |
 | --- | --- | --- | --- |
-| Categorical | `eds-theme-color-background-visualization-categorical-` | 8 ordered slots plus an overflow slot, each with a high-emphasis value; the first 6 also have a low-emphasis value | Unordered groups: products, regions, cohorts, subject areas |
+| Categorical | `eds-theme-color-background-visualization-categorical-` | 8 ordered slots plus an overflow slot, each with a high-emphasis and a low-emphasis value | Unordered groups: products, regions, cohorts, subject areas |
 | Scalar | `eds-theme-color-background-visualization-scalar-` | A neutral basis plus 4 green steps, light to dark | Ordered magnitude: counts, coverage, density, bands |
 | Divergent | `eds-theme-color-background-visualization-divergent-` | 3 blue steps, a neutral basis, 3 orange steps | Distance from a reference: deltas, variance against plan, above or below target |
 
-Two text tokens, `eds-theme-color-text-visualization-default` and `eds-theme-color-text-visualization-inverse`, cover labels that sit on any fill from any palette. See [Text on visualization colors](#text-on-visualization-colors).
+Each categorical slot has its own text token for labels on its fill. Two shared text tokens, `eds-theme-color-text-visualization-default` and `eds-theme-color-text-visualization-inverse`, cover labels on scalar and divergent fills. See [Text on visualization colors](#text-on-visualization-colors).
 
 ### Rules that apply to every palette
 
@@ -24184,34 +24766,37 @@ High-emphasis values are the series fills. Use them for bars, areas, lines, poin
 
 | Token | Primitive | Hex |
 | --- | --- | --- |
-| `eds-theme-color-background-visualization-categorical-1-high-emphasis` | `green-450` | `#19955D` |
+| `eds-theme-color-background-visualization-categorical-1-high-emphasis` | `green-750` | `#0E442B` |
 | `eds-theme-color-background-visualization-categorical-2-high-emphasis` | `blue-550` | `#4D63CB` |
-| `eds-theme-color-background-visualization-categorical-3-high-emphasis` | `green-750` | `#0E442B` |
-| `eds-theme-color-background-visualization-categorical-4-high-emphasis` | `yellow-250` | `#CDB825` |
-| `eds-theme-color-background-visualization-categorical-5-high-emphasis` | `purple-650` | `#6E3A88` |
+| `eds-theme-color-background-visualization-categorical-3-high-emphasis` | `green-450` | `#19955D` |
+| `eds-theme-color-background-visualization-categorical-4-high-emphasis` | `yellow-200` | `#FAC33D` |
+| `eds-theme-color-background-visualization-categorical-5-high-emphasis` | `purple-750` | `#562D69` |
 | `eds-theme-color-background-visualization-categorical-6-high-emphasis` | `orange-550` | `#B8470F` |
 | `eds-theme-color-background-visualization-categorical-7-high-emphasis` | `blue-200` | `#98CDFF` |
 | `eds-theme-color-background-visualization-categorical-8-high-emphasis` | `red-250` | `#FF9C99` |
-| `eds-theme-color-background-visualization-categorical-other` | `neutral-250` | `#BCB9B6` |
+| `eds-theme-color-background-visualization-categorical-other-high-emphasis` | `neutral-250` | `#BCB9B6` |
 
-Low-emphasis values exist for slots 1 through 6 only.
+**NOTE**: `eds-theme-color-background-visualization-categorical-other` is deprecated and will be removed in the next major version. Use `categorical-other-high-emphasis`, which has the same value.
 
 | Token | Primitive | Hex |
 | --- | --- | --- |
 | `eds-theme-color-background-visualization-categorical-1-low-emphasis` | `green-100` | `#C2ECD9` |
 | `eds-theme-color-background-visualization-categorical-2-low-emphasis` | `blue-100` | `#D3EAFF` |
-| `eds-theme-color-background-visualization-categorical-3-low-emphasis` | `neutral-100` | `#E6E2DE` |
-| `eds-theme-color-background-visualization-categorical-4-low-emphasis` | `yellow-050` | `#FFFC93` |
+| `eds-theme-color-background-visualization-categorical-3-low-emphasis` | `green-100` | `#C2ECD9` |
+| `eds-theme-color-background-visualization-categorical-4-low-emphasis` | `yellow-050` | `#FFF2D2` |
 | `eds-theme-color-background-visualization-categorical-5-low-emphasis` | `purple-100` | `#F3E5FA` |
 | `eds-theme-color-background-visualization-categorical-6-low-emphasis` | `orange-100` | `#FFDCCA` |
+| `eds-theme-color-background-visualization-categorical-7-low-emphasis` | `blue-100` | `#D3EAFF` |
+| `eds-theme-color-background-visualization-categorical-8-low-emphasis` | `red-100` | `#F9DFDF` |
+| `eds-theme-color-background-visualization-categorical-other-low-emphasis` | `neutral-100` | `#E6E2DE` |
 
 ### Low-emphasis categorical colors
 
 Use the low-emphasis values sparingly. The only approved use today is the background of a Tag that labels a category, so that a Tag reading &quot;Region 2&quot; can share a slot with the series it describes. The Tag&#39;s text carries the meaning; the tint only reinforces the link to the chart.
 
-❌ Do not use low-emphasis values as series fills, area bands, table row tints or hover states. They are not distinct enough from each other to tell groups apart on their own, and slots 7, 8 and `other` have no low-emphasis value at all, so a chart that relied on them would break at the seventh series.
+❌ Do not use low-emphasis values as series fills, area bands, table row tints or hover states. They are not distinct enough from each other to tell groups apart on their own, and some slots share a tint outright.
 
-**NOTE**: Slot 3&#39;s low-emphasis value is a neutral rather than a light green, so that it is not a second light green beside slot 1&#39;s tint. Under red-green color blindness the two tints are still nearly identical, which is one more reason the Tag label, not the tint, carries the meaning.
+**NOTE**: Slots 1 and 3 share the same low-emphasis tint (`green-100`), as do slots 2 and 7 (`blue-100`). Two Tags with the same tint are told apart only by their label, which is one more reason the Tag label, not the tint, carries the meaning.
 
 ### Accessibility
 
@@ -24219,7 +24804,7 @@ Use the low-emphasis values sparingly. The only approved use today is the backgr
 - **The palette is not grayscale-safe.** Slots 2 and 6 have the same lightness, as do slots 4, 8 and `other`. In black and white print or for readers with no color perception, a legend or direct labels are what distinguish them. Slots 1 and 2, the two most-used, were deliberately pulled apart in lightness so that the common two-series chart does survive grayscale.
 - **Slot 8 and `other` are close under red-green color blindness.** When a chart runs to eight series plus an overflow bucket, label the overflow bucket directly rather than relying on the legend.
 - **Four slots are light.** Slots 4, 7, 8 and `other` sit below 3:1 against a white surface. They are fine as bar and area fills next to a legend. As a 1px line or a small scatter point they are weak, so give those marks extra stroke weight or a larger point size.
-- **Text on a categorical fill** follows the rule in [Text on visualization colors](#text-on-visualization-colors). Every low-emphasis value takes `text-visualization-default`, which also works for a Tag label.
+- **Text on a categorical fill** uses that slot&#39;s own text token. See [Text on visualization colors](#text-on-visualization-colors). Every low-emphasis value takes `text-visualization-categorical-low-emphasis`, which also works for a Tag label.
 
 ## Scalar palette
 
@@ -24303,9 +24888,9 @@ Use the divergent palette when the reader&#39;s question is &quot;how far from t
 | --- | --- | --- | --- |
 | `eds-theme-color-background-visualization-divergent-minus-3` | `blue-650` | `#3C4D9D` | Furthest below the reference |
 | `eds-theme-color-background-visualization-divergent-minus-2` | `blue-450` | `#5C76F3` | |
-| `eds-theme-color-background-visualization-divergent-minus-1` | `blue-200` | `#98CDFF` | Just below the reference |
+| `eds-theme-color-background-visualization-divergent-minus-1` | `blue-250` | `#88BBFA` | Just below the reference |
 | `eds-theme-color-background-visualization-divergent-basis` | `neutral-050` | `#F4F1EF` | The reference value |
-| `eds-theme-color-background-visualization-divergent-plus-1` | `orange-200` | `#FFB38D` | Just above the reference |
+| `eds-theme-color-background-visualization-divergent-plus-1` | `orange-250` | `#FFA070` | Just above the reference |
 | `eds-theme-color-background-visualization-divergent-plus-2` | `orange-450` | `#D0622C` | |
 | `eds-theme-color-background-visualization-divergent-plus-3` | `orange-650` | `#92380C` | Furthest above the reference |
 
@@ -24320,21 +24905,42 @@ Use the divergent palette when the reader&#39;s question is &quot;how far from t
 
 Put labels outside the mark whenever the chart allows it. Bars, lines and points take their label beside the mark, in `eds-theme-color-text-utility-default-primary`. Only heatmap cells, donut segments and graph node labels genuinely need text sitting on a visualization color.
 
-When text must sit on a fill, EDS provides two text tokens. Which one to use depends on the grade of the primitive behind the fill, and the rule is the same across all three palettes:
+When text must sit on a fill, which token to use depends on the palette.
+
+### On a categorical fill
+
+Each categorical slot has its own text token. Pair a fill with the text token of the same slot and emphasis, and do not work out black or white yourself: the per-slot token is what stays correct if a slot&#39;s fill changes.
+
+| Fill | Text token | Resolves to | Contrast |
+| --- | --- | --- | --- |
+| `categorical-1-high-emphasis` | `eds-theme-color-text-visualization-categorical-1-high-emphasis` | `white` | 11.17:1 |
+| `categorical-2-high-emphasis` | `eds-theme-color-text-visualization-categorical-2-high-emphasis` | `white` | 5.30:1 |
+| `categorical-3-high-emphasis` | `eds-theme-color-text-visualization-categorical-3-high-emphasis` | `black` | 5.50:1 |
+| `categorical-4-high-emphasis` | `eds-theme-color-text-visualization-categorical-4-high-emphasis` | `black` | 12.94:1 |
+| `categorical-5-high-emphasis` | `eds-theme-color-text-visualization-categorical-5-high-emphasis` | `white` | 10.63:1 |
+| `categorical-6-high-emphasis` | `eds-theme-color-text-visualization-categorical-6-high-emphasis` | `white` | 5.32:1 |
+| `categorical-7-high-emphasis` | `eds-theme-color-text-visualization-categorical-7-high-emphasis` | `black` | 12.51:1 |
+| `categorical-8-high-emphasis` | `eds-theme-color-text-visualization-categorical-8-high-emphasis` | `black` | 10.47:1 |
+| `categorical-other-high-emphasis` | `eds-theme-color-text-visualization-categorical-other-high-emphasis` | `black` | 10.75:1 |
+| Any `categorical-*-low-emphasis` | `eds-theme-color-text-visualization-categorical-low-emphasis` | `black` | 16.29:1 or higher |
+
+Matching icon tokens follow the same naming under `eds-theme-color-icon-visualization-categorical-`.
+
+### On a scalar or divergent fill
 
 | Fill | Text token |
 | --- | --- |
-| Primitive at grade 450 or lighter: every low-emphasis categorical value, `basis`, scalar steps 1 and 2, divergent steps minus 1, minus 2, plus 1 and plus 2, and categorical slots 1, 4, 7, 8 and `other` | `eds-theme-color-text-visualization-default` |
-| Primitive at grade 550 or darker: categorical slots 2, 3, 5 and 6, scalar steps 3 and 4, and divergent steps minus 3 and plus 3 | `eds-theme-color-text-visualization-inverse` |
+| Primitive at grade 450 or lighter: `basis`, scalar steps 1 and 2, and divergent steps minus 1, minus 2, plus 1 and plus 2 | `eds-theme-color-text-visualization-default` |
+| Primitive at grade 550 or darker: scalar steps 3 and 4, and divergent steps minus 3 and plus 3 | `eds-theme-color-text-visualization-inverse` |
 
 | Token | Primitive | Hex |
 | --- | --- | --- |
 | `eds-theme-color-text-visualization-default` | `black` | `#000000` |
 | `eds-theme-color-text-visualization-inverse` | `white` | `#FFFFFF` |
 
-Every pairing in the table meets 4.5:1. The tightest is the default text on divergent step minus 2.
+Every pairing on this page meets 4.5:1. The tightest are white on categorical slot 2 (5.30:1) and black on divergent step minus 2 (5.34:1).
 
-**NOTE**: `text-visualization-default` is black rather than the default primary text color, because the primary text color does not reach 4.5:1 on the mid-tone fills: categorical slot 1, scalar step 2, and divergent steps minus 2 and plus 2. Use the primary text color for labels beside a mark and the visualization text tokens for labels on a fill.
+**NOTE**: The visualization text tokens are black rather than the default primary text color, because the primary text color does not reach 4.5:1 on the mid-tone fills: categorical slot 3, scalar step 2, and divergent steps minus 2 and plus 2. Use the primary text color for labels beside a mark and the visualization text tokens for labels on a fill.
 
 Three constraints apply to any text on a fill:
 
@@ -24348,12 +24954,11 @@ Some visualization tokens resolve to the same primitive as a utility token. This
 
 | Visualization token | Shares a primitive with | Why it is acceptable |
 | --- | --- | --- |
-| `categorical-4-high-emphasis` (`yellow-250`) | `eds-theme-color-background-utility-warning-high-emphasis` | A slot 4 Tag or fill only ever appears beside slots 1 through 3, because slots are taken in order, so the context makes it a category rather than a warning. Do not place warning Tags inside a plot area that uses slot 4. |
-| `categorical-1-high-emphasis` (`green-450`) | `eds-theme-color-border-utility-focus` | A focused slot 1 mark gets a ring the color of its own fill. Charts should draw a two-tone focus ring, an inner white stroke inside the focus color. |
+| `categorical-3-high-emphasis` (`green-450`) | `eds-theme-color-border-utility-focus` | A focused slot 3 mark gets a ring the color of its own fill. Charts should draw a two-tone focus ring, an inner white stroke inside the focus color. |
 | `scalar-3` (`green-550`) | `eds-theme-color-background-utility-favorable-high-emphasis` | A scalar ramp is never used in the same plot area as status fills. |
-| `categorical-3-high-emphasis` and `scalar-4` (`green-750`) | Each other | Categorical and scalar fills never share a plot area. |
+| `categorical-1-high-emphasis` and `scalar-4` (`green-750`) | Each other | Categorical and scalar fills never share a plot area. |
 | `scalar-basis` and `divergent-basis` (`neutral-050`) | Each other | Deliberate. One value means &quot;the reference point&quot; in both palettes. |
-| `categorical-other` (`neutral-250`) | Close to `eds-theme-color-background-utility-disabled-medium-emphasis` | Gray means &quot;present, not the subject&quot; in a chart. Axis labels and values resolve the question before color has to. |
+| `categorical-other-high-emphasis` (`neutral-250`) | Close to `eds-theme-color-background-utility-disabled-medium-emphasis` | Gray means &quot;present, not the subject&quot; in a chart. Axis labels and values resolve the question before color has to. |
 </code></pre>
           </div>
         </div>

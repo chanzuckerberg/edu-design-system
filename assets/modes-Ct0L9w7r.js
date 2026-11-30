@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";function t(...e){return Object.fromEntries(e.map(e=>[`${e}px`,{viewport:e}]))}function n(...e){return Object.fromEntries(e.map(e=>[`${e}px`,{disable:!0}]))}var r;function i(){return(i=e((()=>{r={light:{theme:`light`},dark:{theme:`dark`}}})))()}export{t as i,i as n,r,n as t};
