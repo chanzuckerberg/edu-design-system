@@ -184,10 +184,11 @@ const DataTableContext = createContext<Pick<DataTableProps, 'size'>>({
  * Tables scroll horizontally when their width exceeds the available space, and vertically when a
  * height is set; the first column is sticky by default. Sortable column headers reveal a sort
  * indicator on hover and toggle between ascending and descending on click, with only one column
- * sorted at a time. When selectable, a leading column of checkboxes is added; the header checkbox
- * selects or deselects all rows and shows an indeterminate state for partial selections. Action
- * cells sit on the trailing edge, contain no more than three (typically tertiary, icon-only)
- * buttons, and are shown on hover by default.
+ * sorted at a time. On touch devices, which can't hover, unsorted columns always show their sort
+ * indicator so the control stays discoverable. When selectable, a leading column of checkboxes
+ * is added; the header checkbox selects or deselects all rows and shows an indeterminate state
+ * for partial selections. Action cells sit on the trailing edge, contain no more than three
+ * (typically tertiary, icon-only) buttons, and are shown on hover by default.
  *
  * ## Content & Accessibility
  *

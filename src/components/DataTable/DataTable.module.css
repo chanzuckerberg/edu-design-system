@@ -136,14 +136,17 @@
 /**
  * Only the column controlling the sort shows a sort glyph. Unsorted sortable columns keep
  * the button in place (so the layout doesn't shift and it stays reachable by keyboard), and
- * reveal it on hover or keyboard focus.
+ * reveal it on hover or keyboard focus. Devices that can't hover (touch) always show it, so
+ * the control stays discoverable.
  */
-.data-table__sort-button--unsorted {
-  opacity: 0;
+@media (hover: hover) {
+  .data-table__sort-button--unsorted {
+    opacity: 0;
 
-  .data-table__header-cell:hover &,
-  &:focus-visible {
-    opacity: 1;
+    .data-table__header-cell:hover &,
+    &:focus-visible {
+      opacity: 1;
+    }
   }
 }
 
