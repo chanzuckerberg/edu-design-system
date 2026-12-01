@@ -210,11 +210,11 @@ Components: [ToastNotification](/?path=/docs/components-toastnotification--summa
 - **Tone:** routine toasts ("Saved," "Copied to clipboard") are plain, with no exclamation point. When it's unclear
   whether a moment is significant, default to plain. An exclamation point is earned.
 - **Actions:** rare. Add one (such as "Undo") only when it's the clearest way to offer a time-sensitive recovery.
-- **Name the item:** "Q3 report deleted." not "Item deleted." The name confirms the right thing happened.
+- **Name the item:** "Q3 report deleted," not "Item deleted." The name confirms the right thing happened.
 - **Partial results:** give the count and say what happened to the rest. "Uploaded 18 of 20 files. The rest are over
   10MB."
-- **Punctuation:** every full-sentence toast ends with a period, including error toasts ("This invitation has
-  expired.").
+- **Punctuation:** fragments take no period ("Saved," "Copied to clipboard"). Every full-sentence toast ends with
+  one, including error toasts ("This invitation has expired.").
 - **Downloads and exports** use one shape everywhere: "Downloading [name] as [format]…" ("Downloading Q3 report as
   CSV…"). Don't alternate with "Preparing your download" or "Q3 report is downloading."
 
@@ -222,9 +222,9 @@ Components: [ToastNotification](/?path=/docs/components-toastnotification--summa
 
 | Situation            | Copy                                    |
 | -------------------- | --------------------------------------- |
-| Routine save         | "Saved."                                |
-| Copy action          | "Copied to clipboard."                  |
-| Destructive action   | "Q3 report deleted."                    |
+| Routine save         | "Saved"                                 |
+| Copy action          | "Copied to clipboard"                   |
+| Destructive action   | "Q3 report deleted"                     |
 | First-time milestone | "Nice! You created your first project." |
 
 ## Loading states
@@ -326,7 +326,7 @@ Push, email, and in-app notifications. A toast can lean on what just happened, b
 second ago. A notification can't. It arrives hours later, next to notifications from everything else, so it has to
 carry its own context.
 
-- **Name the product.** "Saved." is a fine toast and a useless notification.
+- **Name the product.** "Saved" is a fine toast and a useless notification.
 - **Name the specific thing.** Not "Your report finished" but "Your Q3 budget report finished." Someone with
   several in progress needs to know which one.
 - **Say what changed, not that something changed.** "3 files failed to upload" beats "There are updates to
@@ -367,7 +367,7 @@ Destructive confirmations follow the stricter [Destructive actions](#destructive
 | Situation                 | Copy                                                                |
 | ------------------------- | ------------------------------------------------------------------- |
 | Unsaved work              | "Save changes before leaving?" / "Save changes" / "Discard changes" |
-| Informational, one action | "Your share link is ready." / "Copy link" / "Got it"                |
+| Informational, one action | "Your share link is ready" / "Copy link" / "Got it"                 |
 | Small input               | "Name this folder," a labeled field, then "Save folder" / "Cancel"  |
 
 **Don't:**
@@ -462,7 +462,7 @@ alone.
 
 - Lead with what's happening and what it means for them, then what to do.
 - With a title and a body, the body adds only what the title can't carry.
-- Full-sentence titles end with a period. Fragment titles ("Query failed") don't.
+- Titles take no end punctuation ("Query failed"). If the title needs to be a full sentence, it belongs in the body.
 - No exclamation points, including on favorable alerts. Those states last, so they're routine.
 - **Length:** aim for 25 words or fewer, title and body together. 3 sentences is the hard limit. Anything longer
   belongs on the page or in docs, with the alert linking to it.
