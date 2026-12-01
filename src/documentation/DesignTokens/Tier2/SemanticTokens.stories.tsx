@@ -197,6 +197,7 @@ export const TextVisualization: Story = {
  * Icon visualization tokens color icons that sit on a background visualization fill.
  *
  * - Each one resolves to the same color as the text visualization token of the same palette and step
+ * - We currently use the text tokens for any uses in utility clasess (e.g., Tailwind)
  */
 export const IconVisualization: Story = {
   args: {
@@ -208,7 +209,7 @@ export const IconVisualization: Story = {
         if (column === 'figma') {
           return '→ icon/visualization/' + getSpecifier(name, filterTerm);
         } else {
-          return 'icon-visualization-' + getSpecifier(name, filterTerm);
+          return 'text-visualization-' + getSpecifier(name, filterTerm);
         }
       },
     ),
