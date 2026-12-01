@@ -149,17 +149,20 @@ const CheckboxInput = React.forwardRef<HTMLInputElement, CheckboxInputProps>(
  *
  * ### Do's
  *
- * * Use group labels to describe the action taken within a group of checkboxes.
- * * Keep labels to a few words (ideally 3 or fewer) and use sentence case.
- * * Use the first person when a checkbox indicates the user accepting something, e.g. "I agree to...".
- * * Only use helper text when necessary to explain the action or its results.
- * * In error messages, describe the issue and what to do about it.
+ * * Use group labels to describe the action taken within a group of checkboxes ("Choose the grades this covers").
+ * * Keep labels to 5 words or fewer and use sentence case ("Email me when exports finish", not "Email Notifications When Exports Finish Processing").
+ * * Write labels so checking the box makes the statement true ("Include archived projects").
+ * * Use the first person when a checkbox indicates the user accepting something ("I agree to the terms of use"). Consent labels can run past 5 words.
+ * * Only use helper text when necessary to explain the action or its results ("You can change this later in Settings.").
+ * * In error messages, describe the issue and what to do about it ("Accept the terms of use to continue.", not "Required").
  *
  * ### Don'ts
  *
- * * Use helper text by default; consider better group labels first.
- * * Use end punctuation on group labels.
- * * Truncate labels.
+ * * Don't use helper text by default; consider better group labels first ("Notify me about" as the group label instead of a note under each box).
+ * * Don't use end punctuation on group labels or option labels ("Grades", not "Grades:").
+ * * Don't truncate labels; rewrite them shorter ("Email me weekly", not "Email me a weekly summary of…").
+ * * Don't write labels in the negative ("Email me updates", not "Don't email me updates").
+ * * Don't use a single checkbox for a setting that takes effect right away; use `Toggle` ("Dark mode" is a toggle).
  */
 export const Checkbox = Object.assign(
   forwardRef<HTMLInputElement, CheckboxProps>((props, ref) => {

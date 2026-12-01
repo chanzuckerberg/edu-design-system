@@ -58,8 +58,16 @@ export type InputChipProps = {
  *
  * ### Do's
  *
- * * Keep labels to 1-2 words.
- * * Represent one piece of information per chip (a discrete thing, grouping, or category).
+ * * Keep labels to 1–2 words ("Grade 3", not "Grade 3 students").
+ * * Represent one piece of information per chip (a discrete thing, grouping, or category) ("Math" and "Grade 3" as two chips, not "Math, Grade 3").
+ * * Use sentence case ("Early access", not "Early Access").
+ * * Show just the value when the field is already visible ("Verified", not "Status: Verified").
+ * * Give the remove button an accessible name that includes the chip's value (`aria-label="Remove Verified"`).
+ *
+ * ### Don'ts
+ *
+ * * Don't use end punctuation ("Verified", not "Verified.").
+ * * Don't truncate chip text; shorten the value ("Grade 3 math", not "Grade 3 mathem…").
  */
 export const InputChip = ({
   className,

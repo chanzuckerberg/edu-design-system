@@ -139,15 +139,17 @@ export type TabContextArgs = {
  *
  * ### Do's
  *
- * * Order tabs by priority or importance from left to right.
- * * Ensure labels clearly communicate the contents of the tab.
- * * Limit labels to 1 or 2 words.
- * * Use sentence case for each label.
+ * * Order tabs by priority or importance from left to right ("Active", "Archived", "All").
+ * * Ensure labels clearly communicate the contents of the tab ("Archived", not "Other").
+ * * Limit labels to 1 or 2 words ("Version history", not "See version history").
+ * * Use sentence case for each label ("Version history", not "Version History").
  *
  * ### Don'ts
  *
  * * Don't repeat page-level information as part of the label (e.g. use "All" rather than "All groups").
- * * Don't truncate tab labels; consider alternative labels before settling for truncation.
+ * * Don't truncate tab labels; consider alternative labels before settling for truncation ("Archived", not "Archived proj…").
+ * * Don't use end punctuation ("Active", not "Active.").
+ * * Don't use icons as the only tab label (a star icon with no "Favorites" text).
  */
 export const TabGroup = ({
   activeIndex = 0,

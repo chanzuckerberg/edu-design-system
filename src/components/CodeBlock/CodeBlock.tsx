@@ -56,12 +56,16 @@ export type CodeBlockProps = {
  *
  * ### Do's
  *
- * * Use `CodeBlock` when you want to format and display any multi-line code to the user.
- * * Use `CodeBlock` when a single-line code block applies to command line snippets, or other code which has complex, lengthy text.
+ * * Use `CodeBlock` when you want to format and display any multi-line code to the user (a 6-line config example).
+ * * Use `CodeBlock` when a single-line code block applies to command line snippets, or other code which has complex, lengthy text (`npm install @chanzuckerberg/eds`).
+ * * Set `language` to the code's language, so it gets the right syntax highlighting (`language="bash"`, `language="json"`).
+ * * Name the language or tool in the text or heading right before the block, because `language` only sets highlighting and isn't shown or announced ("Install with npm:", "Example request (JSON)").
+ * * Use `copyStyle="text"` for snippets people are expected to run, so the button says "Copy" (install commands).
  *
  * ### Don'ts
  *
- * * Avoid using `CodeBlock` for single-word code snippets. Instead use the `Text` component with one of the `code-*` presets.
+ * * Avoid using `CodeBlock` for single-word code snippets. Instead use the `Text` component with one of the `code-*` presets (`API_KEY` inline in a sentence).
+ * * Don't rely on syntax colors alone to explain the code; say what matters in the surrounding text ("Replace `YOUR_KEY` with your API key.").
  *
  * ## Resources
  *

@@ -81,17 +81,17 @@ export interface PageNotificationCSSProperties extends React.CSSProperties {
  *
  * ### Do's
  *
- * * Focus on a single message or piece of information.
- * * Ensure users can get the basic message and take action by scanning just the heading and CTA(s).
- * * Title: be short and descriptive, communicate the main message, and use sentence case.
- * * Body: keep to 1-2 sentences and use sentence case.
+ * * Focus on a single message or piece of information ("Your organization isn't verified yet").
+ * * Ensure users can get the basic message and take action by scanning just the heading and CTA(s) ("Verification pending" + "Check status").
+ * * Title: be short and descriptive, communicate the main message, and use sentence case ("Verification pending").
+ * * Body: keep to 1–2 sentences and use sentence case ("We'll email you when it's done. This usually takes 2 business days.").
  *
  * ### Don'ts
  *
- * * Don't rely on color to convey meaning.
- * * Don't punctuate the end of the title.
- * * Don't repeat or paraphrase information from the heading in the body.
- * * Don't truncate content; if more information is needed, link to it or consider a different component.
+ * * Don't rely on color to convey meaning (a warning also says "Action needed" in words).
+ * * Don't punctuate the end of the title ("Verification pending", not "Verification pending.").
+ * * Don't repeat or paraphrase information from the heading in the body ("Verification pending" over "Your verification is pending.").
+ * * Don't truncate content; if more information is needed, link to it or consider a different component ("See verification steps" link).
  */
 export const PageNotification = ({
   buttonLayout = 'vertical',

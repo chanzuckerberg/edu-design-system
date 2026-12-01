@@ -147,14 +147,20 @@ export interface ButtonCSSProperties extends React.CSSProperties {
  *
  * ### Do's
  *
- * * Use a label that indicates what will happen after the button is clicked.
- * * Start with a verb that encourages action.
- * * Use sentence case and try to stay to 3 or fewer words.
- * * Use the *{verb} + {noun}* formula, except for common actions like "Done", "Close", "Cancel", "Add", or "Delete".
+ * * Use a label that indicates what will happen after the button is clicked ("Save changes", not "OK").
+ * * Start with a verb that encourages action ("Create project", not "New project").
+ * * Use sentence case and try to stay to 3 or fewer words ("Invite collaborators", not "Invite Your Team Members").
+ * * Use the *{verb} + {noun}* formula, except for common actions like "Done", "Close", "Cancel", "Add", or "Delete" ("Download report"; "Done" on its own is fine).
+ * * Name the object on destructive buttons, even when the dialog already names it ("Delete project", not "Delete").
+ * * While a button is loading, change the label to a present-progressive verb with an ellipsis ("Saving…", not "Please wait").
+ * * Give icon-only buttons an accessible name that says the action (`aria-label="Close dialog"`, not `aria-label="X"`).
+ * * Use the standard label when the action is listed in the button table in Content Guidelines > Component Patterns ("Sign out", not "Log out").
+ * * When a button is disabled, say why in visible helper text next to it, not in a tooltip ("Add a name to create the key.").
  *
  * ### Don'ts
  *
- * * Use punctuation.
+ * * Don't use end punctuation ("Save", not "Save.").
+ * * Don't use "Yes" / "No" or "OK" / "Cancel" for a decision; label each button with its action ("Delete project" / "Keep project").
  */
 export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
   (

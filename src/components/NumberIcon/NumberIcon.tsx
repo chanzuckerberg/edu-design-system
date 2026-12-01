@@ -76,6 +76,19 @@ export interface NumberIconCSSProperties extends React.CSSProperties {
  * * Be sure the number icon size is consistent throughout your application.
  * * When used next to text, the number icon should be center-aligned.
  * * Adding adequate space around the icon allows for legibility and touch. A minimum touch target area of 48px is recommended.
+ *
+ * ## Content & Accessibility
+ *
+ * ### Do's
+ *
+ * * Pair every `NumberIcon` with visible text that says what the step is ("2" next to "Add collaborators").
+ * * Give it an accessible name that includes the total when it shows progress ("Step 2 of 5").
+ * * Number steps in the order people need to do them (1 "Create organization", 2 "Verify domain").
+ *
+ * ### Don'ts
+ *
+ * * Don't use `NumberIcon` on its own to carry meaning; the number alone doesn't tell people what the step is (a "3" with no label).
+ * * Don't use it to show a count of items, like unread messages; that's a badge, not a step ("3" unread on an inbox icon).
  */
 export const NumberIcon = ({
   className,

@@ -91,15 +91,18 @@ export type AppFooterEventHandler = (
  *
  * ### Do's
  *
- * * Include links with brief text.
- * * Include at most one logo, pointing to either the home page for the organization, or the application.
+ * * Include links with brief text ("Privacy policy").
+ * * Include at most one logo, pointing to either the home page for the organization, or the application (one logo linking to the home page).
+ * * Use sentence case for link text ("Terms of use", not "Terms Of Use").
+ * * Name the destination in each link ("Contact support", not "Help").
+ * * When a footer link leaves the site, use the `open-in-new` icon after the link text, as with any standalone link ("Privacy policy" plus the arrow).
  *
  * ### Don'ts
  *
- * * Don't use overly verbose text for any link; keep them to 1-3 words each.
+ * * Don't use overly verbose text for any link; keep them to 1–3 words each ("Accessibility", not "Our commitment to accessibility").
  * * Don't use the AppFooter when working on a Single-page Application (SPA).
- * * Don't use a logo for any logged-in experience. Logos in `AppFooter` are just for
- *   landing/marketing pages.
+ * * Don't use a logo for any logged-in experience. Logos in `AppFooter` are just for landing/marketing pages (no logo in the footer of a signed-in dashboard).
+ * * Don't use end punctuation on links ("Contact us", not "Contact us.").
  *
  * ## Resources
  *

@@ -554,20 +554,31 @@ const ModalContent = (props: ModalContentProps) => {
  *
  * ### Do's
  *
- * * Use a primary title, body text, and a primary CTA. All other modal content is optional.
- * * Use a verb-noun question or statement for the primary title.
- * * Ensure people can scan the heading and CTAs and know what to do even if they skip the body text.
- * * Keep primary titles and subtitles to a max of 2 lines each.
- * * Use either a short phrase or a full sentence for subtitles.
- * * Keep section titles to less than 1 line; preferably a short phrase.
- * * Break up information with section titles for scanability.
- * * Try to avoid scrolling text within a modal.
+ * * Use a primary title, body text, and a primary CTA. All other modal content is optional ("Save changes before leaving?" / one sentence / "Save changes").
+ * * Use a verb-noun question or statement for the primary title ("Delete project?", "Name this folder").
+ * * Ensure people can scan the heading and CTAs and know what to do even if they skip the body text ("Delete project?" with "Delete project" / "Keep project").
+ * * Keep primary titles and subtitles to a max of 2 lines each, and titles to 8 words or fewer ("Save changes before leaving?").
+ * * Use sentence case for titles ("Invite collaborators", not "Invite Collaborators").
+ * * Use either a short phrase or a full sentence for subtitles ("Changes apply to new reports only.").
+ * * Keep section titles to less than 1 line; preferably a short phrase ("Permissions").
+ * * Break up information with section titles for scanability ("Details", "Permissions").
+ * * Try to avoid scrolling text within a modal; keep the body to about 30 words (if it needs more, use a page).
+ * * Label buttons so each makes sense read alone ("Save changes" / "Discard changes", not "OK" / "Cancel").
  *
  * ### Don'ts
  *
- * * Include long headings or body text. The more words, the less likely people are to read any of it.
- * * Include long passages of informative text in a modal. Use a short summary and then link to a help article, FAQ etc.
- * * Avoid applying inline stylistic modifications to the Modal.Title sub-component. Use the defaults or preset props where present.
+ * * Don't include long headings or body text. The more words, the less likely people are to read any of it ("Delete project?", not "Are you sure you want to permanently delete this project and everything in it?").
+ * * Don't include long passages of informative text in a modal. Use a short summary and then link to a help article, FAQ etc. ("See how scoring works" link instead of three paragraphs).
+ * * Avoid applying inline stylistic modifications to the Modal.Title sub-component. Use the defaults or preset props where present (no `style={{ fontSize: 24 }}` on `Modal.Title`).
+ * * Don't use end punctuation on the title, unless it's a question ("Name this folder", not "Name this folder.").
+ * * Don't title a modal "Confirm" or "Are you sure?"; neither says what's being decided ("Delete project?", not "Are you sure?").
+ *
+ * ### Destructive confirmations
+ *
+ * * Say plainly when an action can't be undone, and only then ("Delete file? This can't be undone."; archiving gets no warning).
+ * * Use "Delete" when something is destroyed and "Remove" when it's taken out of a context and can come back ("Delete project" / "Remove Alex from this project").
+ * * For actions that affect other people or data, list the consequences and ask people to type the item's name to confirm ("This will remove access for all 6 collaborators. Type the project name to confirm.").
+ * * In bulk actions, name how many can't be restored ("Delete 5 projects? 2 of them can't be restored.").
  *
  * ## Resources
  *

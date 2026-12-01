@@ -47,8 +47,9 @@ export type FieldLabelProps = {
  * controls that render a label for you also expose it as a subcomponent, so `InputField.Label` and
  * `TextareaField.Label` are this component.
  *
- * For guidance on how to word a label, see the do's and don'ts on the control itself (for example,
- * `InputField`).
+ * For guidance on how to word a label, see the do's and don'ts on the control itself. For example,
+ * `InputField.Label` follows the `InputField` label guidance ("Organization name", 3 words or fewer,
+ * no colon).
  */
 export const FieldLabel = React.forwardRef<HTMLLabelElement, FieldLabelProps>(
   ({ children, className, htmlFor, size = 'lg', disabled, ...other }, ref) => {

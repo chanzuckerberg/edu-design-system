@@ -31,6 +31,21 @@ type ButtonGroupProps = {
 
 /**
  * A container for buttons grouped together horizontally or vertically.
+ *
+ * ## Content & Accessibility
+ *
+ * ### Do's
+ *
+ * * Write each button label so it makes sense on its own, without reading the others ("Save draft" / "Publish", not "Save" / "Save").
+ * * Name the alternative in the secondary button, not a generic dismissal ("Save changes" / "Discard changes", not "Save changes" / "Cancel").
+ * * Use parallel labels across the group: same pattern, similar length ("Approve" / "Deny" / "Clarify").
+ * * Follow the `Button` content guidelines for each label ("Create API key", not "Create Key.").
+ *
+ * ### Don'ts
+ *
+ * * Don't pair "Yes" / "No" or "OK" / "Cancel" unless the choice is trivial and the question is short ("Leave page?" with "Leave" / "Stay" is clearer than "OK" / "Cancel").
+ * * Don't put two buttons with the same label in one group ("Save" twice in one footer).
+ * * Don't group more than 3 buttons; put the rest in a `Menu` ("Edit", "Share", and a "More actions" menu).
  */
 export function ButtonGroup({
   children,
