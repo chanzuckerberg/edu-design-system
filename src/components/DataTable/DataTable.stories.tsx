@@ -288,6 +288,9 @@ const sortableColumns = [
  * sorting state. Only the column controlling the sort shows a sort glyph; the other sortable
  * columns reveal theirs on hover or keyboard focus. On touch devices, which can't hover, every
  * sortable column shows its glyph. Clicking cycles ascending, descending, then unsorted.
+ *
+ * Shift-click a column to add it to the sort instead of replacing it (multi-sort, Tanstack's
+ * default). Every column in the sort shows its glyph.
  */
 export const Sortable: StoryObj<Args> = {
   args: {

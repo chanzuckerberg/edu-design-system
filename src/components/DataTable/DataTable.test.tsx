@@ -104,6 +104,28 @@ describe('<DataTable />', () => {
         .forEach((button) => expect(button).toHaveClass(unsortedClass));
     });
 
+    it('adds a column to the sort on shift-click in the Sortable story', async () => {
+      const user = userEvent.setup();
+      render(<Sortable />);
+
+      const [lastName] = screen.getAllByRole('button', {
+        name: 'Sort Ascending',
+      });
+      await user.keyboard('{Shift>}');
+      await user.click(lastName);
+      await user.keyboard('{/Shift}');
+
+      // First Name keeps its sort, and Last Name joins it
+      const sorted = screen.getAllByRole('button', { name: 'Sort Descending' });
+      expect(sorted).toHaveLength(2);
+      expect(sorted).toContain(lastName);
+      sorted.forEach((button) =>
+        expect(button).not.toHaveClass(
+          styles['data-table__sort-button--unsorted'],
+        ),
+      );
+    });
+
     it('renders a sub-label without a label', () => {
       render(<DataTable.HeaderCell subLabel="Given Name" />);
 
