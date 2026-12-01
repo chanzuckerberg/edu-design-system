@@ -1878,7 +1878,7 @@
               },
               "placeholder": {
                 "value": "{eds.color.neutral.200}",
-                "description": "Placeholder icon such as \u201cSearch for\u2026\u201d instructions in a search bar.",
+                "description": "Placeholder icon such as 'Search for' instructions in a search bar.",
                 "group": "color"
               }
             },
@@ -2198,7 +2198,7 @@
               },
               "placeholder": {
                 "value": "{eds.color.neutral.200}",
-                "description": "Placeholder text such as \u201cSearch for\u2026\u201d instructions in a search bar.",
+                "description": "Placeholder text such as 'Search for' instructions in a search bar.",
                 "group": "color"
               }
             },
