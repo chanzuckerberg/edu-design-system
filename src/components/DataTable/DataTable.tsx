@@ -442,9 +442,10 @@ function sortAttrs(
       };
     case SORT_DIRECTION.default:
     default:
+      // Unsorted columns preview the next direction, hidden until hover or focus
       return {
         'aria-label': 'Sort Ascending',
-        icon: 'arrows-circular',
+        icon: 'arrow-up',
       };
   }
 }
@@ -497,6 +498,10 @@ export const DataTableHeaderCell = ({
     )}
     {isSortable && sortDirection && (
       <Button
+        className={clsx(
+          sortDirection === SORT_DIRECTION.default &&
+            styles['data-table__sort-button--unsorted'],
+        )}
         iconLayout="icon-only"
         onClick={onSortClick}
         rank="tertiary"
