@@ -1,4 +1,5 @@
 import { generateSnapshots } from '@chanzuckerberg/story-utils';
+import { composeStories } from '@storybook/react-vite';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import React from 'react';
@@ -8,6 +9,8 @@ import * as stories from './DataTable.stories';
 import type { StoryFile } from '../../../.storybook/utility-types';
 import { utils as DataTableUtils } from '../../components/DataTable';
 import styles from './DataTable.module.css';
+
+const { Sortable } = composeStories(stories);
 
 describe('<DataTable />', () => {
   generateSnapshots(stories as StoryFile);
@@ -46,6 +49,59 @@ describe('<DataTable />', () => {
       expect(
         screen.getByRole('button', { name: 'Remove sort' }),
       ).toBeInTheDocument();
+    });
+
+    it('hides the sort glyph until hover or focus when unsorted', () => {
+      const { rerender } = render(
+        <DataTable.HeaderCell isSortable>Name</DataTable.HeaderCell>,
+      );
+      expect(
+        screen.getByRole('button', { name: 'Sort Ascending' }),
+      ).toHaveClass(styles['data-table__sort-button--unsorted']);
+
+      rerender(
+        <DataTable.HeaderCell isSortable sortDirection="ascending">
+          Name
+        </DataTable.HeaderCell>,
+      );
+      expect(
+        screen.getByRole('button', { name: 'Sort Descending' }),
+      ).not.toHaveClass(styles['data-table__sort-button--unsorted']);
+
+      rerender(
+        <DataTable.HeaderCell isSortable sortDirection="descending">
+          Name
+        </DataTable.HeaderCell>,
+      );
+      expect(
+        screen.getByRole('button', { name: 'Remove sort' }),
+      ).not.toHaveClass(styles['data-table__sort-button--unsorted']);
+    });
+
+    it('shows a sort glyph only on the sorted column in the Sortable story', async () => {
+      const user = userEvent.setup();
+      render(<Sortable />);
+
+      const unsortedClass = styles['data-table__sort-button--unsorted'];
+      expect(
+        screen.getByRole('button', { name: 'Sort Descending' }),
+      ).not.toHaveClass(unsortedClass);
+      const unsorted = screen.getAllByRole('button', {
+        name: 'Sort Ascending',
+      });
+      expect(unsorted).toHaveLength(2);
+      unsorted.forEach((button) => expect(button).toHaveClass(unsortedClass));
+
+      // Sorting another column moves the glyph to it
+      await user.click(unsorted[0]);
+      expect(unsorted[0]).toHaveAccessibleName('Sort Descending');
+      expect(unsorted[0]).not.toHaveClass(unsortedClass);
+      expect(
+        screen.getAllByRole('button', { name: 'Sort Ascending' }),
+      ).toHaveLength(2);
+      screen
+        .getAllByRole('button', { name: 'Sort Ascending' })
+        .forEach((button) => expect(button).toHaveClass(unsortedClass));
     });
 
     it('renders a sub-label without a label', () => {
