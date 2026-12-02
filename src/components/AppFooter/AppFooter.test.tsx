@@ -195,7 +195,7 @@ describe('<AppFooter />', () => {
   );
 
   describe('external links', () => {
-    it('opens an isExternal item in a new tab, with the open-in-new icon', () => {
+    it('opens an isExternal item in a new tab, with the icon and a new-tab notice', () => {
       render(
         <AppFooter
           navItems={[
@@ -210,18 +210,21 @@ describe('<AppFooter />', () => {
         />,
       );
 
-      const link = screen.getByRole('link', { name: 'Community forum' });
+      const link = screen.getByRole('link', {
+        name: 'Community forum, opens in a new tab',
+      });
       expect(link).toHaveAttribute('target', '_blank');
       expect(link).toHaveAttribute('rel', 'noopener noreferrer');
       expect(link.querySelector(`.${linkStyles['link__icon']}`)).not.toBeNull();
     });
 
-    it('leaves other items in the same tab, with no icon', () => {
+    it('leaves other items in the same tab, with no icon or notice', () => {
       render(<AppFooter navItems={NAV_ITEMS} title="text" />);
 
       const link = screen.getByRole('link', { name: 'Support' });
       expect(link).not.toHaveAttribute('target');
       expect(link).not.toHaveAttribute('rel');
+      expect(link).not.toHaveAttribute('aria-label');
       expect(link.querySelector(`.${linkStyles['link__icon']}`)).toBeNull();
     });
   });

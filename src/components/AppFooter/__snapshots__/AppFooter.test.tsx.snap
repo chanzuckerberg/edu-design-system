@@ -453,6 +453,7 @@ exports[`<AppFooter /> > WithExternalLinks story renders snapshot 1`] = `
         class="_app-footer__nav-item_693f0c"
       >
         <a
+          aria-label="Community forum, opens in a new tab"
           class="_link_d78ce8 _link--context-standalone_d78ce8 _link--emphasis-low_d78ce8 _link--size-xs_d78ce8 _link--variant-inverse_d78ce8"
           href="https://example.org/forum"
           rel="noopener noreferrer"
