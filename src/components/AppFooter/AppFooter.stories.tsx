@@ -50,7 +50,7 @@ export default {
     ],
   },
 
-  tags: ['autodocs', 'beta', 'version:2.0.0'],
+  tags: ['autodocs', 'beta', 'version:2.1.0'],
 } as Meta<typeof AppFooter>;
 
 type Story = StoryObj<typeof AppFooter>;
@@ -110,6 +110,28 @@ export const LowEmphasis: Story = {
     ...Default.args,
     title: undefined,
     emphasis: 'low',
+  },
+};
+
+/**
+ * Links with `isExternal` open in a new tab and show the `open-in-new` icon after the link text.
+ */
+export const WithExternalLinks: Story = {
+  args: {
+    ...WithCopyright.args,
+    navItems: [
+      {
+        type: 'link',
+        name: 'Support',
+        href: '#support',
+      },
+      {
+        type: 'link',
+        name: 'Community forum',
+        href: 'https://example.org/forum',
+        isExternal: true,
+      },
+    ],
   },
 };
 
