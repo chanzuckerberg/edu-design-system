@@ -150,10 +150,32 @@ jobs:
       - name: Validate commits commitlint
         # This workflow can also be triggered via "workflow_call".
         # Since it's a push event we have access to these properties https://docs.github.com/en/webhooks/webhook-events-and-payloads#push
-        # Filtering on just the (required) .id https://docs.github.com/en/actions/learn-github-actions/expressions#object-filters
         if: github.event_name == 'push' && github.ref != 'refs/heads/main'
+        env:
+          BEFORE: ${{ github.event.before }}
         run: |
-          COMMIT_COUNT=$(echo '${{ toJSON(github.event.commits.*.id) }}' | jq length)
-          echo "Number of commits in the push: $COMMIT_COUNT"
+          # Lint only the commits this push adds. Counting the push's commits and walking back
+          # HEAD~N follows first parents, so a push that merges `next` in walks past the
+          # branch's own commits into `next`'s history and lints old commits. Squash merges
+          # append " (#1234)" to the subject, so some of those fail `header-max-length`.
+          if [[ ! "$BEFORE" =~ ^0+$ ]] && git merge-base --is-ancestor "$BEFORE" HEAD 2>/dev/null; then
+            # A normal push, or one that merges `next` in: lint exactly what's new on this ref.
+            FROM="$BEFORE"
+          else
+            # A new branch or a force push, where the previous tip says nothing about this one:
+            # lint the branch's own commits, from whichever base it is closest to.
+            FROM=""
+            BEST=""
+            for BASE in origin/next origin/main; do
+              MERGE_BASE=$(git merge-base "$BASE" HEAD 2>/dev/null) || continue
+              COUNT=$(git rev-list --count "$MERGE_BASE..HEAD")
+              if [[ -z "$BEST" || "$COUNT" -lt "$BEST" ]]; then
+                FROM="$MERGE_BASE"
+                BEST="$COUNT"
+              fi
+            done
+          fi
+          : "${FROM:?could not find a base to lint from}"
+          echo "Linting $(git rev-list --count "$FROM..HEAD") commits from $FROM"
 
-          yarn commitlint --from HEAD~$COMMIT_COUNT --to HEAD --verbose
+          yarn commitlint --from "$FROM" --to HEAD --verbose
