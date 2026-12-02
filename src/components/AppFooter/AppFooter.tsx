@@ -95,6 +95,7 @@ export type AppFooterEventHandler = (
  * * Include at most one logo, pointing to either the home page for the organization, or the application (one logo linking to the home page).
  * * Use sentence case for link text ("Terms of use", not "Terms Of Use").
  * * Name the destination in each link ("Contact support", not "Help").
+ * * Set `isExternal` on links that leave the site. The footer opens them in a new tab, adds the `open-in-new` icon after the link text, and names the link for screen readers with the notice ("Privacy policy, opens in a new tab").
  *
  * ### Don'ts
  *
@@ -194,13 +195,26 @@ export const AppFooter = ({
                     key={navItem.name}
                   >
                     <Link
+                      // The `open-in-new` icon is decorative, so screen readers get the
+                      // new-tab notice from the name. It starts with the visible text so it
+                      // extends the label rather than replacing it.
+                      aria-label={
+                        navItem.isExternal
+                          ? `${navItem.name}, opens in a new tab`
+                          : undefined
+                      }
                       context="standalone"
                       emphasis="low"
                       href={navItem.href}
+                      icon={navItem.isExternal ? 'open-in-new' : undefined}
                       onClick={(ev) => {
                         onLinkClick && onLinkClick(ev, navItem);
                       }}
+                      rel={
+                        navItem.isExternal ? 'noopener noreferrer' : undefined
+                      }
                       size="xs"
+                      target={navItem.isExternal ? '_blank' : undefined}
                       variant={emphasis === 'low' ? undefined : 'inverse'}
                     >
                       {navItem.name}
