@@ -81,7 +81,7 @@ const loaderViewportSize = {
  *
  * * Set `ariaLabel` to say what's loading, in sentence case (`ariaLabel="Loading projects"`).
  * * When the subject isn't known, use "Loading" (`ariaLabel="Loading"`, not `"loading"` or `"Please wait"`).
- * * For an inline loader on a button, change the button label to a present-progressive verb with an ellipsis ("Saving…").
+ * * On an EDS `Button`, set `isLoading` with a present-progressive `aria-label` that ends in an ellipsis (`aria-label="Saving…"`). The spinner hides the button's label, so changing `children` is neither seen nor announced. Change visible text to "Saving…" only when you place the loader next to it yourself.
  * * If a wait runs past about 10 seconds, show visible text that acknowledges it ("This is taking longer than usual").
  *
  * ### Don'ts
