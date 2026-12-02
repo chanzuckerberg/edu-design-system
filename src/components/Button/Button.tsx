@@ -135,7 +135,7 @@ export interface ButtonCSSProperties extends React.CSSProperties {
  * | Critical | Styled to indicate danger. | Delete. Remove. Reset. Sign out. |
  * | Inverse | Transparent background; used on dark surfaces or inside modals. | De-emphasized actions on colored backgrounds. |
  * | Icon | Icon-only or icon + tooltip; compact for toolbars or utility actions. | Favorite. Share. Settings. Search. Close. |
- * | Loading | Temporarily disabled with a spinner or progress indicator. | "Saving…", "Loading…". |
+ * | Loading | Temporarily disabled with a spinner, which hides the label. | `aria-label="Saving…"`, `aria-label="Loading…"`. |
  *
  * ### Best Practices
  *
@@ -152,7 +152,7 @@ export interface ButtonCSSProperties extends React.CSSProperties {
  * * Use sentence case and try to stay to 3 or fewer words ("Invite collaborators", not "Invite Your Team Members").
  * * Use the *{verb} + {noun}* formula, except for common actions like "Done", "Close", "Cancel", "Add", or "Delete" ("Download report"; "Done" on its own is fine).
  * * Name the object on destructive buttons, even when the dialog already names it ("Delete project", not "Delete").
- * * While a button is loading, change the label to a present-progressive verb with an ellipsis ("Saving…", not "Please wait").
+ * * While a button is loading, set `aria-label` to a present-progressive verb with an ellipsis (`aria-label="Saving…"`, not `"Please wait"`). The spinner hides the visible label, so changing `children` is neither seen nor announced.
  * * Give icon-only buttons an accessible name that says the action (`aria-label="Close dialog"`, not `aria-label="X"`).
  * * Use the standard label when the action is listed in the button table in Content Guidelines > Component Patterns ("Sign out", not "Log out").
  * * When a button is disabled, say why in visible helper text next to it, not in a tooltip ("Add a name to create the key.").

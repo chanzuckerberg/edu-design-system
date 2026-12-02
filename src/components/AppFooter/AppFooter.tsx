@@ -95,7 +95,6 @@ export type AppFooterEventHandler = (
  * * Include at most one logo, pointing to either the home page for the organization, or the application (one logo linking to the home page).
  * * Use sentence case for link text ("Terms of use", not "Terms Of Use").
  * * Name the destination in each link ("Contact support", not "Help").
- * * When a footer link leaves the site, use the `open-in-new` icon after the link text, as with any standalone link ("Privacy policy" plus the arrow).
  *
  * ### Don'ts
  *
