@@ -167,6 +167,10 @@ jobs:
             FROM=""
             BEST=""
             for BASE in origin/next origin/main; do
+              # Checkout fetches the pushed branch too, so a force push to `next` would find
+              # `origin/next` at HEAD, count zero commits, and lint nothing. Skip the pushed
+              # branch so it falls back to `main` instead.
+              [[ "$BASE" == "origin/$GITHUB_REF_NAME" ]] && continue
               MERGE_BASE=$(git merge-base "$BASE" HEAD 2>/dev/null) || continue
               COUNT=$(git rev-list --count "$MERGE_BASE..HEAD")
               if [[ -z "$BEST" || "$COUNT" -lt "$BEST" ]]; then
