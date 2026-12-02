@@ -8025,6 +8025,698 @@ exports[`<DataTable /> > Selectable story renders snapshot 1`] = `
 </div>
 `;
 
+exports[`<DataTable /> > Sortable story renders snapshot 1`] = `
+<div
+  class="_data-table_a06dc5"
+>
+  <div
+    class="_data-table__caption-container_a06dc5 _data-table--size-md_a06dc5"
+  >
+    <div
+      class="_data-table__caption-text_a06dc5"
+    >
+      <div
+        aria-hidden="true"
+        class="_text_b3eba3 _text--title-lg_b3eba3 _data-table__caption_a06dc5"
+      >
+        Sortable table
+      </div>
+    </div>
+  </div>
+  <table
+    class="_data-table__table_a06dc5 _data-table--tableStyle-basic_a06dc5 _data-table--rowStyle-striped_a06dc5 _data-table--size-md_a06dc5"
+  >
+    <caption
+      class="_data-table__aria-caption_a06dc5"
+    >
+      Sortable table: 
+    </caption>
+    <thead
+      class="_data-table__header-row_a06dc5"
+    >
+      <tr
+        class="_data-table__row_a06dc5"
+      >
+        <th
+          class="_data-table__header-cell-container_a06dc5"
+          colspan="1"
+        >
+          <div
+            class="_text_b3eba3 _text--body-md_b3eba3 _data-table__header-cell_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              <div
+                class="_text_b3eba3 _text--title-xs_b3eba3"
+              >
+                First Name
+              </div>
+              <span
+                class="_text_b3eba3 _text--body-xs_b3eba3 _data-table__cell-subLabel_a06dc5"
+              >
+                Given Name
+              </span>
+            </div>
+            <button
+              aria-label="Sort Descending"
+              class="_button_0829c1 _button--layout-icon-only_0829c1 _button--tertiary_0829c1 _button--md_0829c1 _button--size-md_0829c1 _button--variant-default_0829c1"
+              type="button"
+            >
+              <span
+                class="_text_b3eba3 _text--label-md_b3eba3 _button__text_0829c1"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="_icon_779da8"
+                  fill="currentColor"
+                  height="16px"
+                  style="--icon-size: 16px;"
+                  viewBox="0 0 24 24"
+                  width="16px"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M11.25 19.5V7.373L5.55375 13.0692L4.5 12L12 4.5L19.5 12L18.4462 13.0692L12.75 7.373V19.5H11.25Z"
+                  />
+                </svg>
+              </span>
+            </button>
+          </div>
+        </th>
+        <th
+          class="_data-table__header-cell-container_a06dc5"
+          colspan="1"
+        >
+          <div
+            class="_text_b3eba3 _text--body-md_b3eba3 _data-table__header-cell_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              <div
+                class="_text_b3eba3 _text--title-xs_b3eba3"
+              >
+                Last Name
+              </div>
+              <span
+                class="_text_b3eba3 _text--body-xs_b3eba3 _data-table__cell-subLabel_a06dc5"
+              >
+                Surname
+              </span>
+            </div>
+            <button
+              aria-label="Sort Ascending"
+              class="_button_0829c1 _button--layout-icon-only_0829c1 _button--tertiary_0829c1 _button--md_0829c1 _button--size-md_0829c1 _button--variant-default_0829c1 _data-table__sort-button--unsorted_a06dc5"
+              type="button"
+            >
+              <span
+                class="_text_b3eba3 _text--label-md_b3eba3 _button__text_0829c1"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="_icon_779da8"
+                  fill="currentColor"
+                  height="16px"
+                  style="--icon-size: 16px;"
+                  viewBox="0 0 24 24"
+                  width="16px"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M11.25 19.5V7.373L5.55375 13.0692L4.5 12L12 4.5L19.5 12L18.4462 13.0692L12.75 7.373V19.5H11.25Z"
+                  />
+                </svg>
+              </span>
+            </button>
+          </div>
+        </th>
+        <th
+          class="_data-table__header-cell-container_a06dc5"
+          colspan="1"
+        >
+          <div
+            class="_text_b3eba3 _text--body-md_b3eba3 _data-table__header-cell_a06dc5 _data-table__cell--alignment-trailing_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              <div
+                class="_text_b3eba3 _text--title-xs_b3eba3"
+              >
+                Age
+              </div>
+            </div>
+            <button
+              aria-label="Sort Ascending"
+              class="_button_0829c1 _button--layout-icon-only_0829c1 _button--tertiary_0829c1 _button--md_0829c1 _button--size-md_0829c1 _button--variant-default_0829c1 _data-table__sort-button--unsorted_a06dc5"
+              type="button"
+            >
+              <span
+                class="_text_b3eba3 _text--label-md_b3eba3 _button__text_0829c1"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="_icon_779da8"
+                  fill="currentColor"
+                  height="16px"
+                  style="--icon-size: 16px;"
+                  viewBox="0 0 24 24"
+                  width="16px"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M11.25 19.5V7.373L5.55375 13.0692L4.5 12L12 4.5L19.5 12L18.4462 13.0692L12.75 7.373V19.5H11.25Z"
+                  />
+                </svg>
+              </span>
+            </button>
+          </div>
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr
+        class="_data-table__row_a06dc5"
+      >
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Joe
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Dirte
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-trailing_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              45
+            </div>
+          </div>
+        </td>
+      </tr>
+      <tr
+        class="_data-table__row_a06dc5"
+      >
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Joe
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Dirte
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-trailing_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              45
+            </div>
+          </div>
+        </td>
+      </tr>
+      <tr
+        class="_data-table__row_a06dc5"
+      >
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Joe
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Dirte
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-trailing_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              45
+            </div>
+          </div>
+        </td>
+      </tr>
+      <tr
+        class="_data-table__row_a06dc5"
+      >
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Joe
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Dirte
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-trailing_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              45
+            </div>
+          </div>
+        </td>
+      </tr>
+      <tr
+        class="_data-table__row_a06dc5"
+      >
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Tandy
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Miller
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-trailing_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              40
+            </div>
+          </div>
+        </td>
+      </tr>
+      <tr
+        class="_data-table__row_a06dc5"
+      >
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Tandy
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Miller
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-trailing_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              40
+            </div>
+          </div>
+        </td>
+      </tr>
+      <tr
+        class="_data-table__row_a06dc5"
+      >
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Tandy
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Miller
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-trailing_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              40
+            </div>
+          </div>
+        </td>
+      </tr>
+      <tr
+        class="_data-table__row_a06dc5"
+      >
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Tandy
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Miller
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-trailing_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              40
+            </div>
+          </div>
+        </td>
+      </tr>
+      <tr
+        class="_data-table__row_a06dc5"
+      >
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Tanner
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Lindsey
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-trailing_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              24
+            </div>
+          </div>
+        </td>
+      </tr>
+      <tr
+        class="_data-table__row_a06dc5"
+      >
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Tanner
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Lindsey
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-trailing_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              24
+            </div>
+          </div>
+        </td>
+      </tr>
+      <tr
+        class="_data-table__row_a06dc5"
+      >
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Tanner
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Lindsey
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-trailing_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              24
+            </div>
+          </div>
+        </td>
+      </tr>
+      <tr
+        class="_data-table__row_a06dc5"
+      >
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Tanner
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-leading_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              Lindsey
+            </div>
+          </div>
+        </td>
+        <td
+          class="_data-table__cell-container_a06dc5"
+        >
+          <div
+            class="_data-table__cell_a06dc5 _data-table__cell--alignment-trailing_a06dc5"
+          >
+            <div
+              class="_data-table__cell-text_a06dc5"
+            >
+              24
+            </div>
+          </div>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+`;
+
 exports[`<DataTable /> > StatusRows story renders snapshot 1`] = `
 <div
   class="_data-table_a06dc5"
