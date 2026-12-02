@@ -12,7 +12,7 @@ export type LoadingIndicatorProps = {
    */
   className?: string;
   /**
-   * Aria label of the oval. Default is "loading". Will be overridden if ariaLabel is passed in props
+   * Aria label of the oval. Default is "Loading". Will be overridden if ariaLabel is passed in props
    */
   ariaLabel?: string;
   // Design API
@@ -76,7 +76,7 @@ const loaderViewportSize = {
  * * **Don't** overload the page with Spinners; minimize usage.
  */
 export const LoadingIndicator = ({
-  ariaLabel = 'loading',
+  ariaLabel = 'Loading',
   className,
   size = 'md',
   isVisible: visible = true,

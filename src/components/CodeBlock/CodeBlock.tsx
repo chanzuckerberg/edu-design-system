@@ -138,7 +138,7 @@ ${children}
                 await navigator.clipboard.writeText(children);
                 copyStyle === 'icon'
                   ? setHasCopied(true)
-                  : setCopyButtonText('Copied!');
+                  : setCopyButtonText('Copied');
 
                 delay(() => {
                   copyStyle === 'icon'

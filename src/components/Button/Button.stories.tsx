@@ -32,7 +32,7 @@ export default {
     },
     layout: 'centered',
   },
-  tags: ['autodocs', 'version:3.0.0'],
+  tags: ['autodocs', 'version:3.0.1'],
   decorators: [(Story) => <div className="p-1">{Story()}</div>],
 } as Meta<ButtonProps>;
 

@@ -101,7 +101,7 @@ describe('<CodeBlock /> copy button', () => {
     await clickCopy();
 
     expect(writeText).toHaveBeenCalledWith(SNIPPET);
-    expect(copyButton()).toHaveTextContent('Copied!');
+    expect(copyButton()).toHaveTextContent(/^Copied$/);
 
     act(() => {
       vi.advanceTimersByTime(3000);
