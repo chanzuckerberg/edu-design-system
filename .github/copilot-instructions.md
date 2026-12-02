@@ -11,6 +11,14 @@
 
 - When performing a code review on new components (e.g., a new directory added to src/), make sure that there is an export of that component in src/index.ts. Component exports should grouped and alphabetized together, and TypeScript `type` exports should be grouped and alphabetized together.
 
+## Content guidelines for UI text
+
+The rules for user-facing text live in `src/documentation/Docs/ContentGuidelines/` (Storybook: Documentation / Content Guidelines). Each component's JSDoc also has a "Content & Accessibility" section with that component's own rules (word limits, case, end punctuation, accessible names). The component section wins when the two differ.
+
+- When performing a code review on new components (e.g., a new directory added to src/), make sure the component's JSDoc has a "Content & Accessibility" section with "Do's" and "Don'ts", following the existing components: a numeric length limit (words, not "short"), case, end punctuation, the accessible name, where content that doesn't belong goes instead, and an example on each line.
+- When performing a code review on new or changed components, check that default text the component renders (labels, `aria-label` defaults, confirmation text) follows the content guidelines: sentence case ("Loading", not "loading"), no exclamation points on routine confirmations ("Copied", not "Copied!"), and no end punctuation on labels and titles.
+- When performing a code review on new or changed stories and tests, check that the sample text in args and assertions follows the same guidelines and the component's own Content & Accessibility section (e.g., `ariaLabel: 'Loading projects'`, not `'Loading, Please Wait'`). Stories are copied into products, so their example text should be text we'd ship. Use generic nouns (projects, files, reports), not product-specific terms.
+
 ## Component Version Consistency
 
 Each component carries its own version in the "tags" block of its story (for example `tags: ['autodocs', 'version:3.1.0']` in `Accordion.stories.tsx`). It tracks that component's public API, not the package version.

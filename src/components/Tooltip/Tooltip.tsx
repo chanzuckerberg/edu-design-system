@@ -259,17 +259,18 @@ function getDelay(delay: TooltipProps['delay']) {
  *
  * ### Do's
  *
- * * Keep tooltips to 3 lines or less.
- * * Keep icon label tooltips to 2-3 words with no end punctuation.
- * * Use full sentences for definitions and instructive tooltips, with sentence case and end punctuation.
- * * Start instructional tooltips with a verb.
+ * * Keep explaining tooltips to one sentence of about 20 words or fewer ("Archived projects are hidden from your dashboard but not deleted.").
+ * * Keep icon label tooltips to 2–3 words with no end punctuation ("Duplicate project").
+ * * Use full sentences for definitions and instructive tooltips, with sentence case and end punctuation ("Accuracy level shows how closely results match the rubric.").
+ * * Start instructional tooltips with a verb ("Drag rows to reorder them.").
  *
  * ### Don'ts
  *
- * * Don't use tooltips to communicate error messages or other critical information.
- * * Don't put essential task instructions in tooltips.
- * * Don't use tooltips to restate text that is already on the screen.
- * * Don't pair tooltips with disabled elements directly, as it may not receive pointer events. Attach to a wrapper element instead.
+ * * Don't use tooltips to communicate error messages or other critical information ("Email address is required." goes under the field).
+ * * Don't put essential task instructions in tooltips ("Upload a CSV with one row per standard" belongs on the page).
+ * * Don't use tooltips to restate text that is already on the screen (a "Save" button with a "Save" tooltip).
+ * * Don't pair tooltips with disabled elements directly, as it may not receive pointer events. Attach to a wrapper element instead, or better, explain with visible helper text ("Add a name to create the key." next to the button).
+ * * Don't add a tooltip to a control that already has a clear visible label ("Create project" button with a "Create a project" tooltip).
  *
  * ## Resources
  *

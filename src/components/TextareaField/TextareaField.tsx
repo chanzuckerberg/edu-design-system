@@ -148,18 +148,18 @@ const TextArea = forwardRef<HTMLTextAreaElement, TextAreaProps>(
  *
  * ### Do's
  *
- * * Always have a visible label when adding a hint.
- * * Use short, instructional labels when necessary and use sentence case.
- * * Use `fieldNote` helper text when necessary, and use examples rather than instructions whenever possible (e.g., `yourname@emaildomain.com`).
- * * For errors, provide instructions for fixing the issue and explain what is happening.
- * * Set `maxLength` on every textarea so there's a hard cap on what can be entered. Use `recommendedMaxLength` alongside it to show a lower, soft limit. Enforce the same limit on the server, since `maxLength` only constrains the browser.
+ * * Always have a visible label when adding a hint ("Description" above a field note "Shown on your public profile.").
+ * * Use short, instructional labels when necessary, 3 words or fewer, and use sentence case ("Project description", not "Describe Your Project Here").
+ * * Use `fieldNote` helper text when necessary, and use examples rather than instructions whenever possible ("e.g., Grade 3 fractions unit", not "Write a good description").
+ * * For errors, provide instructions for fixing the issue and explain what is happening ("Description must be 500 characters or fewer.", not "Too long").
+ * * Set `maxLength` on every textarea so there's a hard cap on what can be entered. Use `recommendedMaxLength` alongside it to show a lower, soft limit. Enforce the same limit on the server, since `maxLength` only constrains the browser (`maxLength={2000} recommendedMaxLength={500}`).
  *
  * ### Don'ts
  *
- * * Don't use colons or periods at the end of labels, and don't omit labels.
- * * Don't have a hint without a visible label.
- * * Don't force the use of helper text—there is frequently no need for it.
- * * Don't place placeholder text within the field, as it can cause accessibility issues.
+ * * Don't use colons or periods at the end of labels, and don't omit labels ("Notes", not "Notes:").
+ * * Don't have a hint without a visible label (a field note with no label above it).
+ * * Don't force the use of helper text; there is frequently no need for it ("Notes" needs no note).
+ * * Don't place placeholder text within the field, as it can cause accessibility issues ("e.g., Grade 3 fractions unit" goes in the field note, not the field).
  */
 export const TextareaField: TextareaFieldType = forwardRef(
   (

@@ -69,7 +69,6 @@ overrides (note the use of the PostCSS variable since custom properties cannot b
     --text-line-height: var(--eds-typography-preset-700-line-height);
   }
 }
-
 ```
 
 In a future version of EDS, we will provide options to define per-theme values for each of these named presets.
@@ -77,7 +76,9 @@ In the interim, such overrides are possible by using `style` prop on any `Header
 an override for any of these custom properties:
 
 ```jsx
-<Heading preset="heading-md" style={{"--text-font-weight": "500"}}>...</Heading>
+<Heading preset="heading-md" style={{ '--text-font-weight': '500' }}>
+  ...
+</Heading>
 ```
 
 ## Using `Heading` and `Text`
@@ -98,7 +99,10 @@ to declare a value for the `font` properties.
 ```css
 /* preset: preset name */
 font-family: var(--eds-typography-font-family-1);
-font-size: calc(var(--eds-typography-preset-1400-font-size) + var(--eds-typography-font-family-size-offset) * 1px);
+font-size: calc(
+  var(--eds-typography-preset-1400-font-size) +
+    var(--eds-typography-font-family-size-offset) * 1px
+);
 line-height: var(--eds-typography-preset-1400-line-height);
 font-weight: 300;
 letter-spacing: var(--eds-typography-letter-spacing-normal);

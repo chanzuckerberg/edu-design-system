@@ -40,20 +40,18 @@ type SkeletonProps = BaseProps & {
  *
  * ## Content & Accessibility
  *
- * Every skeleton renders `aria-hidden`, so assistive tech skips the placeholders entirely. Announce
- * the loading state separately, rather than relying on the skeletons to convey that something is
- * on its way.
+ * Every skeleton renders `aria-hidden`, so assistive tech skips the placeholders entirely. Announce the loading state separately, rather than relying on the skeletons to convey that something is on its way (a visually hidden "Loading projects" status next to the skeleton rows).
  *
  * ### Do's
  *
- * * Use `Skeleton` when you have content that may take some time to load, but you know the general shape and positioning of the content.
- * * For `Skeleton`s using text, it's preferred to use the `ch` size in CSS with an approximate character count similar to the eventual content, so that it scales with the adjacent typography preset used.
- * * All other `Skeleton` components should prefer using relative size units (`rem`, `em`, `%`) so that they adapt to user zoom settings.
+ * * Use `Skeleton` when you have content that may take some time to load, but you know the general shape and positioning of the content (rows in a project table).
+ * * For `Skeleton`s using text, it's preferred to use the `ch` size in CSS with an approximate character count similar to the eventual content, so that it scales with the adjacent typography preset used (`width: 24ch` for a project name).
+ * * All other `Skeleton` components should prefer using relative size units (`rem`, `em`, `%`) so that they adapt to user zoom settings (`height: 2rem`).
  *
  * ### Don'ts
  *
- * * Avoid excessive use of `Skeleton`, especially in cases where the page has static content that isn't fetched asynchronously. Only use `Skeleton` for specific chunks of content that may need more time to load.
- * * Avoid very large `Skeleton` instances (e.g., greater than `25vh` / `25vw`). Consider using multiple smaller `Skeleton` instances, or a background color and centered `LoadingIndicator`.
+ * * Avoid excessive use of `Skeleton`, especially in cases where the page has static content that isn't fetched asynchronously. Only use `Skeleton` for specific chunks of content that may need more time to load (not for a page title that's always there).
+ * * Avoid very large `Skeleton` instances (e.g., greater than `25vh` / `25vw`). Consider using multiple smaller `Skeleton` instances, or a background color and centered `LoadingIndicator` (three row skeletons, not one block the size of the table).
  *
  * ## Resources
  *

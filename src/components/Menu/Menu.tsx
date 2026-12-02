@@ -95,15 +95,20 @@ export type MenuItemProps = ExtractProps<typeof HeadlessMenuItem> &
  *
  * ### Do's
  *
- * * Use short, precise labels.
- * * Place the most-used options at the top of the menu.
- * * Group similar commands, and order meaningfully in long menus using dividers between sections.
+ * * Use short, precise labels ("Rename", not "Rename this item").
+ * * Start each action item with a verb, and keep it to 3 words or fewer ("Duplicate project", not "Project copy").
+ * * Name the object on destructive items ("Delete project", not "Delete").
+ * * Use sentence case ("Move to folder", not "Move To Folder").
+ * * Place the most-used options at the top of the menu ("Edit" before "Archive").
+ * * Group similar commands, and order meaningfully in long menus using dividers between sections ("Edit", "Duplicate" | "Archive", "Delete").
  *
  * ### Don'ts
  *
- * * Overload menus; try to stay below 12 options in a menu.
- * * Use helper text with menu options unless absolutely necessary.
- * * Truncate menu items unless absolutely necessary. If truncation is required, use a tooltip to reveal the full text on hover.
+ * * Don't overload menus; try to stay below 12 options in a menu (move rarely used options to a settings page).
+ * * Don't use helper text with menu options unless absolutely necessary ("Archive" alone, not "Archive: hides it from your list").
+ * * Don't truncate menu items unless absolutely necessary. If truncation is required, use a tooltip to reveal the full text on hover ("Move to Grade 3 m…" with a tooltip showing the full name).
+ * * Don't use end punctuation ("Rename", not "Rename.").
+ * * Don't add an ellipsis unless the item opens a dialog that asks for more input ("Rename…" opens a name field; "Duplicate" doesn't take one).
  */
 export const Menu = ({ className, ...other }: MenuProps) => {
   const menuClassNames = clsx(className, styles['menu']);

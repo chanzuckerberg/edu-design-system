@@ -74,6 +74,21 @@ const loaderViewportSize = {
  *
  * * **Do** use other loaders before using the Spinner.
  * * **Don't** overload the page with Spinners; minimize usage.
+ *
+ * ## Content & Accessibility
+ *
+ * ### Do's
+ *
+ * * Set `ariaLabel` to say what's loading, in sentence case (`ariaLabel="Loading projects"`).
+ * * When the subject isn't known, use "Loading" (`ariaLabel="Loading"`, not `"loading"` or `"Please wait"`).
+ * * On an EDS `Button`, set `isLoading` with a present-progressive `aria-label` that ends in an ellipsis (`aria-label="Saving…"`). The spinner hides the button's label, so changing `children` is neither seen nor announced. Change visible text to "Saving…" only when you place the loader next to it yourself.
+ * * If a wait runs past about 10 seconds, show visible text that acknowledges it ("This is taking longer than usual").
+ *
+ * ### Don'ts
+ *
+ * * Don't leave the default `ariaLabel` in place when you know what's loading (`"loading"` on a project list).
+ * * Don't show a delay message right away; only show it once the wait is unusual (not at 1 second).
+ * * Don't use more than 4 words for loading text, or 8 for a delay message ("Loading projects", not "Please wait while we load your projects").
  */
 export const LoadingIndicator = ({
   ariaLabel = 'Loading',

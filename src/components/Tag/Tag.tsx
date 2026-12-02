@@ -85,13 +85,17 @@ export interface TagCSSProperties extends React.CSSProperties {
  *
  * ### Do's
  *
- * * Keep labels to 1-2 words.
- * * Remember that tags represent discrete pieces of information.
+ * * Keep labels to 1–2 words ("In review", not "Currently being reviewed").
+ * * Remember that tags represent discrete pieces of information ("Beta", "Early access").
+ * * Use sentence case ("In review", not "In Review").
+ * * Write related statuses as a set, in the same grammatical shape ("Submitted" / "In review" / "Approved", not "Submitted" / "Reviewing" / "Approved").
+ * * Reuse an existing status when one fits ("Verified", not a new "Validated").
  *
  * ### Don'ts
  *
- * * Don't overload users with excessive content, which increases cognitive load.
- * * Don't rely on just color to communicate status—add text or icons.
+ * * Don't overload users with excessive content, which increases cognitive load (one status tag per row, not four).
+ * * Don't rely on just color to communicate status; add text or icons (a green tag also says "Approved").
+ * * Don't use end punctuation ("Approved", not "Approved.").
  */
 export const Tag = ({
   className,

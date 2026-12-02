@@ -171,13 +171,16 @@ export function getInitials(fromName: string): string {
  *
  * ### Do's
  *
- * * Use `Avatar` to represent users in `AppHeader` when logged in.
- * * Use the large size `Avatar` when the component is shown in the main page area. For menus and navigation, use a smaller `Avatar`.
+ * * Use `Avatar` to represent users in `AppHeader` when logged in (the signed-in person's avatar opens the account menu).
+ * * Use the large size `Avatar` when the component is shown in the main page area. For menus and navigation, use a smaller `Avatar` (`size="lg"` on a profile page, `size="sm"` in the header).
+ * * Set the accessible label to the person's full name (`aria-label="Alex Kim"`, not `"avatar"` or `"profile picture"`).
+ * * When the avatar opens a menu, say so in the label (`aria-label="Account menu for Alex Kim"`).
  *
  * ### Don'ts
  *
- * * Avoid relying on the icon or text as the only indication of which user is being represented. Use adjacent text, or `aria-*` tags for screen-reader support.
- * * Avoid using very large image files for user profiles in `Avatar`. Save a specific, low-resolution file for user avatar images.
+ * * Avoid relying on the icon or text as the only indication of which user is being represented. Use adjacent text, or `aria-*` tags for screen-reader support (initials "AK" alone, with no name nearby or in the label).
+ * * Avoid using very large image files for user profiles in `Avatar`. Save a specific, low-resolution file for user avatar images (a 96px image, not a 4MB photo).
+ * * Don't repeat the name as the label when it already sits right next to the avatar; mark the avatar decorative so the name isn't read twice ("Alex Kim" printed beside an avatar labelled "Alex Kim").
  *
  * ## Resources
  *

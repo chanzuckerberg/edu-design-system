@@ -103,16 +103,22 @@ export type LinkProps<ExtendedElement = unknown> =
  *
  * ### Do's
  *
- * * Use a meaningful, descriptive label that clearly indicates the link's destination.
- * * Make sure the link reflects the content people will find at the destination.
- * * Use "Learn more" for links to more information, ensuring the preceding content provides context.
+ * * Use a meaningful, descriptive label that clearly indicates the link's destination ("View billing settings", not "Settings").
+ * * Make sure the link reflects the content people will find at the destination ("Read the setup guide" links to the setup guide, not to a docs home page).
+ * * Prefer link text that names what people will get ("See which plans include it"). Use "Learn more" only when the sentence right before it names the destination ("Sharing opens in Fall 2026. Learn more" is weaker than linking "See which plans include it").
+ * * Use sentence case for standalone links ("Contact support", not "Contact Support").
+ * * Open inline links (inside body text) in the same tab. If a link has to open a new tab, use a standalone link with `icon="open-in-new"`, so the up-and-right arrow sits after the link text (`<Link context="standalone" icon="open-in-new">Privacy policy</Link>`).
+ * * Put the new-tab notice on the link itself, since the arrow is decorative and screen readers skip it. Start the `aria-label` with the visible text so it extends the label rather than replacing it (`aria-label="Privacy policy, opens in a new tab"`).
+ * * Say when a link downloads a file, and name the format ("Download report (CSV)", not "Report").
  *
  * ### Don'ts
  *
- * * Don't use generic phrases like "click here".
- * * Don't include leading spaces or end punctuation within the link.
- * * Don't use the same link text for different destinations on the same page.
- * * Don't use excessively long link text.
+ * * Don't use generic phrases like "click here" ("Read the setup guide", not "Click here to read the setup guide").
+ * * Don't include leading spaces or end punctuation within the link ("Contact support", not " Contact support.").
+ * * Don't use the same link text for different destinations on the same page (two "View details" links that go to different pages).
+ * * Don't use excessively long link text; link the key phrase, not the whole sentence ("See which plans include it", not the full paragraph).
+ * * Don't write "(opens in a new tab)" or "↗" into the visible link text. Sighted users get it from the `open-in-new` icon and screen reader users from the `aria-label` ("Privacy policy" plus the icon, not "Privacy policy (opens in a new tab)").
+ * * Don't use other icons to represent an external link (the `forward` arrow for an external site).
  */
 export const Link = forwardRef<HTMLAnchorElement, LinkProps>(
   (

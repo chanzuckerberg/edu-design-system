@@ -58,17 +58,21 @@ export type AppNotificationProps = {
  *
  * ### Do's
  *
- * * Focus on a single message or piece of information.
- * * Ensure users can get the basic message and take action by scanning just the heading and CTA(s).
- * * Keep the title short and descriptive, communicating the main message in sentence case.
- * * Keep the body to 1-2 sentences, using sentence case.
+ * * Focus on a single message or piece of information ("Scheduled maintenance on Oct 15").
+ * * Ensure users can get the basic message and take action by scanning just the heading and CTA(s) ("Sharing opens in Fall 2026" + "See which plans include it").
+ * * Keep the title short and descriptive, communicating the main message in sentence case ("New report types available").
+ * * Keep the body to 1–2 sentences, using sentence case ("Reports will be unavailable from 9–10 PM PT.").
+ * * Use a real date when one is known ("Oct 15, 2026", not "soon").
+ * * Include at most one action, and link the words that say what people will get ("See which plans include it", not "Click here").
+ * * Show one banner at a time; if two compete, show the more severe one or combine them (a maintenance notice waits while an outage banner is up).
  *
  * ### Don'ts
  *
- * * Don't rely on color to convey meaning.
- * * Don't punctuate the end of the title.
- * * Don't repeat or paraphrase information in the heading.
- * * Don't truncate content; if more information is needed, link to it or consider a different component.
+ * * Don't rely on color to convey meaning (a red banner also says "Service outage" in words).
+ * * Don't punctuate the end of the title ("Maintenance on Oct 15", not "Maintenance on Oct 15.").
+ * * Don't repeat or paraphrase information in the heading ("Maintenance tonight" over "There will be maintenance tonight.").
+ * * Don't truncate content; if more information is needed, link to it or consider a different component ("See the full schedule" link).
+ * * Don't use more than 3 sentences, title and body together (move the detail to a help page).
  */
 export const AppNotification = ({
   className,

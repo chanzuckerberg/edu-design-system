@@ -27,25 +27,25 @@ Utility colors are tuned for a label sitting on a background, not for telling ad
 
 Use this table to decide which set of tokens to reach for:
 
-| What the color needs to say | Use |
-| --- | --- |
-| A judgement about health or progress: on track, at risk, complete, error | Utility status tokens (`favorable`, `warning`, `critical`, `informational`) on Tags, badges, legend chips and borders. Never as series fills. |
-| Which group a mark belongs to, where the groups have no natural order | [Categorical palette](#categorical-palette) |
-| How much, where more should look like more | [Scalar palette](#scalar-palette) |
-| How far above or below a reference value, or how much something changed | [Divergent palette](#divergent-palette) |
-| Edges in a graph, gridlines, axes | `eds-theme-color-border-utility-default-low-emphasis`, `-medium-emphasis` and `-high-emphasis` |
-| That there is no value to show | No fill, plus a dash or hatch. See [Absence of data](#absence-of-data). |
-| A label sitting on any of the fills above | The `eds-theme-color-text-visualization-` token with the same palette and step as the fill: `-categorical-1-high-emphasis`, `-scalar-2`, `-divergent-minus-1`. See [Text on visualization colors](#text-on-visualization-colors). |
+| What the color needs to say                                              | Use                                                                                                                                                                                                                               |
+| ------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A judgement about health or progress: on track, at risk, complete, error | Utility status tokens (`favorable`, `warning`, `critical`, `informational`) on Tags, badges, legend chips and borders. Never as series fills.                                                                                     |
+| Which group a mark belongs to, where the groups have no natural order    | [Categorical palette](#categorical-palette)                                                                                                                                                                                       |
+| How much, where more should look like more                               | [Scalar palette](#scalar-palette)                                                                                                                                                                                                 |
+| How far above or below a reference value, or how much something changed  | [Divergent palette](#divergent-palette)                                                                                                                                                                                           |
+| Edges in a graph, gridlines, axes                                        | `eds-theme-color-border-utility-default-low-emphasis`, `-medium-emphasis` and `-high-emphasis`                                                                                                                                    |
+| That there is no value to show                                           | No fill, plus a dash or hatch. See [Absence of data](#absence-of-data).                                                                                                                                                           |
+| A label sitting on any of the fills above                                | The `eds-theme-color-text-visualization-` token with the same palette and step as the fill: `-categorical-1-high-emphasis`, `-scalar-2`, `-divergent-minus-1`. See [Text on visualization colors](#text-on-visualization-colors). |
 
 **NOTE**: Status is the most common reason to use utility colors inside a chart. Status in a chart means the same thing as status in a Tag, so it uses the same tokens. If you need color-coded marks that are not tied to a status, that is the categorical palette.
 
 ### The three palettes
 
-| Palette | Token prefix | Shape | For |
-| --- | --- | --- | --- |
-| Categorical | `eds-theme-color-background-visualization-categorical-` | 8 ordered slots plus an overflow slot, each with a high-emphasis and a low-emphasis value | Unordered groups: products, regions, cohorts, subject areas |
-| Scalar | `eds-theme-color-background-visualization-scalar-` | A neutral basis plus 4 green steps, light to dark | Ordered magnitude: counts, coverage, density, bands |
-| Divergent | `eds-theme-color-background-visualization-divergent-` | 3 blue steps, a neutral basis, 3 orange steps | Distance from a reference: deltas, variance against plan, above or below target |
+| Palette     | Token prefix                                            | Shape                                                                                     | For                                                                             |
+| ----------- | ------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| Categorical | `eds-theme-color-background-visualization-categorical-` | 8 ordered slots plus an overflow slot, each with a high-emphasis and a low-emphasis value | Unordered groups: products, regions, cohorts, subject areas                     |
+| Scalar      | `eds-theme-color-background-visualization-scalar-`      | A neutral basis plus 4 green steps, light to dark                                         | Ordered magnitude: counts, coverage, density, bands                             |
+| Divergent   | `eds-theme-color-background-visualization-divergent-`   | 3 blue steps, a neutral basis, 3 orange steps                                             | Distance from a reference: deltas, variance against plan, above or below target |
 
 Every fill has a text token of the same name for labels on it, and an icon token that resolves to the same color. See [Text on visualization colors](#text-on-visualization-colors).
 
@@ -60,11 +60,11 @@ Every fill has a text token of the same name for labels on it, and an icon token
 
 The same token has three spellings depending on where you use it. The visualization tokens follow the same pattern as every other tier 2 color token.
 
-| Where | Spelling | Example |
-| --- | --- | --- |
-| Figma variable and token source | camelCase segments | `eds-theme-color-background-visualization-categorical-1-highEmphasis` |
-| CSS custom property | kebab-case, with a `--` prefix | `--eds-theme-color-background-visualization-categorical-1-high-emphasis` |
-| Tailwind utility class | The CSS property is folded into the class prefix (`bg-`, `text-`, `border-`) and `eds-theme-color-` is dropped. Segments keep their camelCase. | `bg-visualization-categorical-1-highEmphasis` |
+| Where                           | Spelling                                                                                                                                       | Example                                                                  |
+| ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| Figma variable and token source | camelCase segments                                                                                                                             | `eds-theme-color-background-visualization-categorical-1-highEmphasis`    |
+| CSS custom property             | kebab-case, with a `--` prefix                                                                                                                 | `--eds-theme-color-background-visualization-categorical-1-high-emphasis` |
+| Tailwind utility class          | The CSS property is folded into the class prefix (`bg-`, `text-`, `border-`) and `eds-theme-color-` is dropped. Segments keep their camelCase. | `bg-visualization-categorical-1-highEmphasis`                            |
 
 The tables on this page use the CSS custom property spelling, without the leading `--`, which matches the Design Tokens pages in this Storybook. In application code, prefer the Tailwind class and fall back to the CSS custom property when no class exists, as described in [Using EDS Theming](?path=/docs/documentation-theming-using-eds-theming--docs).
 
@@ -112,30 +112,30 @@ Use the categorical palette when the reader needs to tell one group from another
 
 High-emphasis values are the series fills. Use them for bars, areas, lines, points, donut segments and node fills.
 
-| Token | Primitive | Hex |
-| --- | --- | --- |
-| `eds-theme-color-background-visualization-categorical-1-high-emphasis` | `green-750` | `#0E442B` |
-| `eds-theme-color-background-visualization-categorical-2-high-emphasis` | `blue-550` | `#4D63CB` |
-| `eds-theme-color-background-visualization-categorical-3-high-emphasis` | `green-450` | `#19955D` |
-| `eds-theme-color-background-visualization-categorical-4-high-emphasis` | `yellow-200` | `#FAC33D` |
-| `eds-theme-color-background-visualization-categorical-5-high-emphasis` | `purple-750` | `#562D69` |
-| `eds-theme-color-background-visualization-categorical-6-high-emphasis` | `orange-550` | `#B8470F` |
-| `eds-theme-color-background-visualization-categorical-7-high-emphasis` | `blue-200` | `#98CDFF` |
-| `eds-theme-color-background-visualization-categorical-8-high-emphasis` | `red-250` | `#FF9C99` |
+| Token                                                                      | Primitive     | Hex       |
+| -------------------------------------------------------------------------- | ------------- | --------- |
+| `eds-theme-color-background-visualization-categorical-1-high-emphasis`     | `green-750`   | `#0E442B` |
+| `eds-theme-color-background-visualization-categorical-2-high-emphasis`     | `blue-550`    | `#4D63CB` |
+| `eds-theme-color-background-visualization-categorical-3-high-emphasis`     | `green-450`   | `#19955D` |
+| `eds-theme-color-background-visualization-categorical-4-high-emphasis`     | `yellow-200`  | `#FAC33D` |
+| `eds-theme-color-background-visualization-categorical-5-high-emphasis`     | `purple-750`  | `#562D69` |
+| `eds-theme-color-background-visualization-categorical-6-high-emphasis`     | `orange-550`  | `#B8470F` |
+| `eds-theme-color-background-visualization-categorical-7-high-emphasis`     | `blue-200`    | `#98CDFF` |
+| `eds-theme-color-background-visualization-categorical-8-high-emphasis`     | `red-250`     | `#FF9C99` |
 | `eds-theme-color-background-visualization-categorical-other-high-emphasis` | `neutral-250` | `#BCB9B6` |
 
 **NOTE**: `eds-theme-color-background-visualization-categorical-other` is deprecated and will be removed in the next major version. Use `categorical-other-high-emphasis`, which has the same value.
 
-| Token | Primitive | Hex |
-| --- | --- | --- |
-| `eds-theme-color-background-visualization-categorical-1-low-emphasis` | `green-100` | `#C2ECD9` |
-| `eds-theme-color-background-visualization-categorical-2-low-emphasis` | `blue-100` | `#D3EAFF` |
-| `eds-theme-color-background-visualization-categorical-3-low-emphasis` | `green-100` | `#C2ECD9` |
-| `eds-theme-color-background-visualization-categorical-4-low-emphasis` | `yellow-050` | `#FFF2D2` |
-| `eds-theme-color-background-visualization-categorical-5-low-emphasis` | `purple-100` | `#F3E5FA` |
-| `eds-theme-color-background-visualization-categorical-6-low-emphasis` | `orange-100` | `#FFDCCA` |
-| `eds-theme-color-background-visualization-categorical-7-low-emphasis` | `blue-100` | `#D3EAFF` |
-| `eds-theme-color-background-visualization-categorical-8-low-emphasis` | `red-100` | `#F9DFDF` |
+| Token                                                                     | Primitive     | Hex       |
+| ------------------------------------------------------------------------- | ------------- | --------- |
+| `eds-theme-color-background-visualization-categorical-1-low-emphasis`     | `green-100`   | `#C2ECD9` |
+| `eds-theme-color-background-visualization-categorical-2-low-emphasis`     | `blue-100`    | `#D3EAFF` |
+| `eds-theme-color-background-visualization-categorical-3-low-emphasis`     | `green-100`   | `#C2ECD9` |
+| `eds-theme-color-background-visualization-categorical-4-low-emphasis`     | `yellow-050`  | `#FFF2D2` |
+| `eds-theme-color-background-visualization-categorical-5-low-emphasis`     | `purple-100`  | `#F3E5FA` |
+| `eds-theme-color-background-visualization-categorical-6-low-emphasis`     | `orange-100`  | `#FFDCCA` |
+| `eds-theme-color-background-visualization-categorical-7-low-emphasis`     | `blue-100`    | `#D3EAFF` |
+| `eds-theme-color-background-visualization-categorical-8-low-emphasis`     | `red-100`     | `#F9DFDF` |
 | `eds-theme-color-background-visualization-categorical-other-low-emphasis` | `neutral-100` | `#E6E2DE` |
 
 ### Low-emphasis categorical colors
@@ -182,13 +182,13 @@ Use the scalar palette when the data is an ordered magnitude and more of somethi
 
 ### Tokens
 
-| Token | Primitive | Hex | Meaning |
-| --- | --- | --- | --- |
+| Token                                                   | Primitive     | Hex       | Meaning                  |
+| ------------------------------------------------------- | ------------- | --------- | ------------------------ |
 | `eds-theme-color-background-visualization-scalar-basis` | `neutral-050` | `#F4F1EF` | A measured value of zero |
-| `eds-theme-color-background-visualization-scalar-1` | `green-150` | `#A1E1C4` | Lowest non-zero bin |
-| `eds-theme-color-background-visualization-scalar-2` | `green-350` | `#1DB470` | |
-| `eds-theme-color-background-visualization-scalar-3` | `green-550` | `#177A4D` | |
-| `eds-theme-color-background-visualization-scalar-4` | `green-750` | `#0E442B` | Highest bin |
+| `eds-theme-color-background-visualization-scalar-1`     | `green-150`   | `#A1E1C4` | Lowest non-zero bin      |
+| `eds-theme-color-background-visualization-scalar-2`     | `green-350`   | `#1DB470` |                          |
+| `eds-theme-color-background-visualization-scalar-3`     | `green-550`   | `#177A4D` |                          |
+| `eds-theme-color-background-visualization-scalar-4`     | `green-750`   | `#0E442B` | Highest bin              |
 
 ### Absence of data
 
@@ -232,15 +232,15 @@ Use the divergent palette when the reader's question is "how far from the refere
 
 ### Tokens
 
-| Token | Primitive | Hex | Meaning |
-| --- | --- | --- | --- |
-| `eds-theme-color-background-visualization-divergent-minus-3` | `blue-650` | `#3C4D9D` | Furthest below the reference |
-| `eds-theme-color-background-visualization-divergent-minus-2` | `blue-450` | `#5C76F3` | |
-| `eds-theme-color-background-visualization-divergent-minus-1` | `blue-250` | `#88BBFA` | Just below the reference |
-| `eds-theme-color-background-visualization-divergent-basis` | `neutral-050` | `#F4F1EF` | The reference value |
-| `eds-theme-color-background-visualization-divergent-plus-1` | `orange-250` | `#FFA070` | Just above the reference |
-| `eds-theme-color-background-visualization-divergent-plus-2` | `orange-450` | `#D0622C` | |
-| `eds-theme-color-background-visualization-divergent-plus-3` | `orange-650` | `#92380C` | Furthest above the reference |
+| Token                                                        | Primitive     | Hex       | Meaning                      |
+| ------------------------------------------------------------ | ------------- | --------- | ---------------------------- |
+| `eds-theme-color-background-visualization-divergent-minus-3` | `blue-650`    | `#3C4D9D` | Furthest below the reference |
+| `eds-theme-color-background-visualization-divergent-minus-2` | `blue-450`    | `#5C76F3` |                              |
+| `eds-theme-color-background-visualization-divergent-minus-1` | `blue-250`    | `#88BBFA` | Just below the reference     |
+| `eds-theme-color-background-visualization-divergent-basis`   | `neutral-050` | `#F4F1EF` | The reference value          |
+| `eds-theme-color-background-visualization-divergent-plus-1`  | `orange-250`  | `#FFA070` | Just above the reference     |
+| `eds-theme-color-background-visualization-divergent-plus-2`  | `orange-450`  | `#D0622C` |                              |
+| `eds-theme-color-background-visualization-divergent-plus-3`  | `orange-650`  | `#92380C` | Furthest above the reference |
 
 ### Accessibility
 
@@ -259,18 +259,18 @@ When text must sit on a fill, which token to use depends on the palette.
 
 Each categorical slot has its own text token. Pair a fill with the text token of the same slot and emphasis, and do not work out black or white yourself: the per-slot token is what stays correct if a slot's fill changes, and several slots flip between black and white in dark mode.
 
-| Fill | Text token | Resolves to | Contrast |
-| --- | --- | --- | --- |
-| `categorical-1-high-emphasis` | `eds-theme-color-text-visualization-categorical-1-high-emphasis` | `white` | 11.17:1 |
-| `categorical-2-high-emphasis` | `eds-theme-color-text-visualization-categorical-2-high-emphasis` | `white` | 5.30:1 |
-| `categorical-3-high-emphasis` | `eds-theme-color-text-visualization-categorical-3-high-emphasis` | `black` | 5.50:1 |
-| `categorical-4-high-emphasis` | `eds-theme-color-text-visualization-categorical-4-high-emphasis` | `black` | 12.94:1 |
-| `categorical-5-high-emphasis` | `eds-theme-color-text-visualization-categorical-5-high-emphasis` | `white` | 10.63:1 |
-| `categorical-6-high-emphasis` | `eds-theme-color-text-visualization-categorical-6-high-emphasis` | `white` | 5.32:1 |
-| `categorical-7-high-emphasis` | `eds-theme-color-text-visualization-categorical-7-high-emphasis` | `black` | 12.51:1 |
-| `categorical-8-high-emphasis` | `eds-theme-color-text-visualization-categorical-8-high-emphasis` | `black` | 10.47:1 |
-| `categorical-other-high-emphasis` | `eds-theme-color-text-visualization-categorical-other-high-emphasis` | `black` | 10.75:1 |
-| Any `categorical-*-low-emphasis` | `eds-theme-color-text-visualization-categorical-low-emphasis` | `black` | 16.29:1 or higher |
+| Fill                              | Text token                                                           | Resolves to | Contrast          |
+| --------------------------------- | -------------------------------------------------------------------- | ----------- | ----------------- |
+| `categorical-1-high-emphasis`     | `eds-theme-color-text-visualization-categorical-1-high-emphasis`     | `white`     | 11.17:1           |
+| `categorical-2-high-emphasis`     | `eds-theme-color-text-visualization-categorical-2-high-emphasis`     | `white`     | 5.30:1            |
+| `categorical-3-high-emphasis`     | `eds-theme-color-text-visualization-categorical-3-high-emphasis`     | `black`     | 5.50:1            |
+| `categorical-4-high-emphasis`     | `eds-theme-color-text-visualization-categorical-4-high-emphasis`     | `black`     | 12.94:1           |
+| `categorical-5-high-emphasis`     | `eds-theme-color-text-visualization-categorical-5-high-emphasis`     | `white`     | 10.63:1           |
+| `categorical-6-high-emphasis`     | `eds-theme-color-text-visualization-categorical-6-high-emphasis`     | `white`     | 5.32:1            |
+| `categorical-7-high-emphasis`     | `eds-theme-color-text-visualization-categorical-7-high-emphasis`     | `black`     | 12.51:1           |
+| `categorical-8-high-emphasis`     | `eds-theme-color-text-visualization-categorical-8-high-emphasis`     | `black`     | 10.47:1           |
+| `categorical-other-high-emphasis` | `eds-theme-color-text-visualization-categorical-other-high-emphasis` | `black`     | 10.75:1           |
+| Any `categorical-*-low-emphasis`  | `eds-theme-color-text-visualization-categorical-low-emphasis`        | `black`     | 16.29:1 or higher |
 
 The contrast column is for light mode. In dark mode every slot still meets 4.5:1; the tightest is white on slot 6 at 5.32:1.
 
@@ -280,20 +280,20 @@ Matching icon tokens follow the same naming under `eds-theme-color-icon-visualiz
 
 Each scalar and divergent step has its own text token, named after the fill. The light and dark ramps run in opposite directions (dark step 4 is the lightest fill), so the same step can need black in one mode and white in the other. The per-step token carries that switch; never pick black or white by step yourself.
 
-| Fill | Text token | Light | Dark |
-| --- | --- | --- | --- |
-| `scalar-basis` | `eds-theme-color-text-visualization-scalar-basis` | `black` 18.68:1 | `white` 13.22:1 |
-| `scalar-1` | `eds-theme-color-text-visualization-scalar-1` | `black` 14.08:1 | `white` 8.13:1 |
-| `scalar-2` | `eds-theme-color-text-visualization-scalar-2` | `black` 7.81:1 | `black` 7.81:1 |
-| `scalar-3` | `eds-theme-color-text-visualization-scalar-3` | `white` 5.35:1 | `black` 12.11:1 |
-| `scalar-4` | `eds-theme-color-text-visualization-scalar-4` | `white` 11.17:1 | `black` 16.29:1 |
-| `divergent-basis` | `eds-theme-color-text-visualization-divergent-basis` | `black` 18.68:1 | `white` 13.22:1 |
-| `divergent-minus-1` | `eds-theme-color-text-visualization-divergent-minus-1` | `black` 10.54:1 | `black` 5.34:1 |
-| `divergent-minus-2` | `eds-theme-color-text-visualization-divergent-minus-2` | `black` 5.34:1 | `black` 10.54:1 |
-| `divergent-minus-3` | `eds-theme-color-text-visualization-divergent-minus-3` | `white` 7.66:1 | `black` 14.82:1 |
-| `divergent-plus-1` | `eds-theme-color-text-visualization-divergent-plus-1` | `black` 10.51:1 | `black` 5.47:1 |
-| `divergent-plus-2` | `eds-theme-color-text-visualization-divergent-plus-2` | `black` 5.47:1 | `black` 10.51:1 |
-| `divergent-plus-3` | `eds-theme-color-text-visualization-divergent-plus-3` | `white` 7.52:1 | `black` 14.01:1 |
+| Fill                | Text token                                             | Light           | Dark            |
+| ------------------- | ------------------------------------------------------ | --------------- | --------------- |
+| `scalar-basis`      | `eds-theme-color-text-visualization-scalar-basis`      | `black` 18.68:1 | `white` 13.22:1 |
+| `scalar-1`          | `eds-theme-color-text-visualization-scalar-1`          | `black` 14.08:1 | `white` 8.13:1  |
+| `scalar-2`          | `eds-theme-color-text-visualization-scalar-2`          | `black` 7.81:1  | `black` 7.81:1  |
+| `scalar-3`          | `eds-theme-color-text-visualization-scalar-3`          | `white` 5.35:1  | `black` 12.11:1 |
+| `scalar-4`          | `eds-theme-color-text-visualization-scalar-4`          | `white` 11.17:1 | `black` 16.29:1 |
+| `divergent-basis`   | `eds-theme-color-text-visualization-divergent-basis`   | `black` 18.68:1 | `white` 13.22:1 |
+| `divergent-minus-1` | `eds-theme-color-text-visualization-divergent-minus-1` | `black` 10.54:1 | `black` 5.34:1  |
+| `divergent-minus-2` | `eds-theme-color-text-visualization-divergent-minus-2` | `black` 5.34:1  | `black` 10.54:1 |
+| `divergent-minus-3` | `eds-theme-color-text-visualization-divergent-minus-3` | `white` 7.66:1  | `black` 14.82:1 |
+| `divergent-plus-1`  | `eds-theme-color-text-visualization-divergent-plus-1`  | `black` 10.51:1 | `black` 5.47:1  |
+| `divergent-plus-2`  | `eds-theme-color-text-visualization-divergent-plus-2`  | `black` 5.47:1  | `black` 10.51:1 |
+| `divergent-plus-3`  | `eds-theme-color-text-visualization-divergent-plus-3`  | `white` 7.52:1  | `black` 14.01:1 |
 
 Matching icon tokens follow the same naming under `eds-theme-color-icon-visualization-scalar-` and `eds-theme-color-icon-visualization-divergent-`, and resolve to the same color as the text token.
 
@@ -313,10 +313,10 @@ Three constraints apply to any text on a fill:
 
 Some visualization tokens resolve to the same primitive as a utility token. This is expected, because both layers alias the same small set of primitives, and the one-palette-per-channel rule is what keeps them from being confused.
 
-| Visualization token | Shares a primitive with | Why it is acceptable |
-| --- | --- | --- |
-| `categorical-3-high-emphasis` (`green-450`) | `eds-theme-color-border-utility-focus` | A focused slot 3 mark gets a ring the color of its own fill. Charts should draw a two-tone focus ring, an inner white stroke inside the focus color. |
-| `scalar-3` (`green-550`) | `eds-theme-color-background-utility-favorable-high-emphasis` | A scalar ramp is never used in the same plot area as status fills. |
-| `categorical-1-high-emphasis` and `scalar-4` (`green-750`) | Each other | Categorical and scalar fills never share a plot area. |
-| `scalar-basis` and `divergent-basis` (`neutral-050`) | Each other | Deliberate. One value means "the reference point" in both palettes. |
-| `categorical-other-high-emphasis` (`neutral-250`) | Close to `eds-theme-color-background-utility-disabled-medium-emphasis` | Gray means "present, not the subject" in a chart. Axis labels and values resolve the question before color has to. |
+| Visualization token                                        | Shares a primitive with                                                | Why it is acceptable                                                                                                                                 |
+| ---------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `categorical-3-high-emphasis` (`green-450`)                | `eds-theme-color-border-utility-focus`                                 | A focused slot 3 mark gets a ring the color of its own fill. Charts should draw a two-tone focus ring, an inner white stroke inside the focus color. |
+| `scalar-3` (`green-550`)                                   | `eds-theme-color-background-utility-favorable-high-emphasis`           | A scalar ramp is never used in the same plot area as status fills.                                                                                   |
+| `categorical-1-high-emphasis` and `scalar-4` (`green-750`) | Each other                                                             | Categorical and scalar fills never share a plot area.                                                                                                |
+| `scalar-basis` and `divergent-basis` (`neutral-050`)       | Each other                                                             | Deliberate. One value means "the reference point" in both palettes.                                                                                  |
+| `categorical-other-high-emphasis` (`neutral-250`)          | Close to `eds-theme-color-background-utility-disabled-medium-emphasis` | Gray means "present, not the subject" in a chart. Axis labels and values resolve the question before color has to.                                   |

@@ -118,14 +118,14 @@ export const setShadowStates = (targetData: HTMLDivElement): ShadowStates => {
  *
  * ### Do's
  *
- * * Use `ScrollWrapper` in any overlay components that need to exceed the available screen real estate. This is not for ones that definitely will, but ones that have variable content which could grow to be either too tall or too wide.
- * * Use `cover` for the shadow type to emphasize and make clear that more content is available.
- * * Leave the scrollable region in the tab order. It carries `tabIndex={0}` so that people navigating by keyboard can scroll it.
+ * * Use `ScrollWrapper` in any overlay components that need to exceed the available screen real estate. This is not for ones that definitely will, but ones that have variable content which could grow to be either too tall or too wide (a `Modal` body whose list length varies).
+ * * Use `cover` for the shadow type to emphasize and make clear that more content is available (a shadow at the bottom edge while more rows sit below).
+ * * Leave the scrollable region in the tab order. It carries `tabIndex={0}` so that people navigating by keyboard can scroll it (don't override it with `tabIndex={-1}`).
  *
  * ### Don'ts
  *
- * * Avoid wrapping entire pages with `ScrollWrapper`.
- * * Never use multiple, adjacent `ScrollWrapper` instances.
+ * * Avoid wrapping entire pages with `ScrollWrapper` (the whole dashboard inside one).
+ * * Never use multiple, adjacent `ScrollWrapper` instances (two scrolling regions side by side).
  */
 export const ScrollWrapper = ({
   children,

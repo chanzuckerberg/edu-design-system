@@ -54,12 +54,12 @@ export interface PopoverContainerCSSProperties extends React.CSSProperties {
  *
  * ### Do's
  *
- * * Use `PopoverContainer` when creating any component that contains brief content similar in size to a Menu popover, or Select field popover. This could be ancillary content on a page where the trigger (e.g., a button) makes it clear what will be revealed.
+ * * Use `PopoverContainer` when creating any component that contains brief content similar in size to a Menu popover, or Select field popover. This could be ancillary content on a page where the trigger (e.g., a button) makes it clear what will be revealed (a "Filter options" button that opens three checkboxes).
  *
  * ### Don'ts
  *
- * * Avoid using `PopoverContainer` for large amounts of content. Consider `Modal` instead.
- * * Avoid using `PopoverContainer` for on-page experiences that do not have a trigger to reveal the content. Consider `Card` (with `elevation`) instead.
+ * * Avoid using `PopoverContainer` for large amounts of content. Consider `Modal` instead (a full settings form).
+ * * Avoid using `PopoverContainer` for on-page experiences that do not have a trigger to reveal the content. Consider `Card` (with `elevation`) instead (an always-visible summary panel).
  *
  * ## Resources
  *

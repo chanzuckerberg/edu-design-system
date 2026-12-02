@@ -108,12 +108,14 @@ const FieldsetContext = createContext<FieldsetSharedProps>({});
  *
  * ### Do's
  *
- * * Use `Fieldset` when you wish to label a set of `Radio` fields, and want to avoid lengthy text in an adjacent element.
+ * * Use `Fieldset` when you wish to label a set of `Radio` fields, and want to avoid lengthy text in an adjacent element (a legend "Report frequency" over three radio options).
+ * * Write the legend as a short label or question, 8 words or fewer, in sentence case ("Which grades does this cover?").
  *
  * ### Don'ts
  *
- * * Avoid using `Fieldset` with non-control content, like blocks of text or other components. Instead, use `Card`.
- * * Don't use `Fieldset` with `Checkbox` unless the checkboxes are part of an overlapping set (e.g., "Select all that apply" in the label for the `Fieldset`).
+ * * Avoid using `Fieldset` with non-control content, like blocks of text or other components. Instead, use `Card` (a paragraph of instructions belongs in a `Card`).
+ * * Don't use `Fieldset` with `Checkbox` unless the checkboxes are part of an overlapping set (a legend like "Select all that apply").
+ * * Don't use end punctuation on the legend, unless it's a question ("Contact details", not "Contact details:").
  *
  * ## Resources
  *

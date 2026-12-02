@@ -168,15 +168,17 @@ const AccordionRowContext = createContext<
  *
  * ### Do's
  *
- * * Order stacked accordions by priority and importance.
- * * Use short, descriptive text for the accordion title.
- * * Number the steps in the accordion section sequentially.
- * * Use paragraphs and subheads as needed within the accordion body.
- * * Use sentence case for titles.
+ * * Order stacked accordions by priority and importance ("Getting started" before "Advanced settings").
+ * * Use short, descriptive text for the accordion title, 6 words or fewer, as a phrase or a question ("How scoring works", not "More information").
+ * * When the accordion holds a procedure, number the steps in the accordion section sequentially. Use numbers only for steps people do in order ("1. Create a key", "2. Add it to your app").
+ * * Use paragraphs and subheads as needed within the accordion body ("Requirements" subhead, then a short paragraph).
+ * * Use sentence case for titles ("How scoring works", not "How Scoring Works").
  *
  * ### Don'ts
  *
- * * Don't use paragraphs of text in the accordion title.
+ * * Don't use paragraphs of text in the accordion title (a two-sentence title).
+ * * Don't use end punctuation on titles, unless the title is a question ("How scoring works", not "How scoring works.").
+ * * Don't hide information people need to finish their task inside a collapsed section (required setup steps in a closed accordion).
  *
  * ## Resources
  *

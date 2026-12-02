@@ -194,17 +194,22 @@ type InputFieldType = ForwardedRefComponent<
  *
  * ### Do's
  *
- * * Use short, precise labels in sentence case.
- * * Use helper text only when necessary, preferring examples (e.g., yourname@emaildomain.com) over instructions.
- * * For errors, provide instructions for fixing the issue and explain what is happening.
- * * Use `fieldNote` for examples or instructions explaining what should be entered.
- * * Set `maxLength` on every free-text field (`text`, `search`, `email`, `url`, `tel`, `password`) so there's a hard cap on what can be entered. Use `recommendedMaxLength` alongside it to show a lower, soft limit. Enforce the same limit on the server, since `maxLength` only constrains the browser.
+ * * Use short, precise labels in sentence case, 3 words or fewer ("Organization name", not "Enter Your Organization's Name").
+ * * Name the data, not the action ("Email address", not "Enter your email").
+ * * Use helper text only when necessary, preferring examples over instructions ("name@example.com", not "Enter a valid email address").
+ * * Use `fieldNote` for examples or instructions explaining what should be entered, including format hints ("MM/DD/YYYY" in the field note, not in the field).
+ * * End a field note with a period when it's a full sentence; leave it off fragments and examples ("We'll send reports here." / "name@example.com").
+ * * For errors, provide instructions for fixing the issue and explain what is happening ("Password must be at least 8 characters.", not "Invalid password").
+ * * Use "[Field] is required." for an empty required field and "[Field] must be [condition]." for an invalid one ("Organization name is required." / "Domain must end in .org or .edu.").
+ * * Keep errors to one sentence of about 12 words, in plain language, without blaming the person ("The file couldn't upload. Files must be under 10MB.", not "You uploaded an invalid file.").
+ * * Set `maxLength` on every free-text field (`text`, `search`, `email`, `url`, `tel`, `password`) so there's a hard cap on what can be entered. Use `recommendedMaxLength` alongside it to show a lower, soft limit. Enforce the same limit on the server, since `maxLength` only constrains the browser (`maxLength={200} recommendedMaxLength={120}`).
  *
  * ### Don'ts
  *
- * * Don't use colons or periods at the end of labels, and don't omit labels.
- * * Don't use placeholder text within the field; it can cause accessibility issues.
- * * Don't stack field notes on top of error messages.
+ * * Don't use colons or periods at the end of labels, and don't omit labels ("Organization name", not "Organization name:").
+ * * Don't use placeholder text within the field; it can cause accessibility issues. The exceptions are a lone search field with no visible label, where the placeholder names the scope, and a compact field with no room for a field note. An allowed placeholder shows scope or format only, in 6 words or fewer ("Search projects" in a header search bar).
+ * * Don't stack field notes on top of error messages (when "Domain must end in .org." shows, the field note hides).
+ * * Don't spell out a character limit in the field note when the counter already shows it ("Max 200 characters" next to a "0 / 200" counter).
  */
 export const InputField: InputFieldType = forwardRef(
   (

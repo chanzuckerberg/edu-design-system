@@ -85,12 +85,17 @@ const BreadcrumbsContext = createContext<Context>({});
  *
  * ### Do's
  *
- * * Use `Breadcrumbs` when pages have a tree structure resulting in 1-3 topmost parent pages, and many children per parent.
+ * * Use `Breadcrumbs` when pages have a tree structure resulting in 1–3 topmost parent pages, and many children per parent ("Projects" > "Grade 3 math" > "Version history").
+ * * Use sentence case ("Version history", not "Version History").
+ * * Match each crumb to the title of the page it links to (the crumb "Grade 3 math" links to the page titled "Grade 3 math").
+ * * Show the current page as the last crumb, not as a link ("Version history" at the end, not clickable).
  *
  * ### Don'ts
  *
  * * Avoid having breadcrumbs with hierarchies greater than 10 ancestors. Consider a custom sub-navigation, more top-level links in `AppHeader`, or other grouping to avoid such deep hierarchies.
- * * Don't go beyond 1-3 words for the text of each breadcrumb.
+ * * Don't go beyond 1–3 words for the text of each breadcrumb ("Grade 3 math", not "Grade 3 mathematics standards project").
+ * * Don't use end punctuation ("Projects", not "Projects.").
+ * * Don't shorten a page name in the crumb so it no longer matches the page title; if it's too long, shorten the page title ("Gr3 math" in the crumb for a page titled "Grade 3 math").
  *
  * ## Resources
  *
