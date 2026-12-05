@@ -7,6 +7,7 @@ import React from 'react';
 import {
   DataTable,
   type DataTableProps,
+  type DataTableSortDirection,
   type DataTableWithStatus,
 } from './DataTable';
 
@@ -44,7 +45,7 @@ export default {
       control: false,
     },
   },
-  tags: ['autodocs', 'version:3.0.0'],
+  tags: ['autodocs', 'version:3.0.1'],
 } as Meta<Args>;
 
 type Args = DataTableProps;
@@ -224,6 +225,87 @@ export const Default: StoryObj<Args> = {
       data: defaultData,
       columns,
       getCoreRowModel: DataTableUtils.getCoreRowModel(),
+    });
+
+    return <DataTable {...args} table={table} />;
+  },
+};
+
+const toSortDirection = (
+  sort: false | DataTableUtils.SortDirection,
+): DataTableSortDirection =>
+  sort === 'asc' ? 'ascending' : sort === 'desc' ? 'descending' : 'default';
+
+const sortableColumns = [
+  columnHelper.accessor('firstName', {
+    header: ({ column }) => (
+      <DataTable.HeaderCell
+        isSortable
+        onSortClick={column.getToggleSortingHandler()}
+        sortDirection={toSortDirection(column.getIsSorted())}
+        subLabel="Given Name"
+      >
+        First Name
+      </DataTable.HeaderCell>
+    ),
+    cell: (info) => <DataTable.DataCell>{info.getValue()}</DataTable.DataCell>,
+  }),
+  columnHelper.accessor((row) => row.lastName, {
+    id: 'lastName',
+    header: ({ column }) => (
+      <DataTable.HeaderCell
+        isSortable
+        onSortClick={column.getToggleSortingHandler()}
+        sortDirection={toSortDirection(column.getIsSorted())}
+        subLabel="Surname"
+      >
+        Last Name
+      </DataTable.HeaderCell>
+    ),
+    cell: (info) => <DataTable.DataCell>{info.getValue()}</DataTable.DataCell>,
+  }),
+  columnHelper.accessor('age', {
+    header: ({ column }) => (
+      <DataTable.HeaderCell
+        alignment="trailing"
+        isSortable
+        onSortClick={column.getToggleSortingHandler()}
+        sortDirection={toSortDirection(column.getIsSorted())}
+      >
+        Age
+      </DataTable.HeaderCell>
+    ),
+    cell: (info) => (
+      <DataTable.DataCell alignment="trailing">
+        {info.renderValue()}
+      </DataTable.DataCell>
+    ),
+  }),
+];
+
+/**
+ * Sortable columns use `isSortable`, `sortDirection`, and `onSortClick`, here wired to Tanstack's
+ * sorting state. Only the column controlling the sort shows a sort glyph; the other sortable
+ * columns reveal theirs on hover or keyboard focus. On touch devices, which can't hover, every
+ * sortable column shows its glyph. Clicking cycles ascending, descending, then unsorted.
+ *
+ * Shift-click a column to add it to the sort instead of replacing it (multi-sort, Tanstack's
+ * default). Every column in the sort shows its glyph.
+ */
+export const Sortable: StoryObj<Args> = {
+  args: {
+    caption: 'Sortable table',
+  },
+  render: (args) => {
+    // eslint-disable-next-line react-hooks/rules-of-hooks
+    const table = DataTableUtils.useReactTable({
+      data: defaultData,
+      columns: sortableColumns,
+      getCoreRowModel: DataTableUtils.getCoreRowModel(),
+      getSortedRowModel: DataTableUtils.getSortedRowModel(),
+      initialState: { sorting: [{ id: 'firstName', desc: false }] },
+      // Always start at ascending, so the hover glyph matches the next sort
+      sortDescFirst: false,
     });
 
     return <DataTable {...args} table={table} />;
