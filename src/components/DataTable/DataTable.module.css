@@ -138,7 +138,7 @@
  * sortable at a glance. Hovering the header or focusing the button brings it to full opacity.
  */
 .data-table__sort-button--unsorted {
-  opacity: 0.8;
+  opacity: 0.25;
 
   .data-table__header-cell:hover &,
   &:focus-visible {
