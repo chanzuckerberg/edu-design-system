@@ -51,7 +51,7 @@ describe('<DataTable />', () => {
       ).toBeInTheDocument();
     });
 
-    it('hides the sort glyph until hover or focus when unsorted', () => {
+    it('dims the sort glyph only when unsorted', () => {
       const { rerender } = render(
         <DataTable.HeaderCell isSortable>Name</DataTable.HeaderCell>,
       );
