@@ -133,6 +133,19 @@
   }
 }
 
+/**
+ * Unsorted sortable columns show a dimmed "unfold more" glyph, so every sortable column reads as
+ * sortable at a glance. Hovering the header or focusing the button brings it to full opacity.
+ */
+.data-table__sort-button--unsorted {
+  opacity: 0.25;
+
+  .data-table__header-cell:hover &,
+  &:focus-visible {
+    opacity: 1;
+  }
+}
+
 .data-table__status-cell {
   height: 100%;
 
