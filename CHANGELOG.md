@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [19.3.0](https://github.com/chanzuckerberg/edu-design-system/compare/v19.2.0...v19.3.0) (2026-12-14)
+
+### Features
+
+* **appfooter:** support external links via isExternal (EDS-2293) ([#2755](https://github.com/chanzuckerberg/edu-design-system/issues/2755)) ([94d089a](https://github.com/chanzuckerberg/edu-design-system/commit/94d089a2fa3f749b411d33d3ec1d9e477b2cb828))
+* **tokens:** add per-step text and icon tokens for scalar and divergent fills (EDS-2284) ([#2750](https://github.com/chanzuckerberg/edu-design-system/issues/2750)) ([2f6d938](https://github.com/chanzuckerberg/edu-design-system/commit/2f6d9382b9913016f4317b2d487ddcf5effaa2a9))
+
+### Bug Fixes
+
+* align CodeBlock and LoadingIndicator default copy with content guidelines ([#2754](https://github.com/chanzuckerberg/edu-design-system/issues/2754)) ([ff02e4f](https://github.com/chanzuckerberg/edu-design-system/commit/ff02e4fdc6e7f5c2796aa0af682a87832d04b347))
+* **DataTable:** dim sort glyph on unsorted sortable columns (EDS-2274) ([#2753](https://github.com/chanzuckerberg/edu-design-system/issues/2753)) ([e9004f6](https://github.com/chanzuckerberg/edu-design-system/commit/e9004f65c6a990c62d609ffc6ee776c5c6f07a79))
+* **storybook:** render GFM tables in MDX docs ([29f6b28](https://github.com/chanzuckerberg/edu-design-system/commit/29f6b28efc9473be2fa6baae33e2047be9b107d8))
+
 ## [19.2.0](https://github.com/chanzuckerberg/edu-design-system/compare/v19.1.0...v19.2.0) (2026-11-20)
 
 ### Features
