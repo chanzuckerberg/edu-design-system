@@ -167,7 +167,7 @@
     "postcss-mixins": "^12.1.2",
     "postcss-nested": "^8.0.1",
     "postcss-simple-vars": "^7.0.1",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
