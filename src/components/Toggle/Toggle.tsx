@@ -120,15 +120,19 @@ const ToggleWrapper = (props: ExtractProps<typeof Field>) => (
  *
  * ### Do's
  *
- * * Write labels in sentence case.
- * * Use punctuation in full-sentence secondary labels, and punctuate all secondary labels in a list the same way.
- * * Ensure labels are clear without surrounding information for context.
- * * Include alt text for toggles that don't have a label.
+ * * Write labels in sentence case ("Email notifications", not "Email Notifications").
+ * * Name the setting, not the action, in 4 words or fewer ("Email notifications", not "Turn on emails").
+ * * Make sure the label reads correctly in both the on and off states ("Show archived projects" works either way).
+ * * Use punctuation in full-sentence secondary labels, and punctuate all secondary labels in a list the same way ("We'll email you when an export finishes.").
+ * * Ensure labels are clear without surrounding information for context ("Show archived projects", not "Show archived").
+ * * Include alt text for toggles that don't have a label (`aria-label="Dark mode"`).
  *
  * ### Don'ts
  *
- * * Don't add end punctuation to the primary label.
- * * Don't mix full-sentence and partial-sentence secondary labels.
+ * * Don't add end punctuation to the primary label ("Dark mode", not "Dark mode.").
+ * * Don't mix full-sentence and partial-sentence secondary labels ("Sends a weekly summary." next to "Daily digest").
+ * * Don't add "On" or "Off" to the label; the toggle shows the state ("Email notifications", not "Email notifications on").
+ * * Don't use a toggle when the change waits for a Save button; use `Checkbox` instead (a settings form with a "Save" button).
  *
  * ## Resources
  *

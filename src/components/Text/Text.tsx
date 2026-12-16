@@ -55,12 +55,12 @@ export type InternalTextProps = Omit<TextProps, 'preset'> & {
  *
  * ### Do's
  *
- * * Use `Text` for all typographical treatments, and specify a block (`<div>` / `<p>`) tag, or `<span>` as desired.
+ * * Use `Text` for all typographical treatments, and specify a block (`<div>` / `<p>`) tag, or `<span>` as desired (`<Text as="p" preset="body-md">`).
  *
  * ### Don'ts
  *
- * * Never use TailwindCSS or other styles on raw HTML tags to style/format typography.
- * * Don't use a heading preset on `Text` to imitate a heading. It changes the look without adding the semantics, so the document outline stays wrong. Use `Heading` instead.
+ * * Never use TailwindCSS or other styles on raw HTML tags to style/format typography (`<p className="text-lg font-bold">`).
+ * * Don't use a heading preset on `Text` to imitate a heading. It changes the look without adding the semantics, so the document outline stays wrong. Use `Heading` instead (`<Text preset="headline-lg">` as a section title).
  *
  * ## Presets
  *

@@ -42,20 +42,19 @@ export type VisualPageIndicatorProps = {
  *
  * ## Content & Accessibility
  *
- * This is a visual cue only. The dots render as empty list items with no text, so assistive tech
- * gets no sense of which step is current. Always state the position in text nearby, for example a
- * "Step 2 of 5" label alongside the indicator.
+ * This is a visual cue only. The dots render as empty list items with no text, so assistive tech gets no sense of which step is current. Always state the position in text nearby, for example a "Step 2 of 5" label alongside the indicator.
  *
  * ### Do's
  *
- * * Use when there is a wizard-like experience, where there are a fixed number of steps, and you need to indicate which step the user is on, currently.
- * * For control, add adjacent buttons that let a user navigate to the next/previous step in the flow. This can be tied to logic to update the current dot in the set.
- * * For `Modal`, the next/previous buttons can be located together and right aligned. In such a layout, "Next" is treated as the primary button and is right most.
+ * * Use when there is a wizard-like experience, where there are a fixed number of steps, and you need to indicate which step the user is on, currently (a 4-step organization setup).
+ * * For control, add adjacent buttons that let a user navigate to the next/previous step in the flow. This can be tied to logic to update the current dot in the set ("Back" / "Next").
+ * * For `Modal`, the next/previous buttons can be located together and right aligned. In such a layout, "Next" is treated as the primary button and is right most ("Back" then "Next").
+ * * Label the last step's primary button "Done" ("Done", not "Next" or "Finish").
  *
  * ### Don'ts
  *
- * * Avoid using `VisualPageIndicator` without adjoined buttons for control.
- * * Avoid relying on, or building, any interaction with `VisualPageIndicator`, as the tap / click targets are very small and provide a poor UX.
+ * * Avoid using `VisualPageIndicator` without adjoined buttons for control (dots with no "Back" / "Next").
+ * * Avoid relying on, or building, any interaction with `VisualPageIndicator`, as the tap / click targets are very small and provide a poor UX (don't make the dots clickable).
  */
 export const VisualPageIndicator = ({
   className,

@@ -634,7 +634,7 @@ exports[`<Button /> > LoadingStates story renders snapshot 1`] = `
       </span>
       <div
         aria-busy="true"
-        aria-label="loading"
+        aria-label="Loading"
         class="_loading-indicator_eac96c _button__loader_0829c1"
         data-testid="oval-loading"
         role="status"
@@ -693,7 +693,7 @@ exports[`<Button /> > LoadingStates story renders snapshot 1`] = `
       </span>
       <div
         aria-busy="true"
-        aria-label="loading"
+        aria-label="Loading"
         class="_loading-indicator_eac96c _button__loader_0829c1"
         data-testid="oval-loading"
         role="status"
@@ -752,7 +752,7 @@ exports[`<Button /> > LoadingStates story renders snapshot 1`] = `
       </span>
       <div
         aria-busy="true"
-        aria-label="loading"
+        aria-label="Loading"
         class="_loading-indicator_eac96c _button__loader_0829c1"
         data-testid="oval-loading"
         role="status"

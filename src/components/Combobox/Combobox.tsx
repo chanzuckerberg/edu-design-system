@@ -382,16 +382,18 @@ const ComboboxRoot = HeadlessCombobox as React.ComponentType<ComboboxProps>;
  *
  * ### Do's
  *
- * * Use short, precise labels whenever possible.
- * * Avoid truncated items.
- * * In short lists, order from most common to least common choices.
- * * In longer lists use alphabetical order, but if there are 2 or 3 very common selections, consider repeating them at the top of the list.
- * * Use sentence case.
+ * * Use short, precise labels, 5 words or fewer, naming the data ("State standards framework", not "Pick the standards you want").
+ * * Keep options short (about 1–4 words) and parallel ("Common Core" / "TEKS" / "Florida B.E.S.T.").
+ * * In short lists, order from most common to least common choices ("Common Core" first).
+ * * In longer lists use alphabetical order, but if there are 2 or 3 very common selections, consider repeating them at the top of the list ("California", "Texas" at the top, then all states A–Z).
+ * * Use sentence case ("Data provider", not "Data Provider").
+ * * Put format hints or examples in the field note ("Type a state name or abbreviation.").
  *
  * ### Don'ts
  *
- * * Use periods at the end of labels.
- * * Place placeholder text within the field; it can cause accessibility issues with color contrast, inconsistent screen-reader behavior, and text disappearing as users type.
+ * * Don't use periods at the end of labels ("Data provider", not "Data provider.").
+ * * Don't place placeholder text within the field; it can cause accessibility issues with color contrast, inconsistent screen-reader behavior, and text disappearing as users type (no "Start typing…" inside the field).
+ * * Don't truncate items; shorten them instead ("Florida B.E.S.T.", not "Florida Benchmarks for Excel…").
  *
  * ## Resources
  *

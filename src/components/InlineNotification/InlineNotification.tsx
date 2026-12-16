@@ -74,15 +74,20 @@ export interface InlineNotificationCSSProperties extends React.CSSProperties {
  *
  * ### Do's
  *
- * * Keep titles short and descriptive—ideally one line—and communicate the main message in sentence case.
- * * In the body, explain how to resolve the issue in 1-2 sentences (no more than 2 lines) and include links to more info when necessary.
- * * Place the notification close to the relevant screen elements so it is understood in context.
+ * * Keep titles short and descriptive, ideally one line, and communicate the main message in sentence case ("Query failed").
+ * * In the body, explain how to resolve the issue in 1–2 sentences (no more than 2 lines) and include links to more info when necessary ("Check the project ID and try again.").
+ * * Place the notification close to the relevant screen elements so it is understood in context (above the form it's about, not at the top of the page).
+ * * Say what's happening first, then what people can do about it ("We couldn't save your project. Try again.").
+ * * Keep title and body together to about 25 words.
  *
  * ### Don'ts
  *
- * * Punctuate the end of the title.
- * * Repeat or summarize the title in the body.
- * * Use without an icon indicating the notification type and severity.
+ * * Don't punctuate the end of the title ("Query failed", not "Query failed.").
+ * * Don't repeat or summarize the title in the body ("Upload failed" over "The upload failed.").
+ * * Don't use without an icon indicating the notification type and severity (a critical alert shows the error icon).
+ * * Don't use an inline notification for an error on one field; put it on the field ("Email address is required." under the field).
+ * * Don't use one to confirm an action that just finished; use `ToastNotification` ("Saved" is a toast).
+ * * Don't make a critical notification dismissible (a failed save stays until it's fixed).
  */
 export const InlineNotification = ({
   className,

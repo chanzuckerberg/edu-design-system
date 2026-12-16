@@ -187,17 +187,21 @@ export interface CardCSSProperties extends React.CSSProperties {
  *
  * ### Do's
  *
- * * Group related information within separate cards.
- * * Use subheadings, paragraphs, and bullet lists to break up larger amounts of content.
- * * Use headings that make the card's purpose clear.
- * * Include essential, summarized information.
- * * Set `titleAs` to the level the page outline calls for, so a card's title doesn't skip a heading level.
+ * * Group related information within separate cards (one card per project).
+ * * Use subheadings, paragraphs, and bullet lists to break up larger amounts of content ("Coverage" subheading with a short list).
+ * * Use headings that make the card's purpose clear, in sentence case and 6 words or fewer ("Grade 3 math standards", not "Info").
+ * * Include essential, summarized information ("120 standards · Updated Oct 2").
+ * * Keep body text to 2–3 sentences; link to a page for more ("View project").
+ * * Use one primary action per card, labeled with a verb and the object ("View project", not "Go").
+ * * Set `titleAs` to the level the page outline calls for, so a card's title doesn't skip a heading level (`titleAs="h3"` under an `h2` section).
  *
  * ### Don'ts
  *
- * * Don't overwhelm the card with too much content; keep it scannable.
- * * Avoid too many call-to-action buttons or links within the same card.
- * * Don't pick `titleAs` for the size it renders at. The title's treatment comes from `size`.
+ * * Don't overwhelm the card with too much content; keep it scannable (three short facts, not a full description).
+ * * Avoid too many call-to-action buttons or links within the same card (one primary action, not four).
+ * * Don't pick `titleAs` for the size it renders at. The title's treatment comes from `size` (`titleAs="h2"` just to make it bigger).
+ * * Don't use end punctuation on the title ("Grade 3 math", not "Grade 3 math.").
+ * * Don't give every card the same generic action when several sit together; make each specific ("View Grade 3 math", not "View" on every card).
  */
 export const Card = ({
   containerColor = 'default',

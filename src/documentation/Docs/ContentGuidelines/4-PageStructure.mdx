@@ -1,0 +1,83 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Documentation/Content Guidelines/(4) Page Structure" />
+
+# Page Structure
+
+Page titles, section headings, descriptive text, and instructions. These carry more context than component copy and
+do more explaining. The [voice and grammar](/?path=/docs/documentation-content-guidelines-2-voice-and-grammar--summary-docs)
+rules apply underneath them.
+
+- [Page titles](#page-titles)
+- [Section headings](#section-headings)
+- [Descriptive text](#descriptive-text)
+- [Instructions](#instructions)
+
+## Page titles
+
+Components: [Heading](/?path=/docs/components-heading--summary-docs)
+
+- **Top-level pages** (the destinations in primary navigation) get a literal noun that matches the destination:
+  "Projects," "Settings," "Team."
+- **Sub-pages** reached from a top-level page for a specific task get an action-oriented title, since people arrive
+  with that task in mind: "Edit project," "Invite teammates."
+- **Sentence case.** Capitalize only the first word and proper nouns.
+- **Product name plus a generic word:** only the product name keeps its capitals. "Acme Reports dashboard," not "Acme
+  Reports Dashboard."
+
+| Context                                   | Title                    |
+| ----------------------------------------- | ------------------------ |
+| Top-level nav item                        | "Projects"               |
+| Sub-page reached from "Edit" on a project | "Edit project"           |
+| Sub-page for inviting people              | "Invite teammates"       |
+| Product name plus a generic word          | "Acme Reports dashboard" |
+
+## Section headings
+
+Whether a section heading is literal ("Details") or action-oriented ("Update your details") depends on what the
+section does:
+
+- **Literal** when the section organizes information for scanning, such as a group of related fields or data.
+- **Action-oriented** when the section is a task the person is about to do, such as a form section they fill out.
+
+Use judgment per section, but stay consistent within a page. Don't mix the two styles arbitrarily across sections of
+the same page.
+
+## Descriptive text
+
+- **Include it only when it's needed.** Don't add a line under every title by default. Skip it when the title and the
+  visible UI already make the page's purpose clear.
+- **Don't describe the page.** Skip openers like "This page shows…" or "Here you can…". The title already says where
+  people are, so start with what they can do there.
+- **Be consistent within an area.** If one page in a feature has descriptive text, related pages in that feature
+  should too.
+- **Length:** one short, factual sentence of 20 words or fewer. Extend to 2 or 3 sentences only when the page is
+  complex or its purpose isn't obvious, and cap that at 45 words. If 45 words isn't enough, the page needs a different
+  kind of content, such as an onboarding step or a docs link, not a longer paragraph.
+
+| Situation                              | Copy                                                                                                                   |
+| -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Purpose is clear from the title and UI | _(no descriptive text)_                                                                                                |
+| Page needs brief orientation           | "Manage who has access to this project and what they can do."                                                          |
+| Page with real complexity              | "Connect your data sources to start building reports. You can connect several sources and set up each one separately." |
+
+## Instructions
+
+Components: [OrderedList](/?path=/docs/components-orderedlist--summary-docs)
+
+- **Numbered steps, imperative verbs:** "1. Select Save. 2. Enter your name. 3. Choose a plan." Every step shares that
+  shape, including sub-steps (see [parallel structure](/?path=/docs/documentation-content-guidelines-2-voice-and-grammar--summary-docs#parallel-structure)).
+- **Explain why only when it matters.** Routine, low-risk steps just say what to do. Steps with real consequences, or
+  where skipping or reordering causes problems, briefly say why, so people understand the stakes before acting.
+- **Length:** each step's instruction stays under 12 words. A "why" clause on a higher-risk step adds no more than 12
+  more. If a step needs more than that, it's probably hiding a decision that deserves its own screen or confirmation.
+
+| Step type     | Copy                                                                                  |
+| ------------- | ------------------------------------------------------------------------------------- |
+| Routine       | "2. Enter your project name."                                                         |
+| Consequential | "3. Choose a visibility setting. You can't change this after you create the project." |
+
+**Don't:**
+
+- Justify every step by default. It adds length without adding clarity.
+- Skip the explanation on a step where a mistake is hard to reverse.

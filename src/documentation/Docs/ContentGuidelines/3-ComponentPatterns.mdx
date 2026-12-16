@@ -1,0 +1,496 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Documentation/Content Guidelines/(3) Component Patterns" />
+
+# Component Patterns
+
+Copy guidance for specific kinds of UI text. Each pattern is self-contained, and each links to the EDS components it
+usually lands in. The [voice and grammar](/?path=/docs/documentation-content-guidelines-2-voice-and-grammar--summary-docs)
+rules apply underneath all of them.
+
+- [Destructive actions](#destructive-actions)
+- [Error messages](#error-messages)
+- [Empty states](#empty-states)
+- [Form fields and placeholders](#form-fields-and-placeholders)
+- [Tooltips](#tooltips)
+- [Toasts](#toasts)
+- [Loading states](#loading-states)
+- [Buttons](#buttons)
+- [Status badges and tags](#status-badges-and-tags)
+- [Notifications](#notifications)
+- [Modals](#modals)
+- [Onboarding](#onboarding)
+- [Search and filter](#search-and-filter)
+- [Banners and alerts](#banners-and-alerts)
+
+## Destructive actions
+
+Components: [Modal](/?path=/docs/components-modal--summary-docs), [Button](/?path=/docs/components-button--summary-docs)
+
+**1. Is the action reversible?**
+
+- **Reversible** (archiving, moving to trash with a recovery window): don't mention reversibility. Don't create
+  tension that isn't there.
+- **Irreversible** (permanent delete, no recovery): say so, plainly. Never let someone assume they can undo something
+  they can't.
+
+**2. How far does it reach?**
+
+- **One item, low impact:** a standard confirmation is enough. Open with a direct question, "Delete [item]?",
+  optionally followed by one sentence of consequence ("Anyone with this link will lose access immediately.").
+- **High impact or cascading** (affects other items, people, or data downstream): require typing to confirm (the item's
+  name, for example) as well as plain irreversibility language. Skip the question framing, since a list of
+  consequences doesn't fit inside one question. Use a statement ("This can't be undone. This will:") followed by a
+  bulleted list of what happens.
+
+**3. Always name the object on the confirm button,** even when the title and body already name it: "Delete key,"
+"Remove member," never bare "Delete" or "Remove." This overrides the verb-only allowance in [Buttons](#buttons).
+
+- "Delete" is direct. Use it when the permanence is real and should feel real (an account, a project).
+- "Remove" is softer. Use it when the action disconnects something or takes it out of context (a collaborator, an item
+  in a list) rather than destroying it.
+
+**Bulk actions with mixed reversibility:** write to the irreversible items and say how many. "Delete 5 projects? 2 of
+them can't be restored." Saying "This can't be undone" is untrue for the rest, and saying nothing hides the permanent
+ones.
+
+| Situation                  | Copy                                                                                                                     |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| Reversible: move to trash  | "Move to trash" / "Moved to trash. You can restore it within 30 days."                                                   |
+| Irreversible, one item     | "Delete file? This can't be undone."                                                                                     |
+| Irreversible and cascading | "Delete project? This will remove access for all 6 collaborators and can't be undone. Type the project name to confirm." |
+| Removing, not destroying   | "Remove [name] from this project?" (no irreversibility language, since they can be added back)                           |
+
+**Don't:**
+
+- Say "remove" when the action is permanent deletion. It undersells the stakes.
+- Add "This can't be undone" to reversible actions. It's a false alarm, and it wears down trust in the warning when it
+  matters.
+
+## Error messages
+
+Components: [InputField](/?path=/docs/components-inputfield--summary-docs),
+[FieldNote](/?path=/docs/components-fieldnote--summary-docs),
+[InlineNotification](/?path=/docs/components-inlinenotification--summary-docs),
+[ToastNotification](/?path=/docs/components-toastnotification--summary-docs)
+
+- **Technical detail** (error codes, system or API terms) belongs only in developer-facing or advanced admin contexts.
+  Everywhere else, describe the problem in plain language.
+- **Next step:** include one only when it exists and you know it. Don't invent a suggestion to fill space.
+- **Errors people caused:** say what happened ("The file couldn't upload") without blaming them ("You uploaded an
+  invalid file").
+
+| Situation                        | Copy                                                  |
+| -------------------------------- | ----------------------------------------------------- |
+| System error, no clear cause     | "Something went wrong. Try again."                    |
+| Input problem, stated as fact    | "The file couldn't upload. Files must be under 10MB." |
+| Known cause and a real next step | "Your session expired. Sign in again to continue."    |
+| Developer-facing                 | "Upload failed (Error 413: Payload Too Large)."       |
+
+**Form validation** uses exactly two shapes:
+
+- **Empty required field:** "[Field] is required." ("Organization name is required.")
+- **Invalid value:** "[Field] must be [condition]." ("Password must be at least 8 characters.")
+
+Don't use other phrasings ("Please enter…," "Select one to continue," "Oops!…") for either case. They feel natural one
+at a time and drift apart fast across forms. Show one error per invalid field, not one combined message.
+
+**Length:** one sentence, about 12 words or fewer. Developer-facing errors can append a code, but the plain-language
+part stays one short sentence.
+
+**Don't:**
+
+- Say "You made an error" or otherwise imply blame.
+- Put an error code or technical term in a standard user-facing error.
+- Suggest "Try again" when there's no reason retrying would help.
+
+## Empty states
+
+Empty states come in three types. Don't treat them the same.
+
+**Nothing here yet** (a new or unused feature)
+
+- Tone: encouraging and action-oriented, with no exclamation point. Encouraging isn't celebrating. Save the
+  exclamation point for the success that follows.
+- Pattern: name what's missing and prompt the first action.
+- Examples: "Create your first project to get started." / "No tasks yet. Add one to begin."
+
+**Nothing found** (a search or filter returned nothing): see [Search and filter](#search-and-filter).
+
+**Blocked or waiting** (the person has done their part and is waiting on something outside their control)
+
+- Tone: informational and patient. There's nothing to encourage and nothing to search-fix.
+- Pattern: say what's done, what's pending, and who or what it's waiting on, if known. Don't imply there's an action
+  to take when there isn't.
+- Example: "Submitted. Waiting on approval from your admin. No action needed right now."
+
+**Don't rely on an illustration.** Illustrations are optional, so the text alone has to explain the state.
+
+**Length:** main line under 10 words. An optional second line stays under 12 words. Two short lines, not one long
+one.
+
+**Don't:**
+
+- Use the "nothing yet" tone for "nothing found."
+- Frame a waiting state as if the person has something to do.
+
+## Form fields and placeholders
+
+Components: [InputField](/?path=/docs/components-inputfield--summary-docs),
+[FieldNote](/?path=/docs/components-fieldnote--summary-docs)
+
+**A field is a unit: label, placeholder, and accessible name.** Write the three together, because most field-copy
+mistakes are mistakes in how they relate.
+
+- **Label:** sentence case, naming the data rather than the action ("Email address," not "Enter your email"). Every
+  field gets one. A placeholder can stand in for a label only in a lone, self-evident field such as a search bar.
+- **Placeholder:** only when it adds something the label can't, such as a format or a real example. If it would
+  restate the label as a sentence, leave it out. A field labeled "Password" needs no placeholder.
+- **Accessible name:** when a visible label exists, don't add an `aria-label`. It overrides the visible label for
+  screen reader users, so the two drift apart silently. Add one only where there's no visible label, and make it say
+  what the visible label would have said.
+
+**Placeholder rules:**
+
+1. **Leave it out when the label is enough.** "First name," "Email," and "Company" don't need one. A clear label with
+   no placeholder is often the better default.
+2. **With a visible label,** the placeholder shows a format or example only ("MM/DD/YYYY," "name@example.com").
+3. **Without a visible label** (simple single-field forms only), the placeholder has to work as a label ("Search
+   projects").
+4. **Keep it minimal and functional.** Placeholders are scaffolding, not a place for personality.
+5. **Follow the rule in every state.** If the placeholder changes after a value is entered, or when someone adds
+   another item to a multi-value field, it's still a format hint. Don't let it drift into instructions ("Add another
+   one…").
+6. **Use "e.g.," only when the example could be mistaken for a default.** A single, obvious example
+   ("name@example.com" in an email field) doesn't need it. A list or a less obvious sample does ("e.g.,
+   teachers, parents, students"). Always include the comma: "e.g., " not "e.g. ".
+7. **Length:** 6 words or fewer, including "e.g.," Anything longer belongs in the label or a field note. Placeholders
+   disappear once someone starts typing, so nothing important should live only there.
+
+| Situation                 | Copy                                                    |
+| ------------------------- | ------------------------------------------------------- |
+| Label "First name"        | _(no placeholder)_                                      |
+| Label "Date of birth"     | "MM/DD/YYYY"                                            |
+| Label "Email"             | "name@example.com" (no "e.g.," since it's self-evident) |
+| Label "Who is this for?"  | "e.g., teachers, parents, students"                     |
+| Lone search bar, no label | "Search projects"                                       |
+
+**Don't:**
+
+- Write a placeholder that repeats the label as a sentence.
+- Put instructions in a placeholder ("Type your password in this box").
+- Add an `aria-label` that duplicates or contradicts a visible label.
+- Add a placeholder because a field looks empty without one.
+
+## Tooltips
+
+Components: [Tooltip](/?path=/docs/components-tooltip--summary-docs)
+
+Use tooltips sparingly, as a last resort when the UI itself can't be clearer, such as an icon-only control with no
+room for a label.
+
+- **Labeling** an icon-only control: a short phrase, no punctuation, 3 words or fewer. "Duplicate project"
+- **Explaining** a behavior or a non-obvious consequence: one sentence, about 20 words or fewer. If it takes more, the
+  information belongs in visible body text. "Archived projects are hidden from your dashboard but not deleted."
+
+Tooltips carry one clear fact, not persuasion. The exception is onboarding, where a tooltip can briefly say why a
+feature is useful.
+
+**Don't:**
+
+- Add a tooltip to a control that already has a clear visible label.
+- Put information people need in a tooltip on a disabled control. Many disabled controls can't take focus, so keyboard
+  users never see it (see [Buttons](#buttons)).
+
+## Toasts
+
+Components: [ToastNotification](/?path=/docs/components-toastnotification--summary-docs)
+
+- **When to show one:** when people need confirmation beyond what's already visible. It's a judgment call.
+- **Tone:** routine toasts ("Saved," "Copied to clipboard") are plain, with no exclamation point. When it's unclear
+  whether a moment is significant, default to plain. An exclamation point is earned.
+- **Actions:** rare. Add one (such as "Undo") only when it's the clearest way to offer a time-sensitive recovery.
+- **Name the item:** "Q3 report deleted," not "Item deleted." The name confirms the right thing happened.
+- **Partial results:** give the count and say what happened to the rest. "Uploaded 18 of 20 files. The rest are over
+  10MB."
+- **Punctuation:** fragments take no period ("Saved," "Copied to clipboard"). Every full-sentence toast ends with
+  one, including error toasts ("This invitation has expired.").
+- **Downloads and exports** use one shape everywhere: "Downloading [name] as [format]…" ("Downloading Q3 report as
+  CSV…"). Don't alternate with "Preparing your download" or "Q3 report is downloading."
+
+**Length:** under 10 words for routine toasts, under 15 for milestones.
+
+| Situation            | Copy                                    |
+| -------------------- | --------------------------------------- |
+| Routine save         | "Saved"                                 |
+| Copy action          | "Copied to clipboard"                   |
+| Destructive action   | "Q3 report deleted"                     |
+| First-time milestone | "Nice! You created your first project." |
+
+## Loading states
+
+Components: [LoadingIndicator](/?path=/docs/components-loadingindicator--summary-docs),
+[Skeleton](/?path=/docs/components-skeleton--summary-docs)
+
+- **When copy is needed:** a spinner or skeleton can stand alone when the wait is short and the context is obvious.
+  Add copy when the wait is longer or it isn't clear what's happening.
+- **Name what's loading** when you know it: "Loading projects…" rather than "Loading…".
+- **When you don't know, "Loading…" is correct.** Don't invent a plausible noun. A confidently wrong message is worse
+  than a generic one.
+- **Long waits:** acknowledge the delay only past a real threshold, such as 10 seconds: "This is taking longer than
+  usual."
+
+**Length:** 4 words or fewer. Delay messages stay under 8 words.
+
+## Buttons
+
+Components: [Button](/?path=/docs/components-button--summary-docs), [ButtonGroup](/?path=/docs/components-buttongroup--summary-docs)
+
+- **Verb only** ("Save," "Submit") is fine when the context is unambiguous.
+- **Verb and object** ("Save draft," "Create task") is required when similar buttons sit nearby, such as several
+  "Save" buttons in a list.
+- **Destructive actions** always name the object (see [Destructive actions](#destructive-actions)).
+- **The secondary button names the alternative,** not a generic "Cancel." If the primary is "Delete project," the
+  secondary is "Keep project."
+- **Avoid "Yes" / "No" and "OK" / "Cancel" pairs.** Skimmed on their own, they carry no information. Keep them for
+  short, low-stakes confirmations where either choice is trivial.
+- **Disabled buttons say why.** Say what's missing or how to make the action available: "Add a name to create the
+  key." Put it in visible helper text next to the control rather than a tooltip. The same goes for an option left out
+  of a list people will look for.
+- **Length:** 3 words or fewer for action buttons. Skip or decline links ("I don't recognize this invite") aren't held
+  to this, since forcing them into 3 words strips the context that makes them clear.
+
+| Situation                         | Copy                                                 |
+| --------------------------------- | ---------------------------------------------------- |
+| Single action, clear context      | "Save"                                               |
+| Destructive confirm               | "Delete project"                                     |
+| Several similar buttons in a list | "Move to folder" (not "Move")                        |
+| Confirmation pair                 | "Delete project" / "Keep project" (not "Yes" / "No") |
+| Decline link                      | "I don't recognize this invite"                      |
+
+**Standard labels.** Use these for their action rather than writing a new phrasing each time.
+
+| Action                                                | Label                                |
+| ----------------------------------------------------- | ------------------------------------ |
+| Save a form or settings change                        | "Save"                               |
+| Dismiss a low-stakes, non-destructive dialog or panel | "Cancel"                             |
+| Submit a completed form (not mid-flow)                | "Submit"                             |
+| Move forward in a multi-step flow                     | "Next"                               |
+| Finish the last content step of a flow                | "Continue"                           |
+| Finish a flow, including a one-step modal             | "Done"                               |
+| Move backward in a multi-step flow                    | "Back"                               |
+| Dismiss an informational modal with one action        | "Got it"                             |
+| Add an item to a list                                 | "Add [item]" ("Add member")          |
+| Edit an item                                          | "Edit"                               |
+| Duplicate an item                                     | "Duplicate"                          |
+| Archive an item (reversible)                          | "Archive"                            |
+| Restore an archived or trashed item                   | "Restore"                            |
+| Download a file                                       | "Download"                           |
+| Download a specific format                            | "Download [format]" ("Download CSV") |
+| Export data to a new file or report                   | "Export"                             |
+| Copy a value                                          | "Copy"                               |
+| Clear a search or filter                              | "Clear"                              |
+| Clear all input in a form                             | "Clear all"                          |
+| Apply selected filters                                | "Apply filters"                      |
+| Show all items (default filter option)                | "All"                                |
+| Sign out                                              | "Sign out"                           |
+
+Don't invent a synonym for an action on this list, such as "Get started" for "Continue," or "Remove" for a reversible
+"Archive." For an action that isn't listed, follow the button rules above.
+
+## Status badges and tags
+
+Components: [Tag](/?path=/docs/components-tag--summary-docs)
+
+- **Status badges** describe a state, with a past participle or a simple adjective: "Submitted," "In review,"
+  "Approved," "Not approved," "On hold."
+- **Category badges** describe what something is: "Early access," "Beta."
+
+**Format:**
+
+- Sentence case ("In review," not "In Review").
+- 2 words or fewer. A badge that needs a third word is doing a tooltip's job.
+- No punctuation.
+
+**Write related statuses as a set.** When statuses appear together (a request's lifecycle: submitted, in review,
+approved or not approved), write them in one pass so they share a grammatical shape. Don't pair "Approved" with
+"Currently being reviewed."
+
+**Check the product's existing set first.** A near-synonym is almost always wrong: "Finished" and "Complete" describe
+one state, and shipping both makes people learn two words for it. When nothing fits, write a new badge to these rules
+and call it out as new.
+
+## Notifications
+
+Push, email, and in-app notifications. A toast can lean on what just happened, because the person clicked something a
+second ago. A notification can't. It arrives hours later, next to notifications from everything else, so it has to
+carry its own context.
+
+- **Name the product.** "Saved" is a fine toast and a useless notification.
+- **Name the specific thing.** Not "Your report finished" but "Your Q3 budget report finished." Someone with
+  several in progress needs to know which one.
+- **Say what changed, not that something changed.** "3 files failed to upload" beats "There are updates to
+  review."
+- **Only send one when there's something to do or know.**
+
+**Length:** title 8 words or fewer, body 20 words or fewer. Push notifications truncate unpredictably, so put the
+specific detail first. Email subject lines follow the title rule.
+
+| Situation          | Title                            | Body                                    |
+| ------------------ | -------------------------------- | --------------------------------------- |
+| Job finished       | "Your Q3 budget report is ready" | "42 rows included. 3 are missing data." |
+| Something failed   | "3 files failed to upload"       | "Open the project to see which ones."   |
+| Nothing actionable | _(don't send)_                   |                                         |
+
+**Don't:**
+
+- Write a notification that only makes sense if the person is already looking at the product.
+- Put the only useful detail at the end, where truncation removes it.
+
+## Modals
+
+Components: [Modal](/?path=/docs/components-modal--summary-docs), [Dialog](/?path=/docs/components-dialog--summary-docs)
+
+For confirming a non-destructive action, collecting a little input, or conveying something that must be acknowledged.
+Destructive confirmations follow the stricter [Destructive actions](#destructive-actions) rules.
+
+- **Title:** the decision or task, not the fact that a dialog opened. "Save changes before leaving?" not "Confirm" or
+  "Are you sure?"
+- **Body:** only what the title can't carry. If the title states the decision, skip the body. When there is one, say
+  what happens next rather than repeating the question.
+- **Buttons:** both labels make sense alone. The primary names the action from the title, and the secondary names the
+  alternative: "Save changes" / "Discard changes," not "OK" / "Cancel." Bare "Cancel" is fine only when dismissing
+  does nothing.
+
+**Length:** title 8 words or fewer, body 30 words or fewer. A modal that needs more is usually a page.
+
+| Situation                 | Copy                                                                |
+| ------------------------- | ------------------------------------------------------------------- |
+| Unsaved work              | "Save changes before leaving?" / "Save changes" / "Discard changes" |
+| Informational, one action | "Your share link is ready" / "Copy link" / "Got it"                 |
+| Small input               | "Name this folder," a labeled field, then "Save folder" / "Cancel"  |
+
+**Don't:**
+
+- Title a modal "Confirm" or "Are you sure?"
+- Pair a specific primary with a generic secondary. With "Save changes" / "Cancel," people have to guess what cancel
+  keeps.
+- Repeat the title in the body.
+
+## Onboarding
+
+Tours, coach marks, and first-run hints. This copy is easy to overwrite: it's written by people who know the product,
+for people who don't, with no feedback that it's too long.
+
+- **One idea per step.** If a step needs "and," it's two steps, or one half isn't worth saying.
+- **Only explain what isn't visible.** A coach mark on a button labeled "Upload file" shouldn't say "Select Upload file to upload a file." Say what the interface can't: when to use it, what it costs, what happens after.
+- **Earn each step.** Every step stands between someone and the work they came to do. Three good steps beat seven
+  complete ones.
+- **Steps and checklist items are a set.** Use [parallel structure](/?path=/docs/documentation-content-guidelines-2-voice-and-grammar--summary-docs#parallel-structure),
+  and let each body continue its heading rather than restate it.
+
+**Length:** 20 words or fewer per step, or 25 including a heading.
+
+| Situation                           | Copy                                                  |
+| ----------------------------------- | ----------------------------------------------------- |
+| Coach mark on a non-obvious control | "Changes here apply to every project in this folder." |
+| Restating the label                 | ❌ "Select Upload file to upload your file."          |
+
+**Don't:**
+
+- Narrate the interface back to the person.
+- Write a tour step for something discoverable in one click.
+- Use exclamation points to manufacture enthusiasm for a setup task.
+
+## Search and filter
+
+Components: [InputField](/?path=/docs/components-inputfield--summary-docs), [Select](/?path=/docs/components-select--summary-docs),
+[SelectionChip](/?path=/docs/components-selectionchip--summary-docs)
+
+- **Search placeholder:** name the scope, not the action. "Search projects," not "Search" or "Type to search." The
+  6-word placeholder ceiling applies.
+- **No results isn't an empty state.** Say what was searched and offer a way back: "No projects match 'budget.'
+  Clear filters to see all 24." Never a bare "No results found."
+- **Suggest a fix only when there's a likely cause,** such as active filters. With several filters active, name them:
+  "No projects match your filters. Try adjusting the owner, date, or status filters."
+- **Filter labels** name the dimension, not the verb: "Status," "Owner," "Last updated," not "Filter by
+  status."
+- **Applied-filter chips** show the value, not the field and value, when the field is already visible: "Active," not "Status: Active."
+
+**Length:** no-results message 15 words or fewer, including the way back. Filter labels 3 words or fewer.
+
+| Situation                    | Copy                                                       |
+| ---------------------------- | ---------------------------------------------------------- |
+| Search placeholder           | "Search projects"                                          |
+| No matches, filters applied  | "No projects match 'budget.' Clear filters to see all 24." |
+| No matches, nothing to clear | "No projects match 'budget.'"                              |
+| Filter label                 | "Owner"                                                    |
+
+**Don't:**
+
+- Write "No results found." It says nothing about what was searched or what to do next.
+- Reuse empty-state copy for no results. The way back is different.
+
+## Banners and alerts
+
+Components: [PageNotification](/?path=/docs/components-pagenotification--summary-docs),
+[AppNotification](/?path=/docs/components-appnotification--summary-docs),
+[InlineNotification](/?path=/docs/components-inlinenotification--summary-docs)
+
+**When to use one:**
+
+- **Page-wide banner:** something that affects the whole product and stays true for a while, like maintenance, a
+  policy change, or a launch.
+- **Inline alert:** something about this page, section, or form that stays true until the situation changes.
+- **Not a banner:** confirming something that just happened is a [toast](#toasts). A problem with one field is a
+  [field error](#error-messages). Something that needs a decision is a [modal](#modals). Something that happened while
+  someone was away is a [notification](#notifications).
+- **Errors:** a problem with the whole submission (the save failed) gets a critical alert at the top of the form. A
+  problem with one field goes on that field. Never show both for the same problem.
+
+**Pick the status by meaning, then say it in words.** The words carry the severity on their own, never the color
+alone.
+
+| `status`        | Use for                                        |
+| --------------- | ---------------------------------------------- |
+| `informational` | Context people need, with nothing wrong        |
+| `warning`       | Something will go wrong unless they act        |
+| `critical`      | Something failed or is blocked now             |
+| `favorable`     | A success that lasts, like "Account connected" |
+
+**Structure:**
+
+- Lead with what's happening and what it means for them, then what to do.
+- With a title and a body, the body adds only what the title can't carry.
+- Titles take no end punctuation ("Query failed"). If the title needs to be a full sentence, it belongs in the body.
+- No exclamation points, including on favorable alerts. Those states last, so they're routine.
+- **Length:** aim for 25 words or fewer, title and body together. 3 sentences is the hard limit. Anything longer
+  belongs on the page or in docs, with the alert linking to it.
+
+**Links and actions:**
+
+- At most one action.
+- Link the words that say what people will get: "Sharing opens in Fall 2026. See which plans include it." with "See which plans include it" as the link.
+- Avoid a bare "Learn more." Link the relevant phrase instead, so people know what they'll get before they select it.
+
+**Time:**
+
+- Use a real date when you know it ("Oct 15, 2026"), not "soon." If you only know the season, "Fall 2026" is fine.
+  Don't invent a date.
+- A time-limited banner (maintenance, a deadline) names the date and time it applies to.
+
+**Dismissal:**
+
+- Critical alerts stay until the problem is fixed. Never make people dismiss an error.
+- A dismissible banner can't be the only place for information people need later. Repeat it where it's needed.
+
+**One at a time:** at most one banner per area. If two compete, show the more severe one, or combine them. No upsells
+or marketing in banners.
+
+| Instead of                                                                             | Write                                                                                       |
+| -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| "Double-check this information before continuing. Changes require contacting support." | "Check these details before you continue. To change them later, contact support."           |
+| "We couldn't save your project. Please try again."                                     | "We couldn't save your project. Try again."                                                 |
+| "Invalid request."                                                                     | Name what was wrong. If the cause is unknown: "We couldn't create your project. Try again." |
+| "Availability and functionality vary by plan and settings."                            | Say which plans or settings. If you don't know, ask.                                        |
+| "Sharing opens in Fall 2026. Learn more"                                               | "Sharing opens in Fall 2026. See which plans include it." (linked phrase)                   |

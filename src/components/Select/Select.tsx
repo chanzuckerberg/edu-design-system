@@ -207,17 +207,20 @@ const SelectContext = React.createContext<SelectContextType>({});
  *
  * ### Do's
  *
- * * Use short, precise labels whenever possible.
- * * Avoid truncated items.
- * * In short lists, order from most common to least common choices.
- * * In longer lists use alphabetical order, but if there are 2 or 3 very common selections, consider repeating them at the top of the list.
- * * Use sentence case.
- * * Place the most common choices at the top of the list to assist visually impaired users.
+ * * Use short, precise labels, 5 words or fewer, naming the data ("Grade level", "Preferred language for reports", not "Choose a grade").
+ * * Keep options short (about 1–4 words) and parallel ("Daily" / "Weekly" / "Monthly", not "Every day" / "Weekly" / "Once a month").
+ * * In short lists, order from most common to least common choices ("English" before "Tagalog" for a US audience).
+ * * In longer lists use alphabetical order, but if there are 2 or 3 very common selections, consider repeating them at the top of the list ("United States" at the top, then all countries A–Z).
+ * * Use sentence case ("Last updated", not "Last Updated").
+ * * Place the most common choices at the top of the list to assist visually impaired users ("All grades" first).
+ * * Put format hints or examples in the field note ("Pick the grade most students are in." under "Grade level").
  *
  * ### Don'ts
  *
- * * Use periods at the end of labels.
- * * Place placeholder text within the field; it can cause accessibility issues with color contrast, inconsistent screen-reader behavior, and text disappearing as users type.
+ * * Don't use periods at the end of labels or options ("Weekly", not "Weekly.").
+ * * Don't place placeholder text within the field; it can cause accessibility issues with color contrast, inconsistent screen-reader behavior, and text disappearing as users type (no "Select a grade" inside the field).
+ * * Don't make "Select…" or "Choose…" the first option (start with a real choice, like "All grades").
+ * * Don't truncate items; shorten them instead ("Grade 3 math", not "Grade 3 mathematics standa…").
  *
  * ## Resources
  *

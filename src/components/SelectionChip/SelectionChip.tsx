@@ -89,8 +89,15 @@ type SelectionChipRefProps = ForwardedRefComponent<
  *
  * ### Do's
  *
- * * Keep labels to 1-2 words.
- * * Represent one piece of info per chip. This could be a discrete thing, a grouping, category, etc.
+ * * Keep labels to 1–2 words ("Weekly", not "Every week").
+ * * Represent one piece of info per chip. This could be a discrete thing, a grouping, category, etc. ("Draft" and "Published" as separate chips).
+ * * Use sentence case ("Last 30 days", not "Last 30 Days").
+ * * Show just the value when the field is already visible ("Verified", not "Status: Verified").
+ *
+ * ### Don'ts
+ *
+ * * Don't use end punctuation ("Published", not "Published.").
+ * * Don't truncate chip text; shorten the value ("Last 30 days", not "In the last 30 da…").
  */
 export const SelectionChip: SelectionChipRefProps = forwardRef(
   (

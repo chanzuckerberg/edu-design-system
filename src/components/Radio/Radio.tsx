@@ -122,19 +122,19 @@ const RadioInput = ({
  *
  * ### Do's
  *
- * * Use group labels to describe the action to be taken within groups of radio buttons (e.g. "Select the topic that most interests you").
- * * Use helper text to explain the action, or results of the action, when necessary.
- * * Use sentence case for group labels and helper text.
- * * Use end punctuation for helper text.
- * * Keep labels to a few words (ideally 3 or less).
- * * In error messages, describe the issue and what to do about it.
+ * * Use group labels to describe the action to be taken within groups of radio buttons ("Select the topic that most interests you").
+ * * Use helper text to explain the action, or results of the action, when necessary ("You can switch plans at any time.").
+ * * Use sentence case for group labels and helper text ("How often should we email you?").
+ * * Use end punctuation for helper text ("Changes apply to new reports only.").
+ * * Keep option labels to 5 words or fewer, and keep them parallel ("Once a week" / "Once a month", not "Weekly" / "Every month or so").
+ * * In error messages, describe the issue and what to do about it ("Choose a plan to continue.", not "Required").
  *
  * ### Don'ts
  *
- * * Use helper text by default; consider better group labels first.
- * * Use end punctuation on group labels.
- * * Truncate labels.
- * * Use end punctuation on an error message that is a sentence fragment.
+ * * Don't use helper text by default; consider better group labels first ("Report frequency" may need no note).
+ * * Don't use end punctuation on group labels ("Report frequency", not "Report frequency:").
+ * * Don't truncate labels; rewrite them shorter ("Every school day", not "Every day that school is in sess…").
+ * * Don't use end punctuation on an error message that is a sentence fragment ("Plan required", not "Plan required.").
  */
 export const Radio = ({
   className,

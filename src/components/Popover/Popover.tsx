@@ -70,6 +70,21 @@ export type PopoverButtonProps = {
  *
  * Popovers open in response to user interaction—click, tap, or hover. They close when clicking outside the popover, pressing `Esc`, selecting an item within the popover, or interacting with the trigger again (for toggling popovers).
  *
+ * ## Content & Accessibility
+ *
+ * ### Do's
+ *
+ * * Make the trigger's label say what the popover shows ("About accuracy levels", not "Info").
+ * * Keep popover text short: a title of 6 words or fewer, and a body of 1–2 sentences ("Accuracy levels" / "Each level shows how closely results match the rubric.").
+ * * Use sentence case for the title and end full sentences in the body with a period ("Filter options" / "Filters apply to every tab.").
+ * * Give the popover an accessible name, either from a visible title or from the trigger (`aria-labelledby` pointing at "Filter options").
+ *
+ * ### Don'ts
+ *
+ * * Don't put essential instructions or error messages in a popover; people may never open it ("Upload failed" goes in an `InlineNotification`).
+ * * Don't use a popover for long content; use `Modal`, or link to a help page (three paragraphs of setup steps).
+ * * Don't repeat the trigger's label as the popover title ("About accuracy levels" trigger and "About accuracy levels" title).
+ *
  * ## Resources
  *
  * * https://headlessui.com/react/popover

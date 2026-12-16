@@ -93,15 +93,18 @@ const headingPresetMap: Record<HeadingElement, Preset> = {
  *
  * ### Do's
  *
- * * Use `Heading` in place of any `h1`-`h6` HTML tag.
- * * Pass the correct heading element via `as` to avoid skipping heading levels, because heading levels increasing by only one level at a time is important for screen reader users.
- * * Reach for `preset` when the design calls for a treatment the level's default doesn't give you.
+ * * Use `Heading` in place of any `h1`-`h6` HTML tag (`<Heading as="h2">`, not `<h2>`).
+ * * Pass the correct heading element via `as` to avoid skipping heading levels, because heading levels increasing by only one level at a time is important for screen reader users (`h2` then `h3`, not `h2` then `h4`).
+ * * Reach for `preset` when the design calls for a treatment the level's default doesn't give you (`<Heading as="h3" preset="headline-lg">`).
+ * * Use sentence case; capitalize only the first word and proper nouns ("Getting started with reports", not "Getting Started With Reports").
+ * * For wording, follow the page title and section heading guidance in Content Guidelines > Page Structure ("API keys", not "Manage Your API Keys Here").
  *
  * ### Don'ts
  *
  * * Avoid all direct usage of `h1`-`h6` tags. Render them through `Heading` and its `as` prop instead.
  * * Don't reach for `preset` to change the heading level. Change `as` so the visual order and the document outline stay in step.
- * * Don't pick `as` for the size it renders at. Set the level the outline calls for, then set `preset` for the size.
+ * * Don't pick `as` for the size it renders at. Set the level the outline calls for, then set `preset` for the size (`as="h1"` just to get a big heading).
+ * * Don't use end punctuation, unless the heading is a question ("API keys", not "API keys.").
  *
  * ## Presets
  *

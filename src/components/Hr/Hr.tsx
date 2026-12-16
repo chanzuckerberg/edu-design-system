@@ -38,11 +38,11 @@ export type HrProps = {
  *
  * ### Do's
  *
- * * Use when trying to separate content in adjacent elements in a page instead of applying a bottom border and padding.
+ * * Use when trying to separate content in adjacent elements in a page instead of applying a bottom border and padding (an `Hr` between "Details" and "Permissions").
  *
  * ### Don'ts
  *
- * * Never have adjacent `Hr` in a page or layout. Instead, consider using a top and bottom border to a block element.
+ * * Never have adjacent `Hr` in a page or layout. Instead, consider using a top and bottom border to a block element (two `Hr` in a row to make a thicker line).
  */
 export const Hr = ({ className, size, variant, ...other }: HrProps) => {
   const componentClassName = clsx(

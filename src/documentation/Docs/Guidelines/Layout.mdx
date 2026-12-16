@@ -9,10 +9,10 @@ configururation to use with tailwind, if desired. At the core, EDS also provides
 
 For more information on what Tailwind supplies, check out the following links:
 
-* [Tailwind Columns](https://v3.tailwindcss.com/docs/columns)
-* [Tailwind Container](https://v3.tailwindcss.com/docs/container)
-* [Tailwind Display](https://v3.tailwindcss.com/docs/display)
-  * [Grid](https://v3.tailwindcss.com/docs/display#grid)
+- [Tailwind Columns](https://v3.tailwindcss.com/docs/columns)
+- [Tailwind Container](https://v3.tailwindcss.com/docs/container)
+- [Tailwind Display](https://v3.tailwindcss.com/docs/display)
+  - [Grid](https://v3.tailwindcss.com/docs/display#grid)
 
 ## Breakpoints, Columns, and Gutters
 
@@ -27,10 +27,12 @@ Applications should use the following grid values for layout and follow a mobile
 | md         | 768-1039        | 8                 | spacing-size-3 | spacing-size-3 | Fluid        | 
 | lg         | 1040-1439       | 12                | spacing-size-3 | spacing-size-3 | Fluid        | 
 | xl         | 1440-1919       | 12                | spacing-size-3 | spacing-size-3 | Fluid        | 
-| xxl        | >1920           | 12                | spacing-size-3 | N/A            | Fixed[^1]    | 
+| xxl        | >1920           | 12                | spacing-size-3 | N/A            | Fixed[^1]    |
 
-[^1]: Page wrapper maximum width = 1824px
-`}
+[^1]:
+    Page wrapper maximum width = 1824px
+    `}
+
 </Markdown>
 
 EDS offers configuration exposing the breakpoint minimums via the [defined prefixes](https://v3.tailwindcss.com/docs/responsive-design#using-custom-breakpoints).
@@ -41,17 +43,20 @@ If using [CSS Grids](https://css-tricks.com/complete-guide-css-grid-layout/), no
 EDS components do not include external margin properties, as spacing between components should be handled primarily with
 utility classes or similar custom classes.
 
-However, it's important to be able to control spacing between components, so EDS works well with tailwind utility 
+However, it's important to be able to control spacing between components, so EDS works well with tailwind utility
 classes like [margin](https://v3.tailwindcss.com/docs/margin).
 
-* [EDS Size Token Documentation](?path=/story/design-tokens-tier-1-definitions--sizes)
+- [EDS Size Token Documentation](?path=/story/design-tokens-tier-1-definitions--sizes)
 
 ### Example
 
 Below, we use one of the size units to demonstrate how to use EDS sizing utility classes (with tokens).
 
 ```jsx
-<InlineNotification title="lorem ipsum dolor sit amet" className="mx-spacing-size-5" />
+<InlineNotification
+  title="lorem ipsum dolor sit amet"
+  className="mx-spacing-size-5"
+/>
 ```
 
 Just like with [standard tailwind spacing values](https://v3.tailwindcss.com/docs/customizing-spacing), the `spacing-size-X` will correspond to those used in design, AND

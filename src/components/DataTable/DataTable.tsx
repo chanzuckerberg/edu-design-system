@@ -182,34 +182,37 @@ const DataTableContext = createContext<Pick<DataTableProps, 'size'>>({
  * ## Interaction
  *
  * Tables scroll horizontally when their width exceeds the available space, and vertically when a
- * height is set; the first column is sticky by default. Sortable column headers reveal a sort
- * indicator on hover and toggle between ascending and descending on click, with only one column
- * sorted at a time. When selectable, a leading column of checkboxes is added; the header checkbox
- * selects or deselects all rows and shows an indeterminate state for partial selections. Action
- * cells sit on the trailing edge, contain no more than three (typically tertiary, icon-only)
- * buttons, and are shown on hover by default.
+ * height is set; the first column is sticky by default. Unsorted sortable column headers show a
+ * dimmed sort indicator that becomes fully visible on hover, and toggle between ascending and
+ * descending on click, with only one column sorted at a time. When selectable, a leading column
+ * of checkboxes is added; the header checkbox selects or deselects all rows and shows an
+ * indeterminate state for partial selections. Action cells sit on the trailing edge, contain no
+ * more than three (typically tertiary, icon-only) buttons, and are shown on hover by default.
  *
  * ## Content & Accessibility
  *
  * ### Do's
  *
- * * Write headers that are informative, descriptive, concise, and scannable.
- * * Include units of measurement in headers so they aren't repeated throughout the columns.
- * * Use sentence case for headers and columns, and be consistent with decimals.
- * * Wrap important content and truncate secondary information.
- * * Use clear, descriptive headers and a meaningful title so screen readers can navigate the table.
+ * * Write headers that are informative, descriptive, concise, and scannable, 1–3 words ("Last updated", not "Date this was last updated").
+ * * Include units of measurement in headers so they aren't repeated throughout the columns ("Size (MB)", then "12" in each cell).
+ * * Use sentence case for headers and columns, and be consistent with decimals ("Pass rate", with "92.0%" and "87.5%", not "92%" and "87.5%").
+ * * Wrap important content and truncate secondary information (wrap the project name; truncate a long description).
+ * * Use clear, descriptive headers and a meaningful title so screen readers can navigate the table (table title "Files in this project").
+ * * When the table is empty, say why and what to do ("No files yet. Upload one to get started.").
+ * * When filters or a search leave no rows, say what was searched and how to get back ("No files match 'budget.' Clear filters to see all 24.").
  *
  * ### Don'ts
  *
- * * Use tables for layout.
- * * Include blank rows or columns; adjust row and column spacing instead.
- * * Use color as the only means of conveying meaning.
+ * * Don't use tables for layout (a two-column table just to place a form next to an image).
+ * * Don't include blank rows or columns; adjust row and column spacing instead (an empty spacer row).
+ * * Don't use color as the only means of conveying meaning (a red cell also says "Failed").
+ * * Don't use end punctuation on headers ("Status", not "Status:").
+ * * Don't leave a cell blank when there's no value; show the same short value everywhere ("None" in every empty "Owner" cell).
  *
  * ### Resources
  *
  * * https://tanstack.com/table/latest
  * * https://tanstack.com/table/latest/docs/faq
- *
  */
 export function DataTable<T>({
   actions,
@@ -441,7 +444,7 @@ function sortAttrs(
     default:
       return {
         'aria-label': 'Sort Ascending',
-        icon: 'arrows-circular',
+        icon: 'unfold-more',
       };
   }
 }
@@ -494,6 +497,10 @@ export const DataTableHeaderCell = ({
     )}
     {isSortable && sortDirection && (
       <Button
+        className={clsx(
+          sortDirection === SORT_DIRECTION.default &&
+            styles['data-table__sort-button--unsorted'],
+        )}
         iconLayout="icon-only"
         onClick={onSortClick}
         rank="tertiary"

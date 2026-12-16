@@ -1,0 +1,67 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Documentation/Content Guidelines/(1) Overview" />
+
+# Content Guidelines
+
+These guidelines cover the words inside an interface built with EDS: button labels, error messages, empty states,
+placeholders, tooltips, toasts, badges, banners, modals, page titles, and instructions. They don't cover docs,
+marketing, or long-form prose.
+
+Use them when you write copy for a design, review copy in a pull request, or pick the text that goes into an EDS
+component's props.
+
+## How the guidelines are organized
+
+- [Voice and grammar](/?path=/docs/documentation-content-guidelines-2-voice-and-grammar--summary-docs) applies to every
+  string: voice and tone, grammar, capitalization, punctuation, terminology, numbers, and dates.
+- [Component patterns](/?path=/docs/documentation-content-guidelines-3-component-patterns--summary-docs) covers copy for
+  specific components, each with a length ceiling, examples, and a list of things to avoid.
+- [Page structure](/?path=/docs/documentation-content-guidelines-4-page-structure--summary-docs) covers page titles, section
+  headings, descriptive text, and step-by-step instructions.
+- [Accessibility and ethics](/?path=/docs/documentation-content-guidelines-5-accessibility-and-ethics--summary-docs) covers
+  link and button text, alt text, color-only status, naming, and dark patterns. It applies to every string.
+- Each component's own docs page has a **Content & Accessibility** section with the rules for that component's text:
+  word limits, case, end punctuation, accessible names, and examples. Check it alongside the matching pattern here.
+
+Voice and grammar always applies underneath a component pattern. When the two seem to conflict, the more specific
+rule wins: a component's own Content & Accessibility section over a component pattern, a component pattern over the
+general grammar rule, and the destructive-action rules over the general button rules.
+
+## Length ceilings are limits, not targets
+
+Most patterns give a numeric ceiling, such as "3 words" for a button or "20 words" for descriptive text. Shorter
+than the ceiling is fine. Longer isn't. When copy can't fit, that's usually a sign it belongs in a different
+pattern: a tooltip that needs two sentences is body text, and a modal that needs 60 words is a page.
+
+## Product terminology
+
+These guidelines are product-agnostic. Each product should keep its own list of preferred, avoided, and internal-only
+terms (product names, feature names, role names, status names) and check new copy against it. The
+[terminology](/?path=/docs/documentation-content-guidelines-2-voice-and-grammar--summary-docs#terminology) section shows the
+shape such a list takes, and lists the terms that apply across products.
+
+## When nothing here fits
+
+For a string that doesn't match any pattern, don't guess wildly and don't skip it. Hold it to these four standards,
+on top of the voice and grammar rules:
+
+- **Purposeful.** It says what the person needs to know or do right now. No hedging, and no filler sentence added to
+  make the copy feel complete.
+- **Clear.** Plain language that follows the grammar and punctuation rules. No jargon unless the audience is
+  developers and the term is the precise one.
+- **On voice.** It sounds like a helpful expert with calm authority, even without a specific pattern to follow.
+- **Right-sized.** As short as the content allows. If a similar pattern exists (the new string is close to a toast,
+  say), use that pattern's length ceiling as a reference.
+
+If a content type keeps coming up without a pattern, propose one by opening an issue or pull request on this
+repository.
+
+## Not yet covered
+
+- Consent and permission copy beyond a consent checkbox label (see
+  [Checkbox](/?path=/docs/components-checkbox--summary-docs)), such as data-sharing summaries. The
+  [dark pattern rules](/?path=/docs/documentation-content-guidelines-5-accessibility-and-ethics--summary-docs#dark-patterns)
+  apply, but there's no guidance yet on the phrasing itself. Use the four standards above and treat the result as
+  provisional.
+- Localization. These guidelines assume English-only copy for now.

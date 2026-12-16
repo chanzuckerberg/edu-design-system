@@ -109,8 +109,16 @@ const ListItem = (props: ListItemProps) => {
  *
  * ### Do's
  *
- * * Keep each list item short and to the point.
- * * Use parallel structure in list items to aid understanding.
+ * * Keep each list item short and to the point ("Upload a CSV", not "First, you'll want to upload a CSV file").
+ * * Use parallel structure in list items to aid understanding ("Upload a CSV", "Map the columns", "Run the check", all starting with a verb).
+ * * Use a numbered (ordered) list only for steps people do in order. Everything else, including lists of options, features, or requirements, is a bulleted list (numbered: "1. Create a key", "2. Add it to your app"; bulleted: requirements like "Admin access" and "A verified domain").
+ * * Punctuate every item the same way; if any item is a full sentence, end them all with a period ("Reports update nightly." / "Results are kept for 90 days.").
+ *
+ * ### Don'ts
+ *
+ * * Don't make a list of one item; a list needs 2 or more, and a single item is a sentence ("Admin access is required.", not one bullet).
+ * * Don't mix fragments and full sentences in one list ("Fast setup" next to "You can invite your whole team.").
+ * * Don't number a list just because it has several items (a numbered list of supported file formats).
  *
  * @param props options for the list to control size and marker type
  * @returns ReactNode

@@ -68,8 +68,9 @@ export type FieldNoteProps = {
  * `aria-describedby` so the note is announced with the control. The EDS controls that render a
  * `FieldNote` for you already wire this up.
  *
- * For guidance on what to put in a note, see the do's and don'ts on the control itself (for
- * example, `InputField`).
+ * For guidance on what to put in a note, see the do's and don'ts on the control itself. For
+ * example, an `InputField` note prefers an example over an instruction ("name@example.com", not
+ * "Enter a valid email address").
  */
 export const FieldNote = ({
   children,

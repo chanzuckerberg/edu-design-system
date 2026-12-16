@@ -88,15 +88,20 @@ export interface ToastNotificationCSSProperties extends React.CSSProperties {
  *
  * ### Do's
  *
- * * Keep the toast to a single, simple message such as a confirmation.
- * * Use simple phrases or sentence fragments, in sentence case.
- * * Aim for 1 line of text or less.
+ * * Keep the toast to a single, simple message such as a confirmation ("Project created").
+ * * Use simple phrases or sentence fragments, in sentence case ("Copied to clipboard").
+ * * Aim for 1 line of text or less, about 10 words ("Q3 report deleted").
+ * * Name the specific item, not a generic noun ("Q3 report deleted", not "Item deleted").
+ * * End full sentences with a period ("This invitation has expired.").
+ * * Save exclamation points for real milestones ("Nice! You created your first project."; a routine save is just "Saved").
+ * * When an action works for some items and not others, give the count and say what happened to the rest ("Uploaded 18 of 20 files. The rest are over 10MB.").
+ * * For downloads and exports, use "Downloading [name] as [format]…" every time ("Downloading Q3 report as CSV…").
  *
  * ### Don'ts
  *
- * * Don't use more than 2 lines of text; if more is required, find another way to provide the information.
- * * Don't include any information in a toast that may be needed again.
- * * Don't punctuate incomplete sentences, and don't rely on color to convey meaning.
+ * * Don't use more than 2 lines of text; if more is required, find another way to provide the information (a long explanation belongs in an `InlineNotification`).
+ * * Don't include any information in a toast that may be needed again (a new API key goes in a `Modal`, not a toast).
+ * * Don't punctuate incomplete sentences, and don't rely on color to convey meaning ("Saved", not "Saved."; an error toast says "Couldn't save" in words, not just red).
  */
 export const ToastNotification = ({
   className,

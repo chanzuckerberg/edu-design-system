@@ -50,6 +50,9 @@ export type LabelProps = {
  * is this component, and `Checkbox` and `Toggle` render it for you.
  *
  * `labelAfter` is a trailing slot beside the label text, typically used for a `Tooltip`.
+ *
+ * For guidance on how to word a label, see the do's and don'ts on the control itself. For example,
+ * a `Checkbox` label is 5 words or fewer, with no end punctuation ("Include archived projects").
  */
 export const Label = ({
   className,

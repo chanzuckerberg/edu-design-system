@@ -301,6 +301,22 @@ function handleShouldClose(
  *
  * * Keep navigation concise and limited to high-level sections.
  * * Don't overload the header with too many links or rarely used actions.
+ *
+ * ## Content & Accessibility
+ *
+ * ### Do's
+ *
+ * * Use the product name as the `title`, written exactly as the brand writes it ("Acme Reports", not "AR").
+ * * Keep `subTitle` to a short phrase, 5 words or fewer, that says where people are ("Acme School District").
+ * * Keep navigation labels to 1–2 words, in sentence case, naming the destination ("Projects", "Settings").
+ * * Use the same label for a destination everywhere it appears: header, page title, breadcrumbs ("Projects" in all three, not "Work" in one).
+ * * When `title` is an image, give it alt text that names the product (`alt="Acme Reports"`, not `alt="logo"`).
+ *
+ * ### Don'ts
+ *
+ * * Don't use end punctuation on the title, subtitle, or nav labels ("Settings", not "Settings.").
+ * * Don't start nav labels with a verb; name the place, not the action ("Projects", not "Manage projects").
+ * * Don't put status messages or announcements in the header; use `AppNotification` ("Maintenance tonight" is a banner, not a nav item).
  */
 export const AppHeader = ({
   className,

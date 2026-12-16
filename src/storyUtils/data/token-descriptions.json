@@ -148,7 +148,7 @@
   "eds-theme-color-icon-utility-disabled-secondary": "Disabled icon which sits on a noEmphasis background such as disabled menu rows.",
   "eds-theme-color-icon-utility-inverse": "Inverse icon on inverted backgrounds such as labels on primary buttons.",
   "eds-theme-color-icon-utility-inverse-disabled": "Disabled inverse icon on inverted backgrounds such as labels on primary buttons.",
-  "eds-theme-color-icon-utility-placeholder": "Placeholder icon such as “Search for…” instructions in a search bar.",
+  "eds-theme-color-icon-utility-placeholder": "Placeholder icon such as 'Search for' instructions in a search bar.",
   "eds-theme-color-text-utility-default-primary": "Default text such as headlines and body copy.",
   "eds-theme-color-text-utility-default-secondary": "Secondary text such as subtitles, helper text, character counters.",
   "eds-theme-color-text-utility-default-secondary-hover": "Hover state for secondary text.",
@@ -178,7 +178,5 @@
   "eds-theme-color-text-utility-inverse": "Inverse text on inverted backgrounds such as labels on primary buttons.",
   "eds-theme-color-text-utility-inverse-disabled": "Disabled inverse text on inverted backgrounds such as labels on primary buttons.",
   "eds-theme-color-text-utility-inverse-interactive-visited": "Links which have been visited by the user on inverted backgrounds.",
-  "eds-theme-color-text-utility-placeholder": "Placeholder text such as “Search for…” instructions in a search bar.",
-  "eds-theme-color-text-visualization-default": "Text sitting on a scalar or divergent fill whose primitive is at grade 450 or lighter: basis, scalar steps 1 and 2, and divergent steps 1 and 2. On a categorical fill, use that slot's text-visualization-categorical token instead. Labels beside a mark use text-utility-default-primary.",
-  "eds-theme-color-text-visualization-inverse": "Text sitting on a scalar or divergent fill whose primitive is at grade 550 or darker: scalar steps 3 and 4, and divergent steps 3. On a categorical fill, use that slot's text-visualization-categorical token instead."
+  "eds-theme-color-text-utility-placeholder": "Placeholder text such as 'Search for' instructions in a search bar."
 }

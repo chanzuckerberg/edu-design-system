@@ -121,14 +121,18 @@ const PROGRESS_BAR_MINIMUM = 0;
  *
  * ### Do's
  *
- * * Use `ProgressBar` when content can be progressively completed and is triggered by user action (e.g., a click of a button) at the page level.
- * * Use `ProgressBar` to show a measure within a form or other display, where the bar is static and reflects useful details.
- * * Give every bar a name. The type requires either a visible `descriptionLabel` or an `aria-label`, which matters most for `context="embedded"`, where no visible label renders.
+ * * Use `ProgressBar` when content can be progressively completed and is triggered by user action (e.g., a click of a button) at the page level (an upload started by "Upload file").
+ * * Use `ProgressBar` to show a measure within a form or other display, where the bar is static and reflects useful details (profile completion at 60%).
+ * * Give every bar a name. The type requires either a visible `descriptionLabel` or an `aria-label`, which matters most for `context="embedded"`, where no visible label renders (`aria-label="Uploading file"`).
+ * * Write `descriptionLabel` to say what's progressing, in sentence case ("Uploading file", not "Progress").
+ * * When the count matters, show it in words people understand ("12 of 40 files").
  *
  * ### Don'ts
  *
- * * Avoid using `ProgressBar` when you have a wizard-like, paginated experience. Use `VisualPageIndicator` instead.
- * * Avoid `ProgressBar` without labels for user feedback.
+ * * Avoid using `ProgressBar` when you have a wizard-like, paginated experience. Use `VisualPageIndicator` instead (a 5-step setup flow).
+ * * Avoid `ProgressBar` without labels for user feedback (a bar with no `descriptionLabel` on a page).
+ * * Don't use end punctuation on the label ("Uploading file", not "Uploading file.").
+ * * Don't make the percentage the only text; say what it's a percentage of ("Upload 40% complete", not "40%").
  */
 export const ProgressBar = ({
   className,

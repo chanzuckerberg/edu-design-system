@@ -1,6 +1,7 @@
 import type { StorybookConfig } from '@storybook/react-vite' with {
   'resolution-mode': 'import',
 };
+import remarkGfm from 'remark-gfm';
 
 const config: StorybookConfig = {
   /**
@@ -14,7 +15,13 @@ const config: StorybookConfig = {
     '@storybook/addon-links',
     'storybook-addon-tag-badges',
     '@chromatic-com/storybook',
-    '@storybook/addon-docs',
+    {
+      name: '@storybook/addon-docs',
+      options: {
+        // MDX doesn't parse GFM tables without this, so `| a | b |` renders as plain text.
+        mdxPluginOptions: { mdxCompileOptions: { remarkPlugins: [remarkGfm] } },
+      },
+    },
     '@storybook/addon-themes',
     // Re-enable once vitest storybook config is working properly
     // '@storybook/addon-vitest',

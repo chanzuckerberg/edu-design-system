@@ -102,11 +102,12 @@ type SvgStyle = CSSProperties & {
  * ### Do's
  *
  * * Use `Icon` to add clarity and character to any buttons, especially those which are closely associated with user actions (e.g., an "add" button may use a plus icon).
- * * Use decorative icons when paired with adjacent, descriptive text.
+ * * Use decorative icons when paired with adjacent, descriptive text (a check icon next to the word "Verified").
+ * * When an icon is `informative`, write its `title` to say what it means or does, in 3 words or fewer ("Verified", "Open in new tab", not "Checkmark" or "Green circle icon").
  *
  * ### Don'ts
  *
- * * Never use decorative `Icon` elements in isolation. Icons must have an associated accessible purpose, so when the icon is the only thing carrying the meaning, use `purpose="informative"` and give it a `title`.
+ * * Never use decorative `Icon` elements in isolation. Icons must have an associated accessible purpose, so when the icon is the only thing carrying the meaning, use `purpose="informative"` and give it a `title` (`<Icon purpose="informative" title="Verified" … />`).
  *
  * ## Resources
  *
